@@ -1018,8 +1018,96 @@
    }
   }
  ],
- "compagnies_notees": 996,
+ "compagnies_notees": 1026,
  "ecartees": [
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [],
+   "depot_recent": "2026-11-25",
+   "depuis": "2026-11-26T04:11:12+00:00",
+   "derniere_info": "2026-11-30",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 5,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001104659-26-132064:P",
+       "points": 7.02,
+       "regle": "achat_dirigeant",
+       "temps": 0.891
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001104659-26-132811:P",
+       "points": 5.25,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      }
+     ],
+     "points": 7.02,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "DarioHealth Corp.",
+   "note10": 10.0,
+   "note10_sans_bonus": 10.0,
+   "note10_sans_taille": 8.9,
+   "plus": 7.02,
+   "recent": false,
+   "score": 7.02,
+   "symbole": "DRIO",
+   "taille": {
+    "actions": [
+     11287022,
+     "2026-11-12"
+    ],
+    "prix": [
+     "20261022",
+     3.68
+    ],
+    "seuils": {
+     "mois": "202609",
+     "p30": 2090.64,
+     "p70": 12588.71
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 41.5
+   }
+  },
   {
    "bonus": {
     "moins": 1.0,
@@ -1196,7 +1284,7 @@
    "contexte": [],
    "depot_recent": "2026-11-17",
    "depuis": "2026-11-18T03:43:43+00:00",
-   "derniere_info": "2026-11-19",
+   "derniere_info": "2026-11-30",
    "groupes": [
     {
      "famille": "inities",
@@ -1242,6 +1330,21 @@
        "points": 4.07,
        "regle": "achat_dirigeant",
        "temps": 0.776
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0002097345-26-000020:P",
+       "points": 3.0,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
       }
      ],
      "points": 5.83,
@@ -1799,6 +1902,149 @@
     "plus": 1.0
    },
    "contexte": [],
+   "depot_recent": "2026-11-30",
+   "depuis": "2026-12-01T04:15:10+00:00",
+   "derniere_info": "2026-11-30",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001437749-26-038400:P",
+       "points": 4.5,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      }
+     ],
+     "points": 4.5,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "Ideal Power Inc.",
+   "note10": 8.8,
+   "note10_sans_bonus": 8.8,
+   "note10_sans_taille": 7.5,
+   "plus": 4.5,
+   "recent": true,
+   "score": 4.5,
+   "symbole": "IPWR",
+   "taille": {
+    "actions": [
+     16565048,
+     "2026-11-12"
+    ],
+    "prix": [
+     "20261026",
+     2.73
+    ],
+    "seuils": {
+     "mois": "202609",
+     "p30": 2090.64,
+     "p70": 12588.71
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 45.2
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [
+    {
+     "id": "sec_8k:0001213900-26-124969",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_8k:0001213900-26-122694",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_8k:0001213900-26-116484",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    }
+   ],
+   "depot_recent": "2026-11-30",
+   "depuis": "2026-12-01T04:15:10+00:00",
+   "derniere_info": "2026-11-30",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001213900-26-124971:P",
+       "points": 4.5,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      }
+     ],
+     "points": 4.5,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "Tempest Therapeutics, Inc.",
+   "note10": 8.8,
+   "note10_sans_bonus": 8.8,
+   "note10_sans_taille": 7.5,
+   "plus": 4.5,
+   "recent": true,
+   "score": 4.5,
+   "symbole": "TPST",
+   "taille": {
+    "actions": [
+     19995358,
+     "2026-11-13"
+    ],
+    "prix": [
+     "20261027",
+     0.51
+    ],
+    "seuils": {
+     "mois": "202609",
+     "p30": 2090.64,
+     "p70": 12588.71
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 10.2
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [],
    "depot_recent": "2026-11-27",
    "depuis": "2026-11-28T03:55:42+00:00",
    "derniere_info": "2026-11-27",
@@ -2084,71 +2330,6 @@
    },
    "contexte": [],
    "depot_recent": "2026-11-25",
-   "depuis": "2026-11-26T04:11:12+00:00",
-   "derniere_info": "2026-11-25",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 5,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001104659-26-132064:P",
-       "points": 4.01,
-       "regle": "achat_dirigeant",
-       "temps": 0.891
-      }
-     ],
-     "points": 4.01,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "DarioHealth Corp.",
-   "note10": 8.3,
-   "note10_sans_bonus": 8.3,
-   "note10_sans_taille": 7.2,
-   "plus": 4.01,
-   "recent": false,
-   "score": 4.01,
-   "symbole": "DRIO",
-   "taille": {
-    "actions": [
-     11287022,
-     "2026-11-12"
-    ],
-    "prix": [
-     "20261022",
-     3.68
-    ],
-    "seuils": {
-     "mois": "202609",
-     "p30": 2090.64,
-     "p70": 12588.71
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 41.5
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [],
-   "depot_recent": "2026-11-25",
    "depuis": "2026-11-24T06:05:36+00:00",
    "derniere_info": "2026-11-25",
    "groupes": [
@@ -2251,6 +2432,10 @@
     "plus": 1.0
    },
    "contexte": [
+    {
+     "id": "sec_13dg:0001193125-26-482346",
+     "pourquoi": "13D d'un déclarant qui n'est pas un gestionnaire de fonds (individu, compagnie, commanditaire de SPAC…) : l'étude ne porte pas sur ce cas."
+    },
     {
      "id": "sec_8k:0001193125-26-465667",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
@@ -2938,221 +3123,6 @@
     "taille": "petite",
     "valeur_m": 99.7
    }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [
-    {
-     "id": "sec_13dg:0001829126-26-012890",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_13dg:0001829126-26-012156",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_8k:0001628280-26-063811",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    }
-   ],
-   "depot_recent": "2026-11-25",
-   "depuis": "2026-11-26T04:11:12+00:00",
-   "derniere_info": "2026-11-25",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 5,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001628280-26-076003:P",
-       "points": 2.67,
-       "regle": "achat_dirigeant",
-       "temps": 0.891
-      },
-      {
-       "age": 11,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001628280-26-075135:P",
-       "points": 2.33,
-       "regle": "achat_dirigeant",
-       "temps": 0.776
-      },
-      {
-       "age": 18,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001628280-26-073398:P",
-       "points": 1.98,
-       "regle": "achat_dirigeant",
-       "temps": 0.66
-      },
-      {
-       "age": 21,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001628280-26-072331:P",
-       "points": 1.85,
-       "regle": "achat_dirigeant",
-       "temps": 0.616
-      },
-      {
-       "age": 61,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001628280-26-064003:P",
-       "points": 0.73,
-       "regle": "achat_dirigeant",
-       "temps": 0.244
-      }
-     ],
-     "points": 2.67,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "Advanced Flower Capital Inc.",
-   "note10": 7.2,
-   "note10_sans_bonus": 7.2,
-   "note10_sans_taille": 6.5,
-   "plus": 2.67,
-   "recent": false,
-   "score": 2.67,
-   "symbole": "AFCG",
-   "taille": {
-    "actions": [
-     22403782,
-     "2026-11-02"
-    ],
-    "prix": [
-     "20261027",
-     2.98
-    ],
-    "seuils": {
-     "mois": "202609",
-     "p30": 2090.64,
-     "p70": 12588.71
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 66.8
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [
-    {
-     "id": "sec_13dg:0001019432-26-000016",
-     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
-    }
-   ],
-   "depot_recent": "2026-11-25",
-   "depuis": "2026-11-25T04:55:28+00:00",
-   "derniere_info": "2026-11-25",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 5,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001193125-26-478691:P",
-       "points": 2.67,
-       "regle": "achat_dirigeant",
-       "temps": 0.891
-      },
-      {
-       "age": 6,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001193125-26-476497:P",
-       "points": 2.61,
-       "regle": "achat_dirigeant",
-       "temps": 0.871
-      }
-     ],
-     "points": 2.67,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "AMERICAN VANGUARD CORP",
-   "note10": 7.2,
-   "note10_sans_bonus": 7.2,
-   "note10_sans_taille": 6.5,
-   "plus": 2.67,
-   "recent": false,
-   "score": 2.67,
-   "symbole": "AVD",
-   "taille": {
-    "actions": [
-     29553079,
-     "2026-11-04"
-    ],
-    "prix": [
-     "20261013",
-     1.41
-    ],
-    "seuils": {
-     "mois": "202609",
-     "p30": 2090.64,
-     "p70": 12588.71
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 41.7
-   }
   }
  ],
  "evenements": {
@@ -3462,67 +3432,6 @@
    ],
    "title": "Dimensional Fund Advisors LP détient 5 % de Stride, Inc. (13G, placement passif)"
   },
-  "sec_13dg:0000807249-26-000096": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-25T04:59:06+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 1853238.0,
-    "amendement": "5",
-    "bourse": "Nasdaq",
-    "but_sous_evalue": false,
-    "cik_emetteur": "0001509470",
-    "cik_sujet_entete": "0001509470",
-    "date_evenement": "2026-11-23",
-    "declarant": "GABELLI FUNDS LLC",
-    "extrait_but": "The Reporting Persons file the long form Schedule 13D pursuant to Section 13d-1 of the Securities Exchange Act of 1934 (the \"Act\") even though they may be technically eligible to file the short form Schedule G. Because the Reporting Persons may regularly communicate with the Issuer's management, fil",
-    "nb_personnes": 8,
-    "nom_emetteur": "Neostellar Capital Corp.",
-    "pourcentage": 7.0,
-    "type": "SCHEDULE 13D/A",
-    "types_declarants": [
-     "CO",
-     "HC",
-     "IA",
-     "IN",
-     "OO"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "GABELLI FUNDS LLC",
-    "Neostellar Capital Corp."
-   ],
-   "id": "sec_13dg:0000807249-26-000096",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-11-23",
-   "official_id": "0000807249-26-000096",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1509470/000080724926000096/0000807249-26-000096-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-24",
-   "sha256": "8b4213212334e35e21f0998a0c5c3906512a21cb4237140a934d0e31315f1287",
-   "source": "sec_13dg",
-   "tickers": [
-    "NSLR"
-   ],
-   "title": "GABELLI FUNDS LLC détient 7 % de Neostellar Capital Corp. (13D, intentions actives, mise à jour n° 5)"
-  },
   "sec_13dg:0000902664-26-004629": {
    "amount_max": null,
    "amount_min": null,
@@ -3820,6 +3729,67 @@
    ],
    "title": "Adage Capital Management, L.P. détient 7,73 % de ProMIS Neurosciences Inc. (13G, placement passif)"
   },
+  "sec_13dg:0000919574-26-008224": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-21T03:18:18+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 0.0,
+    "amendement": "6",
+    "bourse": "NYSE",
+    "but_sous_evalue": false,
+    "cik_emetteur": "0001564180",
+    "cik_sujet_entete": "0001564180",
+    "date_evenement": "2026-11-20",
+    "declarant": "Astaris Capital Management LLP",
+    "extrait_but": "This Schedule 13D Amendment No. 6 is being filed in connection with the matters discussed below. On November 20, 2026 (the \"Closing Date\"), the Reporting Persons and Knutsen NYK Offshore Tankers AS, a Norway limited company (\"KNOT\"), entered into a Unit Purchase Agreement (the \"2026 Unit Purchase Ag",
+    "nb_personnes": 5,
+    "nom_emetteur": "KNOT Offshore Partners LP",
+    "pourcentage": 0.0,
+    "type": "SCHEDULE 13D/A",
+    "types_declarants": [
+     "CO",
+     "HC",
+     "IA",
+     "IN",
+     "PN"
+    ]
+   },
+   "direction": -1,
+   "entities": [
+    "Astaris Capital Management LLP",
+    "KNOT Offshore Partners LP"
+   ],
+   "id": "sec_13dg:0000919574-26-008224",
+   "kind": "sous_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-11-20",
+   "official_id": "0000919574-26-008224",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1564180/000091957426008224/0000919574-26-008224-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-20",
+   "sha256": "f5c5e9ba7c6a90387b0fffcc92d6dea5828b78a30a54f98819cb461a1a64b3d7",
+   "source": "sec_13dg",
+   "tickers": [
+    "KNOP"
+   ],
+   "title": "Astaris Capital Management LLP passe sous 5 % de KNOT Offshore Partners LP : il en détient maintenant 0 % (13D, intentions actives, mise à jour n° 6)"
+  },
   "sec_13dg:0000919574-26-008281": {
    "amount_max": null,
    "amount_min": null,
@@ -3936,63 +3906,6 @@
    ],
    "title": "SHIONOGI & CO LTD détient 7,1 % de Apnimed, Inc. (13G, placement passif)"
   },
-  "sec_13dg:0001019432-26-000016": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-24T06:09:04+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 1645339.0,
-    "amendement": null,
-    "bourse": "NYSE",
-    "but_sous_evalue": null,
-    "cik_emetteur": "0000005981",
-    "cik_sujet_entete": "0000005981",
-    "date_evenement": "2026-11-18",
-    "declarant": "Leviticus Partners LP",
-    "extrait_but": null,
-    "nb_personnes": 1,
-    "nom_emetteur": "AMERICAN VANGUARD CORP",
-    "pourcentage": 5.6,
-    "type": "SCHEDULE 13G",
-    "types_declarants": [
-     "IA"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "Leviticus Partners LP",
-    "AMERICAN VANGUARD CORP"
-   ],
-   "id": "sec_13dg:0001019432-26-000016",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-11-18",
-   "official_id": "0001019432-26-000016",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/5981/000101943226000016/0001019432-26-000016-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-23",
-   "sha256": "1139f09f99c48cf06932695f749fb5031db9306a1f80e1f85f7f03a8b309bfda",
-   "source": "sec_13dg",
-   "tickers": [
-    "AVD"
-   ],
-   "title": "Leviticus Partners LP détient 5,6 % de AMERICAN VANGUARD CORP (13G, placement passif)"
-  },
   "sec_13dg:0001050470-26-000019": {
    "amount_max": null,
    "amount_min": null,
@@ -4049,6 +3962,123 @@
     "GDRX"
    ],
    "title": "LSV ASSET MANAGEMENT détient 5,5 % de GoodRx Holdings, Inc. (13G, placement passif)"
+  },
+  "sec_13dg:0001085146-26-000958": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-01T04:18:19+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 1600000.0,
+    "amendement": null,
+    "bourse": "NYSE",
+    "but_sous_evalue": true,
+    "cik_emetteur": "0001564180",
+    "cik_sujet_entete": "0001564180",
+    "date_evenement": "2026-11-27",
+    "declarant": "683 Capital Partners, LP",
+    "extrait_but": "The Reporting Persons believe the Common Units are significantly undervalued and represent an attractive investment opportunity but have suffered due to acute governance failures at the Issuer.",
+    "nb_personnes": 6,
+    "nom_emetteur": "KNOT Offshore Partners LP",
+    "pourcentage": 4.8,
+    "type": "SCHEDULE 13D",
+    "types_declarants": [
+     "IA",
+     "IN",
+     "OO",
+     "PN"
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "683 Capital Partners, LP",
+    "KNOT Offshore Partners LP"
+   ],
+   "id": "sec_13dg:0001085146-26-000958",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-11-27",
+   "official_id": "0001085146-26-000958",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1564180/000108514626000958/0001085146-26-000958-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-30",
+   "sha256": "53dee946aa3ceefa867aef4d4075d79900950f830ea232436d2be1704657c0f8",
+   "source": "sec_13dg",
+   "tickers": [
+    "KNOP"
+   ],
+   "title": "683 Capital Partners, LP détient 4,8 % de KNOT Offshore Partners LP (13D, intentions actives)"
+  },
+  "sec_13dg:0001104659-26-122690": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-05T11:07:46+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 14000914.0,
+    "amendement": "7",
+    "bourse": "NYSE",
+    "but_sous_evalue": false,
+    "cik_emetteur": "0001564180",
+    "cik_sujet_entete": "0001564180",
+    "date_evenement": "2026-11-03",
+    "declarant": "Knutsen NYK Offshore Tankers AS",
+    "extrait_but": "The information contained in Item 3 above is incorporated herein by reference. KNOT acquired its Common Units (including any Common Units issuable upon conversion of the Class B Units and Series A Preferred Units) for investment purposes and (in the case of the original acquisition of the Subordinat",
+    "nb_personnes": 6,
+    "nom_emetteur": "KNOT Offshore Partners LP",
+    "pourcentage": 36.9,
+    "type": "SCHEDULE 13D/A",
+    "types_declarants": [
+     "OO"
+    ]
+   },
+   "direction": 0,
+   "entities": [
+    "Knutsen NYK Offshore Tankers AS",
+    "KNOT Offshore Partners LP"
+   ],
+   "id": "sec_13dg:0001104659-26-122690",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-11-03",
+   "official_id": "0001104659-26-122690",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926122690/0001104659-26-122690-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-04",
+   "sha256": "6379958b4d033fd76f5e1898e2f74d40dca8ae89a66822a10a99cfef3317230e",
+   "source": "sec_13dg",
+   "tickers": [
+    "KNOP"
+   ],
+   "title": "Knutsen NYK Offshore Tankers AS détient 36,9 % de KNOT Offshore Partners LP (13D, intentions actives, mise à jour n° 7)"
   },
   "sec_13dg:0001104659-26-127114": {
    "amount_max": null,
@@ -4107,6 +4137,63 @@
     "ADIG"
    ],
    "title": "CD&R Channel Holdings II, L.P. détient 19,7 % de ADI GLOBAL DISTRIBUTION INC. (13G, placement passif)"
+  },
+  "sec_13dg:0001104659-26-130660": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-21T03:18:19+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 16789984.0,
+    "amendement": "8",
+    "bourse": "NYSE",
+    "but_sous_evalue": false,
+    "cik_emetteur": "0001564180",
+    "cik_sujet_entete": "0001564180",
+    "date_evenement": "2026-11-20",
+    "declarant": "Knutsen NYK Offshore Tankers AS",
+    "extrait_but": "The information contained in Item 3 above is incorporated herein by reference. KNOT acquired its Common Units (including any Common Units issuable upon conversion of the Class B Units and Series A Preferred Units) for investment purposes and (in the case of the original acquisition of the Subordinat",
+    "nb_personnes": 6,
+    "nom_emetteur": "KNOT Offshore Partners LP",
+    "pourcentage": 44.3,
+    "type": "SCHEDULE 13D/A",
+    "types_declarants": [
+     "OO"
+    ]
+   },
+   "direction": 0,
+   "entities": [
+    "Knutsen NYK Offshore Tankers AS",
+    "KNOT Offshore Partners LP"
+   ],
+   "id": "sec_13dg:0001104659-26-130660",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-11-20",
+   "official_id": "0001104659-26-130660",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130660/0001104659-26-130660-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-20",
+   "sha256": "309a2495d149e23f2fbbeb5387c9974d20afd40966eb3d0602e24e7dafb3dee0",
+   "source": "sec_13dg",
+   "tickers": [
+    "KNOP"
+   ],
+   "title": "Knutsen NYK Offshore Tankers AS détient 44,3 % de KNOT Offshore Partners LP (13D, intentions actives, mise à jour n° 8)"
   },
   "sec_13dg:0001142031-26-000026": {
    "amount_max": null,
@@ -4279,6 +4366,63 @@
     "GDRX"
    ],
    "title": "Francisco Partners GP IV, L.P. détient 30,85 % de GoodRx Holdings, Inc. (13D, intentions actives, mise à jour n° 4)"
+  },
+  "sec_13dg:0001193125-26-482346": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-01T04:18:18+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 5424473.0,
+    "amendement": null,
+    "bourse": "Nasdaq",
+    "but_sous_evalue": false,
+    "cik_emetteur": "0001341235",
+    "cik_sujet_entete": "0001341235",
+    "date_evenement": "2026-11-20",
+    "declarant": "Todd C. Brady",
+    "extrait_but": "The information contained in Item 3 of this Schedule 13D is incorporated herein by reference. The Reporting Person, in his capacity as the President and Chief Executive Officer and member of the Board of Directors of the Issuer (the \"Board\"), may participate in deliberations of management and the Bo",
+    "nb_personnes": 1,
+    "nom_emetteur": "Aldeyra Therapeutics, Inc.",
+    "pourcentage": 8.5,
+    "type": "SCHEDULE 13D",
+    "types_declarants": [
+     "IN"
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Todd C. Brady",
+    "Aldeyra Therapeutics, Inc."
+   ],
+   "id": "sec_13dg:0001193125-26-482346",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-11-20",
+   "official_id": "0001193125-26-482346",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1341235/000119312526482346/0001193125-26-482346-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-30",
+   "sha256": "9295aa68d93969ff8e8c17abdd16499e1bb87248ff284e95d317db99e20bf1cc",
+   "source": "sec_13dg",
+   "tickers": [
+    "ALDX"
+   ],
+   "title": "Todd C. Brady détient 8,5 % de Aldeyra Therapeutics, Inc. (13D, intentions actives)"
   },
   "sec_13dg:0001213900-26-118179": {
    "amount_max": null,
@@ -4517,177 +4661,6 @@
     "PAL"
    ],
    "title": "Diamond Hill Capital Management, LLC (Investment Advisor) détient 5,9 % de Proficient Auto Logistics, Inc (13G, placement passif)"
-  },
-  "sec_13dg:0001493152-26-052855": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-18T03:48:39+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 4271275.0,
-    "amendement": null,
-    "bourse": "NYSE",
-    "but_sous_evalue": false,
-    "cik_emetteur": "0001337298",
-    "cik_sujet_entete": "0001337298",
-    "date_evenement": "2026-11-13",
-    "declarant": "222 Capital, U/I dated March 25, 2003",
-    "extrait_but": "The information included in Item 3 of this Schedule 13D is incorporated herein by reference. General The Reporting Persons intend to review their investments in the Issuer on a continuing basis. Any actions the Reporting Persons might undertake will be dependent upon the Reporting Persons' review of",
-    "nb_personnes": 4,
-    "nom_emetteur": "FutureFuel Corp.",
-    "pourcentage": 9.7,
-    "type": "SCHEDULE 13D",
-    "types_declarants": [
-     "OO"
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "222 Capital, U/I dated March 25, 2003",
-    "FutureFuel Corp."
-   ],
-   "id": "sec_13dg:0001493152-26-052855",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-11-13",
-   "official_id": "0001493152-26-052855",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1337298/000149315226052855/0001493152-26-052855-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-17",
-   "sha256": "7b95b64c0636343f4330f3baeb426054d805831a6c3dd1abd0f18b1d9ea70dec",
-   "source": "sec_13dg",
-   "tickers": [
-    "FF"
-   ],
-   "title": "222 Capital, U/I dated March 25, 2003 détient 9,7 % de FutureFuel Corp. (13D, intentions actives)"
-  },
-  "sec_13dg:0001829126-26-012156": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-10T04:19:56+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 7308514.0,
-    "amendement": "10",
-    "bourse": "Nasdaq",
-    "but_sous_evalue": null,
-    "cik_emetteur": "0001822523",
-    "cik_sujet_entete": "0001822523",
-    "date_evenement": "2026-11-06",
-    "declarant": "Leonard M. Tannenbaum",
-    "extrait_but": null,
-    "nb_personnes": 1,
-    "nom_emetteur": "Advanced Flower Capital Inc.",
-    "pourcentage": 32.6,
-    "type": "SCHEDULE 13D/A",
-    "types_declarants": [
-     "IN"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "Leonard M. Tannenbaum",
-    "Advanced Flower Capital Inc."
-   ],
-   "id": "sec_13dg:0001829126-26-012156",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-11-06",
-   "official_id": "0001829126-26-012156",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1822523/000182912626012156/0001829126-26-012156-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-09",
-   "sha256": "92c68e4206338b77499fa36f150864c523ebd9a791dbf55eef19a79a81e9b003",
-   "source": "sec_13dg",
-   "tickers": [
-    "AFCG"
-   ],
-   "title": "Leonard M. Tannenbaum détient 32,6 % de Advanced Flower Capital Inc. (13D, intentions actives, mise à jour n° 10)"
-  },
-  "sec_13dg:0001829126-26-012890": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-26T04:14:02+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 7528851.0,
-    "amendement": "11",
-    "bourse": "Nasdaq",
-    "but_sous_evalue": null,
-    "cik_emetteur": "0001822523",
-    "cik_sujet_entete": "0001822523",
-    "date_evenement": "2026-11-24",
-    "declarant": "Leonard M. Tannenbaum",
-    "extrait_but": null,
-    "nb_personnes": 1,
-    "nom_emetteur": "Advanced Flower Capital Inc.",
-    "pourcentage": 33.7,
-    "type": "SCHEDULE 13D/A",
-    "types_declarants": [
-     "IN"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "Leonard M. Tannenbaum",
-    "Advanced Flower Capital Inc."
-   ],
-   "id": "sec_13dg:0001829126-26-012890",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-11-24",
-   "official_id": "0001829126-26-012890",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1822523/000182912626012890/0001829126-26-012890-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-25",
-   "sha256": "43902eb596bb97c82a4fc69316649b7c87a64be5dc555411f066ebad7c438d4a",
-   "source": "sec_13dg",
-   "tickers": [
-    "AFCG"
-   ],
-   "title": "Leonard M. Tannenbaum détient 33,7 % de Advanced Flower Capital Inc. (13D, intentions actives, mise à jour n° 11)"
   },
   "sec_13dg:0001834600-26-000033": {
    "amount_max": null,
@@ -6601,6 +6574,57 @@
    ],
    "title": "Drilling Tools International Corp : contrat important signé"
   },
+  "sec_8k:0001213900-26-116484": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-11-07T10:23:19+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0001544227",
+    "items": [
+     {
+      "direction": -1,
+      "item": "3.01",
+      "libelle": "avis de retrait de la bourse",
+      "officiel": "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Tempest Therapeutics, Inc."
+   ],
+   "id": "sec_8k:0001213900-26-116484",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-11-04",
+   "official_id": "0001213900-26-116484",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1544227/000121390026116484/0001213900-26-116484-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-06",
+   "sha256": "1c3735f342a9bc944cbcebea59390fdeecb53597cdbdadc98744d68eb09131d5",
+   "source": "sec_8k",
+   "tickers": [
+    "TPST"
+   ],
+   "title": "Tempest Therapeutics, Inc. : avis de retrait de la bourse"
+  },
   "sec_8k:0001213900-26-117213": {
    "amount_max": null,
    "amount_min": null,
@@ -6651,6 +6675,57 @@
     "CRMD"
    ],
    "title": "CorMedix Inc. : contrat important signé"
+  },
+  "sec_8k:0001213900-26-122694": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-11-21T03:17:44+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0001544227",
+    "items": [
+     {
+      "direction": -1,
+      "item": "3.01",
+      "libelle": "avis de retrait de la bourse",
+      "officiel": "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Tempest Therapeutics, Inc."
+   ],
+   "id": "sec_8k:0001213900-26-122694",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-11-17",
+   "official_id": "0001213900-26-122694",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1544227/000121390026122694/0001213900-26-122694-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-20",
+   "sha256": "f838ecc6937698d552a7646d6ae66bea65381fba25fceca5a58dd5eb7fcf0d65",
+   "source": "sec_8k",
+   "tickers": [
+    "TPST"
+   ],
+   "title": "Tempest Therapeutics, Inc. : avis de retrait de la bourse"
   },
   "sec_8k:0001213900-26-123421": {
    "amount_max": null,
@@ -6708,6 +6783,57 @@
     "PAL"
    ],
    "title": "Proficient Auto Logistics, Inc : contrat important signé + contrat important résilié"
+  },
+  "sec_8k:0001213900-26-124969": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-01T04:17:45+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0001544227",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": 0,
+   "entities": [
+    "Tempest Therapeutics, Inc."
+   ],
+   "id": "sec_8k:0001213900-26-124969",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-11-29",
+   "official_id": "0001213900-26-124969",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1544227/000121390026124969/0001213900-26-124969-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-30",
+   "sha256": "6d8a0942c5738c5064e7d3383b0692bb6184bbb190470588264fcc426414aea7",
+   "source": "sec_8k",
+   "tickers": [
+    "TPST"
+   ],
+   "title": "Tempest Therapeutics, Inc. : contrat important signé"
   },
   "sec_8k:0001477932-26-007287": {
    "amount_max": null,
@@ -6810,108 +6936,6 @@
     "SIDU"
    ],
    "title": "Sidus Space Inc. : états financiers passés à ne plus croire"
-  },
-  "sec_8k:0001493152-26-054227": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-11-26T04:13:32+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0001509470",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "Neostellar Capital Corp."
-   ],
-   "id": "sec_8k:0001493152-26-054227",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-11-25",
-   "official_id": "0001493152-26-054227",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226054227/0001493152-26-054227-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-25",
-   "sha256": "d49d5484bd56a4dd532e32a622d068b21ac37235596c91fc75658fcefb3911f5",
-   "source": "sec_8k",
-   "tickers": [
-    "NSLR"
-   ],
-   "title": "Neostellar Capital Corp. : contrat important signé"
-  },
-  "sec_8k:0001628280-26-063811": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-02T20:01:35+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0001822523",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "Advanced Flower Capital Inc."
-   ],
-   "id": "sec_8k:0001628280-26-063811",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-09-25",
-   "official_id": "0001628280-26-063811",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1822523/000162828026063811/0001628280-26-063811-index.htm",
-   "parser_version": "sec-2",
-   "published_on": "2026-09-29",
-   "sha256": "42362c23c9d3f9cc3447a52c0137e27899d79c6438ae916eb16c0cd96f4d012b",
-   "source": "sec_8k",
-   "tickers": [
-    "AFCG"
-   ],
-   "title": "Advanced Flower Capital Inc. : contrat important signé"
   },
   "sec_8k:0001628280-26-069090": {
    "amount_max": null,
@@ -8048,6 +8072,160 @@
    ],
    "title": "Da Shengwei (Sean) (CEO) achète 50 132 actions de AMC Robotics Corp"
   },
+  "sec_form4:0001104659-26-122691:P": {
+   "amount_max": 43499993.04,
+   "amount_min": 43499993.04,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-05T11:04:11+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 2083333.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001564180",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 20.88,
+    "proprietaires_cik": [
+     "1681573"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "KNOP",
+    "symboles_sec": [
+     "KNOP"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 2083333.0,
+      "apres": 3541666.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-03",
+      "hors_bourse": null,
+      "prix": 20.88,
+      "titre_valeur": "Series A Preferred Units"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Seglem Trygve",
+    "KNOT Offshore Partners LP"
+   ],
+   "id": "sec_form4:0001104659-26-122691:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-03",
+   "official_id": "0001104659-26-122691:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926122691/0001104659-26-122691-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-04",
+   "sha256": "e8e9e32a728e947e82a5548996117bf8e4d27dcabcf3d68410be8a2a823be68f",
+   "source": "sec_form4",
+   "tickers": [
+    "KNOP"
+   ],
+   "title": "Seglem Trygve (administrateur) achète 2 083 333 actions de KNOT Offshore Partners LP"
+  },
+  "sec_form4:0001104659-26-130671:P": {
+   "amount_max": 34863375.0,
+   "amount_min": 34863375.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-21T03:16:04+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 2789070.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001564180",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 12.5,
+    "proprietaires_cik": [
+     "1681573"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "KNOP",
+    "symboles_sec": [
+     "KNOP"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 2789070.0,
+      "apres": 12450325.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-20",
+      "hors_bourse": null,
+      "prix": 12.5,
+      "titre_valeur": "Common Units"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Seglem Trygve",
+    "KNOT Offshore Partners LP"
+   ],
+   "id": "sec_form4:0001104659-26-130671:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-20",
+   "official_id": "0001104659-26-130671:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-20",
+   "sha256": "e5fec33556beb93c08956f347c2c42a0c44dc4f6c95221bf4867696b9f2edfff",
+   "source": "sec_form4",
+   "tickers": [
+    "KNOP"
+   ],
+   "title": "Seglem Trygve (administrateur) achète 2 789 070 actions de KNOT Offshore Partners LP"
+  },
   "sec_form4:0001104659-26-130786:P": {
    "amount_max": 49047.06,
    "amount_min": 49047.06,
@@ -8892,6 +9070,188 @@
     "TMC"
    ],
    "title": "Barron Gerard (Chairman & CEO) achète 20 000 actions de TMC the metals Co Inc."
+  },
+  "sec_form4:0001104659-26-132575:P": {
+   "amount_max": 64990.0,
+   "amount_min": 64990.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-01T04:16:11+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 10000.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001526113",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 6.499,
+    "proprietaires_cik": [
+     "2015021"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "GNL",
+    "symboles_sec": [
+     "GNL",
+     "GNL-PA",
+     "GNL-PB",
+     "GNL-PD",
+     "GNL-PE"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 10000.0,
+      "apres": 74339.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-27",
+      "hors_bourse": null,
+      "prix": 6.499,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Monahan Michael J. U.",
+    "Global Net Lease, Inc."
+   ],
+   "id": "sec_form4:0001104659-26-132575:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-27",
+   "official_id": "0001104659-26-132575:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1526113/000110465926132575/0001104659-26-132575-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-30",
+   "sha256": "2c78cae75095dab377a18d1baf358013cb68bc872a0d60814964117c852a69d7",
+   "source": "sec_form4",
+   "tickers": [
+    "GNL"
+   ],
+   "title": "Monahan Michael J. U. (administrateur) achète 10 000 actions de Global Net Lease, Inc."
+  },
+  "sec_form4:0001104659-26-132811:P": {
+   "amount_max": 40297.0,
+   "amount_min": 40297.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-01T04:16:12+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 25000.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001533998",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 1.6119,
+    "proprietaires_cik": [
+     "1817012"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "DRIO",
+    "symboles_sec": [
+     "DRIO"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 10000.0,
+      "apres": 97026.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-25",
+      "hors_bourse": null,
+      "prix": 1.5813,
+      "titre_valeur": "Common Stock"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 10000.0,
+      "apres": 107026.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-25",
+      "hors_bourse": null,
+      "prix": 1.6384,
+      "titre_valeur": "Common Stock"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 5000.0,
+      "apres": 112026.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-25",
+      "hors_bourse": null,
+      "prix": 1.62,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Matheis Dennis",
+    "DarioHealth Corp."
+   ],
+   "id": "sec_form4:0001104659-26-132811:P",
+   "kind": "achat_initie",
+   "notes": [
+    "Déclaré en retard : 3 jours ouvrables après la transaction (limite légale : 2)."
+   ],
+   "occurred_on": "2026-11-25",
+   "official_id": "0001104659-26-132811:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132811/0001104659-26-132811-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-30",
+   "sha256": "71c4221d410e3714f86d3e644d4639793a3c3e36de27141ae70a1cea63ae7463",
+   "source": "sec_form4",
+   "tickers": [
+    "DRIO"
+   ],
+   "title": "Matheis Dennis (administrateur) achète 25 000 actions de DarioHealth Corp."
   },
   "sec_form4:0001140361-26-042891:P": {
    "amount_max": 52600.0,
@@ -11016,83 +11376,6 @@
    ],
    "title": "Brady Todd C (President and CEO) achète 300 000 actions de Aldeyra Therapeutics, Inc."
   },
-  "sec_form4:0001193125-26-476497:P": {
-   "amount_max": 45698.0,
-   "amount_min": 45698.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-25T04:57:29+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 62600.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0000005981",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 0.73,
-    "proprietaires_cik": [
-     "1937544"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "AVD",
-    "symboles_sec": [
-     "AVD"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 62600.0,
-      "apres": 286177.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-23",
-      "hors_bourse": null,
-      "prix": 0.73,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Gottschalk Patrick E",
-    "AMERICAN VANGUARD CORP"
-   ],
-   "id": "sec_form4:0001193125-26-476497:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-23",
-   "official_id": "0001193125-26-476497:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/5981/000119312526476497/0001193125-26-476497-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-24",
-   "sha256": "124a6b5891f9279da75ad22026f6a0024bbe3d4301e1a42b660abe457096f0f8",
-   "source": "sec_form4",
-   "tickers": [
-    "AVD"
-   ],
-   "title": "Gottschalk Patrick E (administrateur) achète 62 600 actions de AMERICAN VANGUARD CORP"
-  },
   "sec_form4:0001193125-26-476734:P": {
    "amount_max": 86366.0,
    "amount_min": 86366.0,
@@ -11180,83 +11463,6 @@
     "MX"
    ],
    "title": "LEE CHAE (Chief Executive Officer) achète 40 000 actions de MAGNACHIP SEMICONDUCTOR Corp"
-  },
-  "sec_form4:0001193125-26-478691:P": {
-   "amount_max": 98098.0,
-   "amount_min": 98098.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-26T04:12:48+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 127400.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0000005981",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 0.77,
-    "proprietaires_cik": [
-     "1937544"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "AVD",
-    "symboles_sec": [
-     "AVD"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 127400.0,
-      "apres": 413577.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-24",
-      "hors_bourse": null,
-      "prix": 0.77,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Gottschalk Patrick E",
-    "AMERICAN VANGUARD CORP"
-   ],
-   "id": "sec_form4:0001193125-26-478691:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-24",
-   "official_id": "0001193125-26-478691:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/5981/000119312526478691/0001193125-26-478691-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-25",
-   "sha256": "21c6e4d2358d7465654656caa854d82ef58e6eccec7175db02f222074964850d",
-   "source": "sec_form4",
-   "tickers": [
-    "AVD"
-   ],
-   "title": "Gottschalk Patrick E (administrateur) achète 127 400 actions de AMERICAN VANGUARD CORP"
   },
   "sec_form4:0001193125-26-480461:P": {
    "amount_max": 48300.0,
@@ -12920,6 +13126,83 @@
    ],
    "title": "Lefkowitz Steven W (administrateur) achète 11 500 actions de CorMedix Inc."
   },
+  "sec_form4:0001213900-26-124971:P": {
+   "amount_max": 999999.93,
+   "amount_min": 999999.93,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-01T04:16:13+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 3683241.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001544227",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 0.2715,
+    "proprietaires_cik": [
+     "1931356"
+    ],
+    "roles": [
+     "President and CEO"
+    ],
+    "symbole_declare": "TPST",
+    "symboles_sec": [
+     "TPST"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 3683241.0,
+      "apres": 3914723.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-29",
+      "hors_bourse": null,
+      "prix": 0.2715,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Angel Matthew",
+    "Tempest Therapeutics, Inc."
+   ],
+   "id": "sec_form4:0001213900-26-124971:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-29",
+   "official_id": "0001213900-26-124971:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1544227/000121390026124971/0001213900-26-124971-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-30",
+   "sha256": "543d4ff2d324eca3ec3519ff0363d539cf1aa3a2f8cebafb27dee440631e0f09",
+   "source": "sec_form4",
+   "tickers": [
+    "TPST"
+   ],
+   "title": "Angel Matthew (President and CEO) achète 3 683 241 actions de Tempest Therapeutics, Inc."
+  },
   "sec_form4:0001236849-26-000015:P": {
    "amount_max": 57790.0,
    "amount_min": 57790.0,
@@ -13635,6 +13918,83 @@
    ],
    "title": "Williams Eugene (administrateur) achète 26 500 actions de ProMIS Neurosciences Inc."
   },
+  "sec_form4:0001414260-26-000006:P": {
+   "amount_max": 125688.12,
+   "amount_min": 125688.12,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-26T04:11:49+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 7617.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001441236",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 16.501,
+    "proprietaires_cik": [
+     "1414260"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "CLW",
+    "symboles_sec": [
+     "CLW"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 7617.0,
+      "apres": 7617.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-24",
+      "hors_bourse": null,
+      "prix": 16.501,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "TOELDTE ALEXANDER",
+    "Clearwater Paper Corp"
+   ],
+   "id": "sec_form4:0001414260-26-000006:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-24",
+   "official_id": "0001414260-26-000006:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1441236/000141426026000006/0001414260-26-000006-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-25",
+   "sha256": "7577c7ac6113e4a6d485ed8bfe11af9b92d9fa0cef00bdf1ecc757123fc6df71",
+   "source": "sec_form4",
+   "tickers": [
+    "CLW"
+   ],
+   "title": "TOELDTE ALEXANDER (administrateur) achète 7 617 actions de Clearwater Paper Corp"
+  },
   "sec_form4:0001437749-26-031597:P": {
    "amount_max": 78196.44,
    "amount_min": 78196.44,
@@ -13788,391 +14148,6 @@
     "FLNA"
    ],
    "title": "Barry Richard (President & CEO) achète 306 813 actions de FILANA THERAPEUTICS, INC."
-  },
-  "sec_form4:0001437749-26-036876:P": {
-   "amount_max": 30315.0,
-   "amount_min": 30315.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-14T10:36:57+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 10750.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0001337298",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 2.82,
-    "proprietaires_cik": [
-     "1561858"
-    ],
-    "roles": [
-     "Chief Financial Officer"
-    ],
-    "symbole_declare": "FF",
-    "symboles_sec": [
-     "FF"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 10750.0,
-      "apres": 35045.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-12",
-      "hors_bourse": null,
-      "prix": 2.82,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "SPARKS ROSE",
-    "FutureFuel Corp."
-   ],
-   "id": "sec_form4:0001437749-26-036876:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-12",
-   "official_id": "0001437749-26-036876:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926036876/0001437749-26-036876-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-13",
-   "sha256": "caedf2af37d612310299c1142cde324b03fb3d0f780ba6daa840dde9e389a521",
-   "source": "sec_form4",
-   "tickers": [
-    "FF"
-   ],
-   "title": "SPARKS ROSE (Chief Financial Officer) achète 10 750 actions de FutureFuel Corp."
-  },
-  "sec_form4:0001437749-26-036877:P": {
-   "amount_max": 136066.4,
-   "amount_min": 136066.4,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-14T10:36:59+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 48080.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0001337298",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 2.83,
-    "proprietaires_cik": [
-     "2035380"
-    ],
-    "roles": [
-     "Chief Executive Officer"
-    ],
-    "symbole_declare": "FF",
-    "symboles_sec": [
-     "FF"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 48080.0,
-      "apres": 83080.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-12",
-      "hors_bourse": null,
-      "prix": 2.83,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Polet Roeland",
-    "FutureFuel Corp."
-   ],
-   "id": "sec_form4:0001437749-26-036877:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-12",
-   "official_id": "0001437749-26-036877:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926036877/0001437749-26-036877-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-13",
-   "sha256": "df4edcc4ceac3e3cc96a1e4dd335eb4c75df72d59877663cee2b0731a8c66bc5",
-   "source": "sec_form4",
-   "tickers": [
-    "FF"
-   ],
-   "title": "Polet Roeland (Chief Executive Officer) achète 48 080 actions de FutureFuel Corp."
-  },
-  "sec_form4:0001437749-26-036878:P": {
-   "amount_max": 28200.0,
-   "amount_min": 28200.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-14T10:36:59+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 10000.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0001337298",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 2.82,
-    "proprietaires_cik": [
-     "1687901"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "FF",
-    "symboles_sec": [
-     "FF"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 10000.0,
-      "apres": 15000.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-12",
-      "hors_bourse": null,
-      "prix": 2.82,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Butcher Pamela R",
-    "FutureFuel Corp."
-   ],
-   "id": "sec_form4:0001437749-26-036878:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-12",
-   "official_id": "0001437749-26-036878:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926036878/0001437749-26-036878-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-13",
-   "sha256": "7bde5d486c9dd1ce07ac6578f5f175d991a0a23637b22b5bd0b5467c1b5ab6c5",
-   "source": "sec_form4",
-   "tickers": [
-    "FF"
-   ],
-   "title": "Butcher Pamela R (administrateur) achète 10 000 actions de FutureFuel Corp."
-  },
-  "sec_form4:0001437749-26-036880:P": {
-   "amount_max": 113200.0,
-   "amount_min": 113200.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-14T10:36:59+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 40000.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0001337298",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 2.83,
-    "proprietaires_cik": [
-     "1429920"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "FF",
-    "symboles_sec": [
-     "FF"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 40000.0,
-      "apres": 50000.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-12",
-      "hors_bourse": null,
-      "prix": 2.83,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Bedell Donald C.",
-    "FutureFuel Corp."
-   ],
-   "id": "sec_form4:0001437749-26-036880:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-12",
-   "official_id": "0001437749-26-036880:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926036880/0001437749-26-036880-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-13",
-   "sha256": "20e5c3c5dea4e6575d9d461b9e1cbf30d10df398039f584ecb5669d1e7b6bb12",
-   "source": "sec_form4",
-   "tickers": [
-    "FF"
-   ],
-   "title": "Bedell Donald C. (administrateur) achète 40 000 actions de FutureFuel Corp."
-  },
-  "sec_form4:0001437749-26-037160:P": {
-   "amount_max": 284000.0,
-   "amount_min": 284000.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-17T04:31:38+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 100000.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0001337298",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 2.84,
-    "proprietaires_cik": [
-     "1203674"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "FF",
-    "symboles_sec": [
-     "FF"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 100000.0,
-      "apres": 110000.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-12",
-      "hors_bourse": null,
-      "prix": 2.84,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "KRUSZEWSKI RONALD J",
-    "FutureFuel Corp."
-   ],
-   "id": "sec_form4:0001437749-26-037160:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-12",
-   "official_id": "0001437749-26-037160:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1337298/000143774926037160/0001437749-26-037160-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-16",
-   "sha256": "32315ecf745d15ff2249091336715f444719755c74dc5f68a263ecb57bafca20",
-   "source": "sec_form4",
-   "tickers": [
-    "FF"
-   ],
-   "title": "KRUSZEWSKI RONALD J (administrateur) achète 100 000 actions de FutureFuel Corp."
   },
   "sec_form4:0001437749-26-037544:P": {
    "amount_max": 55924.5,
@@ -14569,6 +14544,85 @@
     "FLNA"
    ],
    "title": "Barry Richard (President & CEO) achète 86 796 actions de FILANA THERAPEUTICS, INC."
+  },
+  "sec_form4:0001437749-26-038400:P": {
+   "amount_max": 59500.0,
+   "amount_min": 59500.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-01T04:15:46+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 35000.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001507957",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 1.7,
+    "proprietaires_cik": [
+     "1263268"
+    ],
+    "roles": [
+     "President and CEO"
+    ],
+    "symbole_declare": "IPWR",
+    "symboles_sec": [
+     "IPWR"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 35000.0,
+      "apres": 415927.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-20",
+      "hors_bourse": null,
+      "prix": 1.7,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "SOMO DAVID M",
+    "Ideal Power Inc."
+   ],
+   "id": "sec_form4:0001437749-26-038400:P",
+   "kind": "achat_initie",
+   "notes": [
+    "Déclaré en retard : 6 jours ouvrables après la transaction (limite légale : 2)."
+   ],
+   "occurred_on": "2026-11-20",
+   "official_id": "0001437749-26-038400:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1507957/000143774926038400/0001437749-26-038400-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-30",
+   "sha256": "244f6b0d7752a1d859ee951a69a95d5f508e65b5f2756160a4a730ebf4154c2a",
+   "source": "sec_form4",
+   "tickers": [
+    "IPWR"
+   ],
+   "title": "SOMO DAVID M (President and CEO) achète 35 000 actions de Ideal Power Inc."
   },
   "sec_form4:0001464667-26-000005:P": {
    "amount_max": 85806.0,
@@ -15011,162 +15065,6 @@
    ],
    "title": "RAN ASSAF (President and CEO) achète 10 000 actions de MANHATTAN BRIDGE CAPITAL, INC"
   },
-  "sec_form4:0001493152-26-050692:P": {
-   "amount_max": 115200.0,
-   "amount_min": 115200.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-10T04:12:53+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 20000.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001509470",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 5.76,
-    "proprietaires_cik": [
-     "1476217"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "NSLR",
-    "symboles_sec": [
-     "NSLR",
-     "NSLRL"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 20000.0,
-      "apres": 125815.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-06",
-      "hors_bourse": null,
-      "prix": 5.76,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Potter Leonard",
-    "Neostellar Capital Corp."
-   ],
-   "id": "sec_form4:0001493152-26-050692:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-06",
-   "official_id": "0001493152-26-050692:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226050692/0001493152-26-050692-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-09",
-   "sha256": "58e7b43c1d06dcdfebea58b3f8101a163a6905112ebf84d7cc4169e2068bdc6b",
-   "source": "sec_form4",
-   "tickers": [
-    "NSLR"
-   ],
-   "title": "Potter Leonard (administrateur) achète 20 000 actions de Neostellar Capital Corp."
-  },
-  "sec_form4:0001493152-26-051304:P": {
-   "amount_max": 30500.0,
-   "amount_min": 30500.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-13T11:08:48+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 5000.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001509470",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 6.1,
-    "proprietaires_cik": [
-     "1361226"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "NSLR",
-    "symboles_sec": [
-     "NSLR",
-     "NSLRL"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 5000.0,
-      "apres": 73950.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-11",
-      "hors_bourse": null,
-      "prix": 6.1,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Mazur Marc",
-    "Neostellar Capital Corp."
-   ],
-   "id": "sec_form4:0001493152-26-051304:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-11",
-   "official_id": "0001493152-26-051304:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226051304/0001493152-26-051304-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-12",
-   "sha256": "2c1ac93eb2c475c5c4878a6e69419c1d559c311b4a404c23718efd4f19f97ed4",
-   "source": "sec_form4",
-   "tickers": [
-    "NSLR"
-   ],
-   "title": "Mazur Marc (administrateur) achète 5 000 actions de Neostellar Capital Corp."
-  },
   "sec_form4:0001493152-26-051673:P": {
    "amount_max": 79487.5,
    "amount_min": 79487.5,
@@ -15364,106 +15262,6 @@
     "LOAN"
    ],
    "title": "RAN ASSAF (President and CEO) achète 10 000 actions de MANHATTAN BRIDGE CAPITAL, INC"
-  },
-  "sec_form4:0001493152-26-052459:P": {
-   "amount_max": 994000.0,
-   "amount_min": 994000.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-17T04:32:02+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 165000.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001509470",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 6.0242,
-    "proprietaires_cik": [
-     "1322402"
-    ],
-    "roles": [
-     "Chairman, CEO and President"
-    ],
-    "symbole_declare": "NSLR",
-    "symboles_sec": [
-     "NSLR",
-     "NSLRL"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 65000.0,
-      "apres": 65000.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-12",
-      "hors_bourse": null,
-      "prix": 6.08,
-      "titre_valeur": "Common Stock"
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 65000.0,
-      "apres": 130000.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-13",
-      "hors_bourse": null,
-      "prix": 6.1,
-      "titre_valeur": "Common Stock"
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 35000.0,
-      "apres": 165000.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-16",
-      "hors_bourse": null,
-      "prix": 5.78,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Klein Mark D",
-    "Neostellar Capital Corp."
-   ],
-   "id": "sec_form4:0001493152-26-052459:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-12",
-   "official_id": "0001493152-26-052459:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226052459/0001493152-26-052459-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-16",
-   "sha256": "9870b7ddb062ccf46af81ef27ef7ef30fcdaa7c76d4a8c0d5ff41d89801cf671",
-   "source": "sec_form4",
-   "tickers": [
-    "NSLR"
-   ],
-   "title": "Klein Mark D (Chairman, CEO and President) achète 165 000 actions de Neostellar Capital Corp."
   },
   "sec_form4:0001493152-26-052696:P": {
    "amount_max": 46485.0,
@@ -15894,273 +15692,6 @@
    ],
    "title": "Shepherd Brian A. (administrateur) achète 22 000 actions de Stride, Inc."
   },
-  "sec_form4:0001628280-26-064003:P": {
-   "amount_max": 344047.49,
-   "amount_min": 344047.49,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-03T03:16:14+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 95397.0,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001822523",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 3.6065,
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "AFCG",
-    "symboles_sec": [
-     "AFCG"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 10673.0,
-      "apres": 7024890.0,
-      "code": "P",
-      "date": "2026-09-28",
-      "hors_bourse": null,
-      "prix": 3.57
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 40081.0,
-      "apres": 7064971.0,
-      "code": "P",
-      "date": "2026-09-29",
-      "hors_bourse": null,
-      "prix": 3.59
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 44643.0,
-      "apres": 7109614.0,
-      "code": "P",
-      "date": "2026-09-30",
-      "hors_bourse": null,
-      "prix": 3.63
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "TANNENBAUM LEONARD M",
-    "Advanced Flower Capital Inc."
-   ],
-   "id": "sec_form4:0001628280-26-064003:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-09-28",
-   "official_id": "0001628280-26-064003:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1822523/000162828026064003/0001628280-26-064003-index.htm",
-   "parser_version": "sec-6",
-   "published_on": "2026-09-30",
-   "sha256": "34673b274c89ca396ea169f72143a6cc6a352d5991fe8ee31c85db85b38aa2a7",
-   "source": "sec_form4",
-   "tickers": [
-    "AFCG"
-   ],
-   "title": "TANNENBAUM LEONARD M (administrateur) achète 95 397 actions de Advanced Flower Capital Inc."
-  },
-  "sec_form4:0001628280-26-072331:P": {
-   "amount_max": 56980.0,
-   "amount_min": 56980.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-10T04:10:39+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 18500.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001822523",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 3.08,
-    "proprietaires_cik": [
-     "1200461"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "AFCG",
-    "symboles_sec": [
-     "AFCG"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 18500.0,
-      "apres": 7128114.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-06",
-      "hors_bourse": null,
-      "prix": 3.08,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "TANNENBAUM LEONARD M",
-    "Advanced Flower Capital Inc."
-   ],
-   "id": "sec_form4:0001628280-26-072331:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-06",
-   "official_id": "0001628280-26-072331:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1822523/000162828026072331/0001628280-26-072331-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-09",
-   "sha256": "17c7b5e731cf518780dc93490a17fa6e2834694dafb353fc13cdbdd2f9308438",
-   "source": "sec_form4",
-   "tickers": [
-    "AFCG"
-   ],
-   "title": "TANNENBAUM LEONARD M (administrateur) achète 18 500 actions de Advanced Flower Capital Inc."
-  },
-  "sec_form4:0001628280-26-073398:P": {
-   "amount_max": 100827.36,
-   "amount_min": 100827.36,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-13T11:08:03+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 29982.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001822523",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 3.3629,
-    "proprietaires_cik": [
-     "1200461"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "AFCG",
-    "symboles_sec": [
-     "AFCG"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 8905.0,
-      "apres": 7137019.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-09",
-      "hors_bourse": null,
-      "prix": 3.22,
-      "titre_valeur": "Common Stock"
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 20203.0,
-      "apres": 7157222.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-10",
-      "hors_bourse": null,
-      "prix": 3.42,
-      "titre_valeur": "Common Stock"
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 874.0,
-      "apres": 7158096.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-11",
-      "hors_bourse": null,
-      "prix": 3.5,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "TANNENBAUM LEONARD M",
-    "Advanced Flower Capital Inc."
-   ],
-   "id": "sec_form4:0001628280-26-073398:P",
-   "kind": "achat_initie",
-   "notes": [
-    "Déclaré en retard : 3 jours ouvrables après la transaction (limite légale : 2)."
-   ],
-   "occurred_on": "2026-11-09",
-   "official_id": "0001628280-26-073398:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1822523/000162828026073398/0001628280-26-073398-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-12",
-   "sha256": "3eeafc247b4f8e1d655fa6faa7afb3d8735c71c4675520beb95a07ad09d02e5a",
-   "source": "sec_form4",
-   "tickers": [
-    "AFCG"
-   ],
-   "title": "TANNENBAUM LEONARD M (administrateur) achète 29 982 actions de Advanced Flower Capital Inc."
-  },
   "sec_form4:0001628280-26-074680:P": {
    "amount_max": 106540.0,
    "amount_min": 106540.0,
@@ -16408,94 +15939,6 @@
     "EFC"
    ],
    "title": "Vranos Michael W (Co-Chief Investment Officer) achète 192 000 actions de Ellington Financial Inc."
-  },
-  "sec_form4:0001628280-26-075135:P": {
-   "amount_max": 298408.96,
-   "amount_min": 298408.96,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-20T03:19:37+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 85504.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001822523",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 3.49,
-    "proprietaires_cik": [
-     "1200461"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "AFCG",
-    "symboles_sec": [
-     "AFCG"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 48013.0,
-      "apres": 7206109.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-17",
-      "hors_bourse": null,
-      "prix": 3.49,
-      "titre_valeur": "Common Stock"
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 37491.0,
-      "apres": 217891.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-18",
-      "hors_bourse": null,
-      "prix": 3.49,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "TANNENBAUM LEONARD M",
-    "Advanced Flower Capital Inc."
-   ],
-   "id": "sec_form4:0001628280-26-075135:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-17",
-   "official_id": "0001628280-26-075135:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1822523/000162828026075135/0001628280-26-075135-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-19",
-   "sha256": "baa3c180d7babae4e99fe3c6d80f190146afa3bf8d523fdcaa64fbb8ffea7fe4",
-   "source": "sec_form4",
-   "tickers": [
-    "AFCG"
-   ],
-   "title": "TANNENBAUM LEONARD M (administrateur) achète 85 504 actions de Advanced Flower Capital Inc."
   },
   "sec_form4:0001628280-26-075322:P": {
    "amount_max": 109530.0,
@@ -16752,94 +16195,6 @@
     "TMS"
    ],
    "title": "Moore Evan Charles (administrateur) achète 38 276 actions de Teamshares Inc"
-  },
-  "sec_form4:0001628280-26-076003:P": {
-   "amount_max": 356881.99,
-   "amount_min": 356881.99,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-26T04:11:27+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 104851.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001822523",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 3.4037,
-    "proprietaires_cik": [
-     "1200461"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "AFCG",
-    "symboles_sec": [
-     "AFCG"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 75400.0,
-      "apres": 7281509.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-23",
-      "hors_bourse": null,
-      "prix": 3.37,
-      "titre_valeur": "Common Stock"
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 29451.0,
-      "apres": 7310960.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-24",
-      "hors_bourse": null,
-      "prix": 3.49,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "TANNENBAUM LEONARD M",
-    "Advanced Flower Capital Inc."
-   ],
-   "id": "sec_form4:0001628280-26-076003:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-23",
-   "official_id": "0001628280-26-076003:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1822523/000162828026076003/0001628280-26-076003-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-25",
-   "sha256": "9b384365ac33149be82c1325c51562af5e24ddd23896aae4c0ffba4917986de6",
-   "source": "sec_form4",
-   "tickers": [
-    "AFCG"
-   ],
-   "title": "TANNENBAUM LEONARD M (administrateur) achète 104 851 actions de Advanced Flower Capital Inc."
   },
   "sec_form4:0001628280-26-076029:P": {
    "amount_max": 256406.24,
@@ -18846,6 +18201,96 @@
    ],
    "title": "Smith Stan (administrateur) achète 100 000 actions de MAIA Biotechnology, Inc."
   },
+  "sec_form4:0002049395-26-000013:P": {
+   "amount_max": 29999.99,
+   "amount_min": 29999.99,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-01T04:16:00+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 1784.649,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001441236",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 16.81,
+    "proprietaires_cik": [
+     "2049395"
+    ],
+    "roles": [
+     "Sr. V.P. CFO"
+    ],
+    "symbole_declare": "CLW",
+    "symboles_sec": [
+     "CLW"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 1784.0,
+      "apres": 27998.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-25",
+      "hors_bourse": null,
+      "prix": 16.81,
+      "titre_valeur": "Common Stock"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 0.649,
+      "apres": 27998.649,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-25",
+      "hors_bourse": null,
+      "prix": 16.87,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Passarello Mathew D",
+    "Clearwater Paper Corp"
+   ],
+   "id": "sec_form4:0002049395-26-000013:P",
+   "kind": "achat_initie",
+   "notes": [
+    "Déclaré en retard : 3 jours ouvrables après la transaction (limite légale : 2)."
+   ],
+   "occurred_on": "2026-11-25",
+   "official_id": "0002049395-26-000013:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1441236/000204939526000013/0002049395-26-000013-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-30",
+   "sha256": "4008d5de181a43c8c0200f4cab9c583efd1e5d67f89e3b4d1ef58feff8f1a560",
+   "source": "sec_form4",
+   "tickers": [
+    "CLW"
+   ],
+   "title": "Passarello Mathew D (Sr. V.P. CFO) achète 1 785 actions de Clearwater Paper Corp"
+  },
   "sec_form4:0002097345-26-000018:P": {
    "amount_max": 182972.72,
    "amount_min": 182972.72,
@@ -18922,6 +18367,85 @@
     "SRTS"
    ],
    "title": "Sachetta Eric (administrateur) achète 81 575 actions de Sensus Healthcare, Inc."
+  },
+  "sec_form4:0002097345-26-000020:P": {
+   "amount_max": 89783.62,
+   "amount_min": 89783.62,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-01T04:16:02+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 44272.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001494891",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 2.028,
+    "proprietaires_cik": [
+     "2097345"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "SRTS",
+    "symboles_sec": [
+     "SRTS"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 44272.0,
+      "apres": 420631.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-25",
+      "hors_bourse": null,
+      "prix": 2.028,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Sachetta Eric",
+    "Sensus Healthcare, Inc."
+   ],
+   "id": "sec_form4:0002097345-26-000020:P",
+   "kind": "achat_initie",
+   "notes": [
+    "Déclaré en retard : 3 jours ouvrables après la transaction (limite légale : 2)."
+   ],
+   "occurred_on": "2026-11-25",
+   "official_id": "0002097345-26-000020:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1494891/000209734526000020/0002097345-26-000020-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-30",
+   "sha256": "45c143527b74eaacbe54cca11cb38047f092af1b87752555c81388a92e3c8a7b",
+   "source": "sec_form4",
+   "tickers": [
+    "SRTS"
+   ],
+   "title": "Sachetta Eric (administrateur) achète 44 272 actions de Sensus Healthcare, Inc."
   },
   "sec_form4:0002144017-26-000003:P": {
    "amount_max": 25080.0,
@@ -19078,8 +18602,183 @@
    "title": "Copeland Alicia Crispin (Executive VP and COO) achète 5 000 actions de ADI GLOBAL DISTRIBUTION INC."
   }
  },
- "genere_a": "2026-12-01T00:00:44+00:00",
+ "genere_a": "2026-12-01T04:15:10+00:00",
  "hausse": [
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.25
+   },
+   "contexte": [
+    {
+     "id": "sec_13dg:0001104659-26-130660",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    },
+    {
+     "id": "sec_13dg:0000919574-26-008224",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    },
+    {
+     "id": "sec_13dg:0001104659-26-122690",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    }
+   ],
+   "depot_recent": "2026-11-30",
+   "depuis": "2026-12-01T04:15:10+00:00",
+   "derniere_info": "2026-11-30",
+   "groupes": [
+    {
+     "famille": "activistes",
+     "infos": [
+      {
+       "age": 0,
+       "base": 5.0,
+       "compte": true,
+       "facteurs": [],
+       "id": "sec_13dg:0001085146-26-000958",
+       "points": 5.0,
+       "regle": "activiste_13d",
+       "temps": 1.0
+      }
+     ],
+     "points": 5.0,
+     "sens": 1
+    },
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 10,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [],
+       "id": "sec_form4:0001104659-26-130671:P",
+       "points": 1.59,
+       "regle": "achat_dirigeant",
+       "temps": 0.794
+      },
+      {
+       "age": 26,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [],
+       "id": "sec_form4:0001104659-26-122691:P",
+       "points": 1.1,
+       "regle": "achat_dirigeant",
+       "temps": 0.548
+      }
+     ],
+     "points": 1.59,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "KNOT Offshore Partners LP",
+   "note10": 10.0,
+   "note10_sans_bonus": 10.0,
+   "note10_sans_taille": 10.0,
+   "plus": 8.23,
+   "recent": true,
+   "score": 8.23,
+   "symbole": "KNOP",
+   "taille": {
+    "raison": "compagnie étrangère ou sans rapports américains (10-K, 10-Q) : ses titres cotés aux États-Unis peuvent valoir plusieurs actions",
+    "seuils": {
+     "mois": "202609",
+     "p30": 2090.64,
+     "p70": 12588.71
+    },
+    "taille": null
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [],
+   "depot_recent": "2026-11-30",
+   "depuis": "2026-12-01T04:15:10+00:00",
+   "derniere_info": "2026-11-30",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0002049395-26-000013:P",
+       "points": 7.88,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 5,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001414260-26-000006:P",
+       "points": 4.68,
+       "regle": "achat_dirigeant",
+       "temps": 0.891
+      }
+     ],
+     "points": 7.88,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "Clearwater Paper Corp",
+   "note10": 10.0,
+   "note10_sans_bonus": 10.0,
+   "note10_sans_taille": 9.4,
+   "plus": 7.88,
+   "recent": true,
+   "score": 7.88,
+   "symbole": "CLW",
+   "taille": {
+    "actions": [
+     16141717,
+     "2026-10-23"
+    ],
+    "prix": [
+     "20261028",
+     13.69
+    ],
+    "seuils": {
+     "mois": "202609",
+     "p30": 2090.64,
+     "p70": 12588.71
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 221.0
+   }
+  },
   {
    "bonus": {
     "moins": 1.0,
@@ -19302,7 +19001,7 @@
    "contexte": [],
    "depot_recent": "2026-11-23",
    "depuis": "2026-11-24T06:05:36+00:00",
-   "derniere_info": "2026-11-23",
+   "derniere_info": "2026-11-30",
    "groupes": [
     {
      "famille": "inities",
@@ -19447,6 +19146,21 @@
        "points": 4.47,
        "regle": "achat_dirigeant",
        "temps": 0.851
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001104659-26-132575:P",
+       "points": 3.0,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
       }
      ],
      "points": 6.7,
@@ -21269,273 +20983,6 @@
     "source_actions": "frames",
     "taille": "petite",
     "valeur_m": 652.2
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [
-    {
-     "id": "sec_8k:0001493152-26-054227",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_13dg:0000807249-26-000096",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    }
-   ],
-   "depot_recent": "2026-11-16",
-   "depuis": "2026-11-17T04:30:42+00:00",
-   "derniere_info": "2026-11-16",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 14,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001493152-26-052459:P",
-       "points": 5.7,
-       "regle": "achat_dirigeant",
-       "temps": 0.724
-      },
-      {
-       "age": 18,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001493152-26-051304:P",
-       "points": 3.46,
-       "regle": "achat_dirigeant",
-       "temps": 0.66
-      },
-      {
-       "age": 21,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001493152-26-050692:P",
-       "points": 1.85,
-       "regle": "achat_dirigeant",
-       "temps": 0.616
-      }
-     ],
-     "points": 5.7,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "Neostellar Capital Corp.",
-   "note10": 9.8,
-   "note10_sans_bonus": 9.8,
-   "note10_sans_taille": 8.2,
-   "plus": 5.7,
-   "recent": false,
-   "score": 5.7,
-   "symbole": "NSLR",
-   "taille": {
-    "actions": [
-     26473222,
-     "2026-11-03"
-    ],
-    "prix": [
-     "20261116",
-     5.78
-    ],
-    "seuils": {
-     "mois": "202609",
-     "p30": 2090.64,
-     "p70": 12588.71
-    },
-    "source_actions": "companyconcept",
-    "source_prix": "formulaire 4",
-    "taille": "petite",
-    "valeur_m": 153.0
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [
-    {
-     "id": "sec_13dg:0001493152-26-052855",
-     "pourquoi": "13D d'un déclarant qui n'est pas un gestionnaire de fonds (individu, compagnie, commanditaire de SPAC…) : l'étude ne porte pas sur ce cas."
-    }
-   ],
-   "depot_recent": "2026-11-13",
-   "depuis": "2026-11-14T10:34:07+00:00",
-   "derniere_info": "2026-11-16",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 17,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001437749-26-036877:P",
-       "points": 5.32,
-       "regle": "achat_dirigeant",
-       "temps": 0.675
-      },
-      {
-       "age": 17,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001437749-26-036876:P",
-       "points": 5.32,
-       "regle": "achat_dirigeant",
-       "temps": 0.675
-      },
-      {
-       "age": 14,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001437749-26-037160:P",
-       "points": 3.8,
-       "regle": "achat_dirigeant",
-       "temps": 0.724
-      },
-      {
-       "age": 17,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001437749-26-036880:P",
-       "points": 3.54,
-       "regle": "achat_dirigeant",
-       "temps": 0.675
-      },
-      {
-       "age": 17,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001437749-26-036878:P",
-       "points": 3.54,
-       "regle": "achat_dirigeant",
-       "temps": 0.675
-      }
-     ],
-     "points": 5.32,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "FutureFuel Corp.",
-   "note10": 9.4,
-   "note10_sans_bonus": 9.4,
-   "note10_sans_taille": 8.0,
-   "plus": 5.32,
-   "recent": false,
-   "score": 5.32,
-   "symbole": "FF",
-   "taille": {
-    "actions": [
-     43863318,
-     "2026-11-09"
-    ],
-    "prix": [
-     "20261015",
-     5.45
-    ],
-    "seuils": {
-     "mois": "202609",
-     "p30": 2090.64,
-     "p70": 12588.71
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 239.1
    }
   }
  ],

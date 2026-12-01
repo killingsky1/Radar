@@ -1,5 +1,84 @@
 [
  {
+  "amount_max": 625375000.0,
+  "amount_min": 625375000.0,
+  "badge": "a_verifier",
+  "category": "compagnies",
+  "checks": {
+   "champs_requis": true,
+   "code_achat_ou_vente_reel": true,
+   "dates_coherentes": true,
+   "dates_transaction_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "montant_coherent": true,
+   "montant_plausible": true,
+   "montant_recalcule": true,
+   "prix_et_actions_positifs": true,
+   "prix_plausible": false,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_conforme_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T04:15:20+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "actions": 25000.0,
+   "automatique": null,
+   "bourse": "NYSE",
+   "cik_emetteur": "0000082473",
+   "hors_bourse": null,
+   "plan_10b5_1": true,
+   "prix_moyen": 25015.0,
+   "proprietaires_cik": [
+    "1055365"
+   ],
+   "roles": [
+    "President & CEO"
+   ],
+   "symbole_declare": "IHT",
+   "symboles_sec": [
+    "IHT"
+   ],
+   "transactions": [
+    {
+     "acquis_cede": "D",
+     "actions": 25000.0,
+     "apres": 7552164.0,
+     "automatique": null,
+     "code": "S",
+     "date": "2026-11-30",
+     "hors_bourse": null,
+     "prix": 25015.0,
+     "titre_valeur": "INNSUITES HOSPITALITY REIT"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "WIRTH JAMES F",
+   "INNSUITES HOSPITALITY TRUST"
+  ],
+  "id": "sec_form4:0001493152-26-054715:S",
+  "kind": "vente_initie",
+  "notes": [
+   "Vente prévue d'avance (plan 10b5-1) : moins révélatrice qu'une vente décidée sur le moment."
+  ],
+  "occurred_on": "2026-11-30",
+  "official_id": "0001493152-26-054715:S",
+  "official_url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226054715/0001493152-26-054715-index.htm",
+  "parser_version": "sec-8",
+  "published_on": "2026-11-30",
+  "sha256": "c6ee3c7933871f66c1e03240e084df538fbbad82849f4bd4a1fa05043c758f99",
+  "source": "sec_form4",
+  "tickers": [
+   "IHT"
+  ],
+  "title": "WIRTH JAMES F (President & CEO) vend 25 000 actions de INNSUITES HOSPITALITY TRUST"
+ },
+ {
   "amount_max": null,
   "amount_min": null,
   "badge": "a_verifier",
@@ -8093,78 +8172,5 @@
    "WOLF"
   ],
   "title": "WOLFSPEED, INC. : un 8-K dit que le ministère américain de la Guerre (Défense) reçoit, détient ou revend des titres de la compagnie"
- },
- {
-  "amount_max": 10329903316818.0,
-  "amount_min": 10329903316818.0,
-  "badge": "a_verifier",
-  "category": "compagnies",
-  "checks": {
-   "champs_requis": true,
-   "code_achat_ou_vente_reel": true,
-   "dates_coherentes": true,
-   "dates_transaction_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "montant_coherent": true,
-   "montant_plausible": false,
-   "montant_recalcule": true,
-   "prix_et_actions_positifs": true,
-   "prix_plausible": false,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_conforme_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-03T03:55:15+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 4545306.0,
-   "automatique": null,
-   "bourse": "Nasdaq",
-   "cik_emetteur": "0002070534",
-   "hors_bourse": null,
-   "plan_10b5_1": false,
-   "prix_moyen": 2272653.0,
-   "roles": [
-    "Chief Executive Officer"
-   ],
-   "symbole_declare": "SLBT",
-   "symboles_sec": [
-    "SLBT"
-   ],
-   "transactions": [
-    {
-     "acquis_cede": "A",
-     "actions": 4545306.0,
-     "apres": 333832129.0,
-     "automatique": null,
-     "code": "P",
-     "date": "2026-09-29",
-     "hors_bourse": null,
-     "prix": 2272653.0
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Wang Ching-Dong",
-   "SL Science Holding Ltd"
-  ],
-  "id": "sec_form4:0001104659-26-112844:P",
-  "kind": "achat_initie",
-  "notes": [],
-  "occurred_on": "2026-09-29",
-  "official_id": "0001104659-26-112844:P",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/2070534/000110465926112844/0001104659-26-112844-index.htm",
-  "parser_version": "sec-7",
-  "published_on": "2026-10-01",
-  "sha256": "7bf2fd978b82b81b11fdf084192318806964cd4d2c62fcec34de528134ab486c",
-  "source": "sec_form4",
-  "tickers": [
-   "SLBT"
-  ],
-  "title": "Wang Ching-Dong (Chief Executive Officer) achète 4 545 306 actions de SL Science Holding Ltd"
  }
 ]

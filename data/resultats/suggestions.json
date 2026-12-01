@@ -4797,6 +4797,110 @@
    "symbole": "AARD",
    "taille": "petite",
    "vue": "2026-11-30"
+  },
+  {
+   "entree": "2026-12-01T04:15:10+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "KNOT Offshore Partners LP",
+   "note10": 10.0,
+   "note10_sans_bonus": 10.0,
+   "note10_sans_taille": 10.0,
+   "sens": "hausse",
+   "signaux": [
+    {
+     "facteurs": [],
+     "famille": "activistes",
+     "regle": "activiste_13d",
+     "sens": 1
+    },
+    {
+     "facteurs": [],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    }
+   ],
+   "symbole": "KNOP",
+   "taille": null,
+   "vue": "2026-11-30"
+  },
+  {
+   "entree": "2026-12-01T04:15:10+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "Clearwater Paper Corp",
+   "note10": 10.0,
+   "note10_sans_bonus": 10.0,
+   "note10_sans_taille": 9.4,
+   "sens": "hausse",
+   "signaux": [
+    {
+     "facteurs": [
+      "PDG, directeur financier ou président du conseil",
+      "Groupe d'achats",
+      "Petite compagnie"
+     ],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    }
+   ],
+   "symbole": "CLW",
+   "taille": "petite",
+   "vue": "2026-11-30"
+  },
+  {
+   "entree": "2026-12-01T04:15:10+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "Ideal Power Inc.",
+   "note10": 8.8,
+   "note10_sans_bonus": 8.8,
+   "note10_sans_taille": 7.5,
+   "sens": "ecartee",
+   "signaux": [
+    {
+     "facteurs": [
+      "PDG, directeur financier ou président du conseil",
+      "Petite compagnie"
+     ],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    }
+   ],
+   "symbole": "IPWR",
+   "taille": "petite",
+   "vue": "2026-11-30"
+  },
+  {
+   "entree": "2026-12-01T04:15:10+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "Tempest Therapeutics, Inc.",
+   "note10": 8.8,
+   "note10_sans_bonus": 8.8,
+   "note10_sans_taille": 7.5,
+   "sens": "ecartee",
+   "signaux": [
+    {
+     "facteurs": [
+      "PDG, directeur financier ou président du conseil",
+      "Petite compagnie"
+     ],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    }
+   ],
+   "symbole": "TPST",
+   "taille": "petite",
+   "vue": "2026-11-30"
   }
  ]
 }
