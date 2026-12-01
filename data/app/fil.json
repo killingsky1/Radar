@@ -6,6 +6,76 @@
   "category": "canada",
   "checks": {
    "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "etape_datee": true,
+   "lien_legisinfo": true,
+   "projet_du_gouvernement": true,
+   "sanction_confirmee": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T11:00:13+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "champ": "PassedHouseThirdReadingDateTime",
+   "cle": "chambre-3",
+   "date_officielle": "2026-11-30T10:35:50-05:00",
+   "details": [
+    [
+     "Projet de loi",
+     "C-31"
+    ],
+    [
+     "Titre",
+     "Loi no 2 portant exécution de certaines dispositions du budget déposé au Parlement le 4 novembre 2025"
+    ],
+    [
+     "Étape",
+     "adopté en troisième lecture à la Chambre des communes"
+    ],
+    [
+     "Où il en est",
+     "Projet de loi de la Chambre des communes en attente de la première lecture au Sénat"
+    ]
+   ],
+   "etape": "adopté en troisième lecture à la Chambre des communes",
+   "numero": "C-31",
+   "sanction": false,
+   "session": "45-1",
+   "statut": "Projet de loi de la Chambre des communes en attente de la première lecture au Sénat",
+   "titre": "Loi no 2 d'exécution du budget de 2025",
+   "titre_long": "Loi no 2 portant exécution de certaines dispositions du budget déposé au Parlement le 4 novembre 2025",
+   "type": "Projet de loi émanant du gouvernement (Cdc)",
+   "type_en": "House Government Bill"
+  },
+  "direction": 0,
+  "entities": [
+   "Parlement du Canada"
+  ],
+  "id": "legisinfo:45-1:C-31:chambre-3",
+  "kind": "etape_projet_de_loi",
+  "notes": [],
+  "occurred_on": "2026-11-30",
+  "official_id": "45-1:C-31:chambre-3",
+  "official_url": "https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-31",
+  "parser_version": "legisinfo-1",
+  "published_on": "2026-11-30",
+  "sha256": "a12b1a3262091b118ab180ac685a544f497bc85bd57771c3699c226c4114b851",
+  "source": "legisinfo",
+  "tickers": [],
+  "title": "Projet de loi C-31 (Loi no 2 d'exécution du budget de 2025) : adopté en troisième lecture à la Chambre des communes"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
    "chaque_inscription_nommee": true,
    "date_d_inscription_valide": true,
    "dates_coherentes": true,
@@ -19217,6 +19287,54 @@
   "badge": "officiel",
   "category": "gouvernement",
   "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T10:59:40+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "campagne": "B4D",
+   "composant": "ENGINE AND ENGINE COOLING",
+   "consequence": "Unexpected tire failure can lead to a loss of vehicle control and increase the risk of a crash.",
+   "constructeur": "Chrysler (FCA US, LLC)",
+   "defaut": "Chrysler (FCA US LLC) is recalling certain 2023-2027 Jeep Compass vehicles. The engine control module software may improperly allow the vehicle speed to exceed the tire speed rating, which can result in unexpected tire failure.",
+   "numero": "26V772000",
+   "sorte": "Vehicle",
+   "sujet": "Vehicle Can Exceed the Speed Rating of the Tires",
+   "unites": 81541
+  },
+  "direction": -1,
+  "entities": [
+   "Chrysler (FCA US, LLC)"
+  ],
+  "id": "nhtsa:26V772000",
+  "kind": "rappel",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "26V772000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V772000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-11-24",
+  "sha256": "d5648bae1d44d75d4efa09a286d118afc68d913ce93088e2a81a5eed67447d83",
+  "source": "nhtsa",
+  "tickers": [],
+  "title": "Rappel de Chrysler (FCA US, LLC) : 81 541 véhicules — « Vehicle Can Exceed the Speed Rating of the Tires »"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
    "approbation_originale": true,
    "champs_requis": true,
    "dates_coherentes": true,
@@ -35817,6 +35935,54 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T10:59:40+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "campagne": "ATA2",
+   "composant": "AIR BAGS",
+   "consequence": "A short circuit in the steering wheel wiring harness may cause the driver's front air bag to deploy unintentionally, increasing the risk of a crash or injury.",
+   "constructeur": "Porsche Cars North America, Inc.",
+   "defaut": "Porsche Cars North America, Inc. (Porsche) is recalling certain 2024-2026 Panamera, 2025-2026 Panamera Turbo S E-Hybrid, Panamera Turbo E-Hybrid, Panamera 4S E-Hybrid, Panamera 4 E-Hybrid, 911, and 2027 Panamera vehicles. A wire in the steering wheel wiring harness may have been pinched during assembly, which can cause an electrical short circuit.",
+   "numero": "26V762000",
+   "sorte": "Vehicle",
+   "sujet": "Driver Air Bag May Deploy Unintentionally",
+   "unites": 14345
+  },
+  "direction": -1,
+  "entities": [
+   "Porsche Cars North America, Inc."
+  ],
+  "id": "nhtsa:26V762000",
+  "kind": "rappel",
+  "notes": [],
+  "occurred_on": "2026-11-19",
+  "official_id": "26V762000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V762000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-11-19",
+  "sha256": "c009e2b61b7b30b6492078a88744910691a75add33911e7a585cd91577bfdd17",
+  "source": "nhtsa",
+  "tickers": [],
+  "title": "Rappel de Porsche Cars North America, Inc. : 14 345 véhicules — « Driver Air Bag May Deploy Unintentionally »"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
   "category": "canada",
   "checks": {
    "champs_requis": true,
@@ -48235,101 +48401,6 @@
   "title": "Contrat fédéral de 16,9 M$ : RANDSTAD INTERIM INC (Services partagés Canada)"
  },
  {
-  "amount_max": 16250000.0,
-  "amount_min": 16250000.0,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_de_la_fiche_du_contrat": true,
-   "montant_coherent": true,
-   "seuil_de_10_millions": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "trimestre_declare_valide": true,
-   "type_d_instrument_connu": true,
-   "valeurs_lues": true
-  },
-  "collected_at": "2026-11-03T11:09:25+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "_id": 32870023,
-   "amendment_value": "0.0",
-   "contract_date": "2026-09-15",
-   "contract_value": "16250000.0",
-   "description_fr": "Services professionnels dans les domaines de l'informatique et/ou des télécommunications",
-   "details": [
-    [
-     "Fournisseur",
-     "SKYFLY SOLUTIONS INC., IFATHOM CORP, & EPI-USE NOW INC. IN JOINT VENTURE"
-    ],
-    [
-     "Ministère ou organisme",
-     "Services partagés Canada"
-    ],
-    [
-     "Valeur du contrat",
-     "16,2 M$"
-    ],
-    [
-     "Date du contrat",
-     "2026-09-15"
-    ],
-    [
-     "Description",
-     "Services professionnels dans les domaines de l'informatique et/ou des télécommunications"
-    ],
-    [
-     "Type",
-     "contrat"
-    ],
-    [
-     "Trimestre déclaré",
-     "juillet à septembre 2026"
-    ],
-    [
-     "Référence",
-     "C-2026-2027-Q2-00183"
-    ]
-   ],
-   "fournisseur": "SKYFLY SOLUTIONS INC., IFATHOM CORP, & EPI-USE NOW INC. IN JOINT VENTURE",
-   "instrument_type": "C",
-   "ministere": "Services partagés Canada",
-   "montant": 16250000.0,
-   "original_value": "16250000.0",
-   "owner_org": "ssc-spc",
-   "owner_org_title": "Shared Services Canada | Services partagés Canada",
-   "reference_number": "C-2026-2027-Q2-00183",
-   "reporting_period": "2026-2027-Q2",
-   "type": "contrat",
-   "vendor_name": "SKYFLY SOLUTIONS INC., IFATHOM CORP, & EPI-USE NOW INC. IN JOINT VENTURE"
-  },
-  "direction": 0,
-  "entities": [
-   "SKYFLY SOLUTIONS INC., IFATHOM CORP, & EPI-USE NOW INC. IN JOINT VENTURE",
-   "Services partagés Canada"
-  ],
-  "id": "contrats_ca_10k:ssc-spc:C-2026-2027-Q2-00183",
-  "kind": "contrat_federal",
-  "notes": [
-   "Date de publication : le jour où Radar a vu la ligne pour la 1re fois (le portail ne date pas chaque ligne)."
-  ],
-  "occurred_on": "2026-09-15",
-  "official_id": "ssc-spc:C-2026-2027-Q2-00183",
-  "official_url": "https://rechercher.ouvert.canada.ca/contrats/record/ssc-spc,C-2026-2027-Q2-00183",
-  "parser_version": "contrats-ca-1",
-  "published_on": "2026-11-03",
-  "sha256": "14b28a8520460e66455baff71bd9c9a4de0d026f0466d902908acfc8ab57e578",
-  "source": "contrats_ca_10k",
-  "tickers": [],
-  "title": "Contrat fédéral de 16,2 M$ : SKYFLY SOLUTIONS INC., IFATHOM CORP, & EPI-USE NOW INC. IN JOINT VENTURE (Services partagés Canada)"
- },
- {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -53398,109 +53469,6 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Mémorandum présidentiel : Committees; Establishment, Renewal, Termination, etc.: Lisa DeNell Cook, Committee of Inquiry To Investigate Allegations of False Statements by; Establishment (Memorandum of October 7, 2026)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-10-13T18:08:25+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Foreign Assets Control Office"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-20994",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-10-14",
-   "sorte": "sanctions",
-   "sous_type": null,
-   "titre_officiel": "Sanctions Action",
-   "type": "Notice"
-  },
-  "direction": 0,
-  "entities": [
-   "Foreign Assets Control Office"
-  ],
-  "id": "registre_federal:2026-20994",
-  "kind": "sanctions",
-  "notes": [],
-  "occurred_on": "2026-10-13",
-  "official_id": "2026-20994",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-20994/sanctions-action",
-  "parser_version": "registre-4",
-  "published_on": "2026-10-13",
-  "sha256": "b6549780e555a7a4b7cc6f8fe8b8a7383eb8bd14cd23db0d4bad49d9470be9b9",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "action_officielle": true,
-   "champs_requis": true,
-   "date_de_l_adresse_concorde": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "liste_sdn_lue": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "titre_et_liste_concordent": true
-  },
-  "collected_at": "2026-10-13T18:08:15+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "ajouts": {
-    "entités": 11,
-    "personnes": 4
-   },
-   "communiques": [
-    "PRESS CHART - Cartel del Noreste Facilitators Network - October 2026",
-    "Treasury Targets Cartel del Noreste's Horse Racing Enterprise and Expansive Criminal Network"
-   ],
-   "retraits": 0,
-   "titre_officiel": "Counter Narcotics and Counter Terrorism Designations"
-  },
-  "direction": 0,
-  "entities": [],
-  "id": "sanctions_us:20261013",
-  "kind": "sanctions",
-  "notes": [
-   "Communiqué du Trésor : PRESS CHART - Cartel del Noreste Facilitators Network - October 2026",
-   "Communiqué du Trésor : Treasury Targets Cartel del Noreste's Horse Racing Enterprise and Expansive Criminal Network",
-   "Ajoutés à la liste des sanctions (SDN) : 4 personnes, 11 entités."
-  ],
-  "occurred_on": "2026-10-13",
-  "official_id": "20261013",
-  "official_url": "https://ofac.treasury.gov/recent-actions/20261013",
-  "parser_version": "ofac-1",
-  "published_on": "2026-10-13",
-  "sha256": "0cc2cfc7715ff1bdd9eb012ae2d0646d17bf1998ff6e132a392d5f10af78d71b",
-  "source": "sanctions_us",
-  "tickers": [],
-  "title": "Sanctions américaines (OFAC) : Counter Narcotics and Counter Terrorism Designations"
  },
  {
   "amount_max": 109427004.0,
