@@ -332,10 +332,6 @@
     {
      "id": "sec_8k:0000911147-26-000051",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_8k:0000911147-26-000047",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     }
    ],
    "depot_recent": "2026-11-16",
@@ -725,10 +721,6 @@
     {
      "id": "sec_13dg:0001834600-26-000033",
      "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_8k:0001104659-26-112357",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     }
    ],
    "depot_recent": "2026-11-09",
@@ -1018,7 +1010,7 @@
    }
   }
  ],
- "compagnies_notees": 1026,
+ "compagnies_notees": 1006,
  "ecartees": [
   {
    "bonus": {
@@ -1223,25 +1215,6 @@
        "points": 1.1,
        "regle": "achat_dirigeant",
        "temps": 0.244
-      },
-      {
-       "age": 62,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001437749-26-031597:P",
-       "points": 1.07,
-       "regle": "achat_dirigeant",
-       "temps": 0.239
       }
      ],
      "points": 5.97,
@@ -2902,21 +2875,6 @@
        "points": 0.73,
        "regle": "achat_dirigeant",
        "temps": 0.244
-      },
-      {
-       "age": 62,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001493152-26-045185:P",
-       "points": 0.72,
-       "regle": "achat_dirigeant",
-       "temps": 0.239
       }
      ],
      "points": 2.97,
@@ -4975,57 +4933,6 @@
    ],
    "title": "AAON, INC. : états financiers passés à ne plus croire"
   },
-  "sec_8k:0000911147-26-000047": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-02T20:01:54+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0000911147",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "CENTURY CASINOS INC /CO/"
-   ],
-   "id": "sec_8k:0000911147-26-000047",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-09-24",
-   "official_id": "0000911147-26-000047",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/911147/000091114726000047/0000911147-26-000047-index.htm",
-   "parser_version": "sec-2",
-   "published_on": "2026-09-29",
-   "sha256": "988df3c78418c720e165e21bbf975fd28eaca061e4bf7109b544ca4a30a8e401",
-   "source": "sec_8k",
-   "tickers": [
-    "CNTY"
-   ],
-   "title": "CENTURY CASINOS INC /CO/ : contrat important signé"
-  },
   "sec_8k:0000911147-26-000051": {
    "amount_max": null,
    "amount_min": null,
@@ -5178,57 +5085,6 @@
     "CNTY"
    ],
    "title": "CENTURY CASINOS INC /CO/ : avis de retrait de la bourse"
-  },
-  "sec_8k:0001104659-26-112357": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-03T00:30:40+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0001041859",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "Childrens Place, Inc."
-   ],
-   "id": "sec_8k:0001104659-26-112357",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-09-24",
-   "official_id": "0001104659-26-112357",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926112357/0001104659-26-112357-index.htm",
-   "parser_version": "sec-4",
-   "published_on": "2026-09-30",
-   "sha256": "511875fb02eb178dbbef228f9949b242b82d8fb1a142bff6422c4d20d0cfa683",
-   "source": "sec_8k",
-   "tickers": [
-    "PLCE"
-   ],
-   "title": "Childrens Place, Inc. : contrat important signé"
   },
   "sec_8k:0001104659-26-114863": {
    "amount_max": null,
@@ -13347,77 +13203,6 @@
    ],
    "title": "TOELDTE ALEXANDER (administrateur) achète 7 617 actions de Clearwater Paper Corp"
   },
-  "sec_form4:0001437749-26-031597:P": {
-   "amount_max": 78196.44,
-   "amount_min": 78196.44,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-03T03:16:04+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 93091.0,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001069530",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 0.84,
-    "roles": [
-     "President & CEO"
-    ],
-    "symbole_declare": "FLNA",
-    "symboles_sec": [
-     "FLNA"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 93091.0,
-      "apres": 1031151.0,
-      "code": "P",
-      "date": "2026-09-28",
-      "hors_bourse": null,
-      "prix": 0.84
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Barry Richard",
-    "FILANA THERAPEUTICS, INC."
-   ],
-   "id": "sec_form4:0001437749-26-031597:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-09-28",
-   "official_id": "0001437749-26-031597:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1069530/000143774926031597/0001437749-26-031597-index.htm",
-   "parser_version": "sec-6",
-   "published_on": "2026-09-30",
-   "sha256": "6ce1721db187b762b0c548eabe5de2af1c110a5cea1c9b56ca69a25a652a1dd1",
-   "source": "sec_form4",
-   "tickers": [
-    "FLNA"
-   ],
-   "title": "Barry Richard (President & CEO) achète 93 091 actions de FILANA THERAPEUTICS, INC."
-  },
   "sec_form4:0001437749-26-031654:P": {
    "amount_max": 278131.7,
    "amount_min": 278131.7,
@@ -14130,77 +13915,6 @@
     "ARR"
    ],
    "title": "ULM SCOTT (CEO) achète 5 000 actions de Armour Residential REIT, Inc."
-  },
-  "sec_form4:0001493152-26-045185:P": {
-   "amount_max": 27131.76,
-   "amount_min": 27131.76,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-03T03:16:30+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 12561.0,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001535955",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 2.16,
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "LPCN",
-    "symboles_sec": [
-     "LPCN"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 12561.0,
-      "apres": 216358.0,
-      "code": "P",
-      "date": "2026-09-28",
-      "hors_bourse": null,
-      "prix": 2.16
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Higuchi John W.",
-    "Lipocine Inc."
-   ],
-   "id": "sec_form4:0001493152-26-045185:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-09-28",
-   "official_id": "0001493152-26-045185:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1535955/000149315226045185/0001493152-26-045185-index.htm",
-   "parser_version": "sec-6",
-   "published_on": "2026-09-30",
-   "sha256": "8095e132029ad25d29bd9b2b2305eb35033f333321a3145a3786e00c2e1b3b06",
-   "source": "sec_form4",
-   "tickers": [
-    "LPCN"
-   ],
-   "title": "Higuchi John W. (administrateur) achète 12 561 actions de Lipocine Inc."
   },
   "sec_form4:0001493152-26-045400:P": {
    "amount_max": 55042.65,
@@ -18108,7 +17822,7 @@
    "title": "Copeland Alicia Crispin (Executive VP and COO) achète 5 000 actions de ADI GLOBAL DISTRIBUTION INC."
   }
  },
- "genere_a": "2026-12-01T10:57:16+00:00",
+ "genere_a": "2026-12-01T21:17:00+00:00",
  "hausse": [
   {
    "bonus": {
