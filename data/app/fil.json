@@ -1,5 +1,120 @@
 [
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "chaque_inscription_nommee": true,
+   "date_d_inscription_valide": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "regime_lu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T07:16:52+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "annexes": [
+    "1, Part 1",
+    "1, Part 2"
+   ],
+   "date": "2026-11-30",
+   "details": [
+    [
+     "Régime",
+     "Russie"
+    ],
+    [
+     "Inscrites le",
+     "2026-11-30"
+    ],
+    [
+     "Personnes",
+     "Ildar Rashitovich TAZUTDINOV"
+    ],
+    [
+     "Entités et navires",
+     "Ruspolymet JSC, K.A. Volodin Instrument Engineering Plant FSUE, Research and Production Center Almaz-Phazotron JSC, Penza Plant of Precision Instruments CJSC, Specelectroncomplect JSC, OK-Loza JSC, Experimental Design Bureau of Microelectronics JSC, Zavod Pribornykh Podshipnikov LLC, Voskhod Kaluga Radiotube Plant JSC, Progress Michurinsk Plant JSC, Research Technological Institute Avangard JSC, Karachev Plant Electrodetal JSC, Research Center Module JSC, Pluton JSC, Don Factory Of Radio Components LSC, Integral Zapad JSC, Production Association Oktyabr FSUE, Energomash (named after Academician V.P. Glushko) JSC NPO, Dubna Switching Equipment Plant JSC, Dubna Cable Plant JSC, PSB Technologies LLC, Pantes LLC, State Scientific Research Institute Kristall JSC, Design Bureau of Navigation Systems JSC, Central Research Institute for Special Machinery JSC, Obninsk Research and Production Enterprise Technologiya (named after A.G. Romashin) JSC, Nortex LLC, AVIV Group LLC, Zavod Component OJSC, Research and Production Association Real-Time Software Complexes LLC, Kirov Plant Mayak PJSC, Tambov Plant Elektropribor PJSC, Izhevsk Mechanical Plant JSC, Research and Production Enterprise Inzhekt LLC, Murom Machine Building Plant Production Association JSC, Tekhnografit CJSC, Dzerzhinskoe Production Association Plastic JSC, NII Girikond JSC, Novosibirsk Plant of Radio Components Oxide JSC, Chepetsk Mechanical Plant JSC, Alabuga SEZ JSC"
+    ]
+   ],
+   "entites": [
+    "Ruspolymet JSC",
+    "K.A. Volodin Instrument Engineering Plant FSUE",
+    "Research and Production Center Almaz-Phazotron JSC",
+    "Penza Plant of Precision Instruments CJSC",
+    "Specelectroncomplect JSC",
+    "OK-Loza JSC",
+    "Experimental Design Bureau of Microelectronics JSC",
+    "Zavod Pribornykh Podshipnikov LLC",
+    "Voskhod Kaluga Radiotube Plant JSC",
+    "Progress Michurinsk Plant JSC",
+    "Research Technological Institute Avangard JSC",
+    "Karachev Plant Electrodetal JSC",
+    "Research Center Module JSC",
+    "Pluton JSC",
+    "Don Factory Of Radio Components LSC",
+    "Integral Zapad JSC",
+    "Production Association Oktyabr FSUE",
+    "Energomash (named after Academician V.P. Glushko) JSC NPO",
+    "Dubna Switching Equipment Plant JSC",
+    "Dubna Cable Plant JSC",
+    "PSB Technologies LLC",
+    "Pantes LLC",
+    "State Scientific Research Institute Kristall JSC",
+    "Design Bureau of Navigation Systems JSC",
+    "Central Research Institute for Special Machinery JSC",
+    "Obninsk Research and Production Enterprise Technologiya (named after A.G. Romashin) JSC",
+    "Nortex LLC",
+    "AVIV Group LLC",
+    "Zavod Component OJSC",
+    "Research and Production Association Real-Time Software Complexes LLC",
+    "Kirov Plant Mayak PJSC",
+    "Tambov Plant Elektropribor PJSC",
+    "Izhevsk Mechanical Plant JSC",
+    "Research and Production Enterprise Inzhekt LLC",
+    "Murom Machine Building Plant Production Association JSC",
+    "Tekhnografit CJSC",
+    "Dzerzhinskoe Production Association Plastic JSC",
+    "NII Girikond JSC",
+    "Novosibirsk Plant of Radio Components Oxide JSC",
+    "Chepetsk Mechanical Plant JSC",
+    "Alabuga SEZ JSC"
+   ],
+   "liste_xml": "https://www.international.gc.ca/world-monde/assets/office_docs/international_relations-relations_internationales/sanctions/sema-lmes.xml",
+   "navires": [],
+   "nombre": 42,
+   "personnes": [
+    "Ildar Rashitovich TAZUTDINOV"
+   ],
+   "regime": "Russie",
+   "resume": "42 inscription(s) le 30 novembre 2026 : 1 personne(s), 41 entité(s)."
+  },
+  "direction": 0,
+  "entities": [
+   "Russie"
+  ],
+  "id": "sanctions_ca:2026-11-30:russie",
+  "kind": "sanctions_inscriptions",
+  "notes": [
+   "La liste consolidée n'a pas force de loi : seuls les règlements font foi."
+  ],
+  "occurred_on": "2026-11-30",
+  "official_id": "2026-11-30:russie",
+  "official_url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=fra",
+  "parser_version": "sanctions-ca-1",
+  "published_on": "2026-11-30",
+  "sha256": "94eddacac75eede2cc347c19376c3cdc097b3264e7329ef0cb983948a6bc58ea",
+  "source": "sanctions_ca",
+  "tickers": [],
+  "title": "Sanctions canadiennes (Russie) : 42 nouvelle(s) inscription(s)"
+ },
+ {
   "amount_max": 10000000.0,
   "amount_min": 10000000.0,
   "badge": "officiel",
@@ -48213,110 +48328,6 @@
   "source": "contrats_ca_10k",
   "tickers": [],
   "title": "Contrat fédéral de 16,2 M$ : SKYFLY SOLUTIONS INC., IFATHOM CORP, & EPI-USE NOW INC. IN JOINT VENTURE (Services partagés Canada)"
- },
- {
-  "amount_max": 28967887.17,
-  "amount_min": 28967887.17,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_de_la_fiche_du_contrat": true,
-   "montant_coherent": true,
-   "seuil_de_10_millions": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "trimestre_declare_valide": true,
-   "type_d_instrument_connu": true,
-   "valeurs_lues": true
-  },
-  "collected_at": "2026-11-03T11:09:25+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "_id": 32869855,
-   "amendment_value": "28967887.17",
-   "contract_date": "2025-08-22",
-   "contract_value": "63059981.33",
-   "description_fr": "Équipement de communications/de réseau (comprend les équipements analogique, numérique et combiné, le câblage, les pièces et les périphériques)",
-   "details": [
-    [
-     "Fournisseur",
-     "IBM CANADA LTD."
-    ],
-    [
-     "Ministère ou organisme",
-     "Services partagés Canada"
-    ],
-    [
-     "Hausse",
-     "29,0 M$"
-    ],
-    [
-     "Nouvelle valeur totale",
-     "63,1 M$"
-    ],
-    [
-     "Valeur d'origine",
-     "32,3 M$"
-    ],
-    [
-     "Date du contrat",
-     "2025-08-22"
-    ],
-    [
-     "Description",
-     "Équipement de communications/de réseau (comprend les équipements analogique, numérique et combiné, le câblage, les pièces et les périphériques)"
-    ],
-    [
-     "Type",
-     "modification d'un contrat"
-    ],
-    [
-     "Trimestre déclaré",
-     "juillet à septembre 2026"
-    ],
-    [
-     "Référence",
-     "C-2026-2027-Q2-00015"
-    ]
-   ],
-   "fournisseur": "IBM CANADA LTD.",
-   "instrument_type": "A",
-   "ministere": "Services partagés Canada",
-   "montant": 28967887.17,
-   "original_value": "32346049.61",
-   "owner_org": "ssc-spc",
-   "owner_org_title": "Shared Services Canada | Services partagés Canada",
-   "reference_number": "C-2026-2027-Q2-00015",
-   "reporting_period": "2026-2027-Q2",
-   "type": "modification d'un contrat",
-   "vendor_name": "IBM CANADA LTD."
-  },
-  "direction": 0,
-  "entities": [
-   "IBM CANADA LTD.",
-   "Services partagés Canada"
-  ],
-  "id": "contrats_ca_10k:ssc-spc:C-2026-2027-Q2-00015",
-  "kind": "contrat_modifie",
-  "notes": [
-   "Date de publication : le jour où Radar a vu la ligne pour la 1re fois (le portail ne date pas chaque ligne).",
-   "Date exacte de la modification non publiée : déclarée pour le trimestre juillet à septembre 2026."
-  ],
-  "occurred_on": "2026-07-01",
-  "official_id": "ssc-spc:C-2026-2027-Q2-00015",
-  "official_url": "https://rechercher.ouvert.canada.ca/contrats/record/ssc-spc,C-2026-2027-Q2-00015",
-  "parser_version": "contrats-ca-1",
-  "published_on": "2026-11-03",
-  "sha256": "9311a458c13be5d040e0c1f23537a1f852c6135596cd869bd981823066fb4cae",
-  "source": "contrats_ca_10k",
-  "tickers": [],
-  "title": "Contrat fédéral modifié : +29,0 M$ pour IBM CANADA LTD. (Services partagés Canada), valeur totale 63,1 M$"
  },
  {
   "amount_max": null,
