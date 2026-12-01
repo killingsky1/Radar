@@ -3,6 +3,850 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "indicateur_de_la_liste_officielle": true,
+   "lien_du_quotidien": true,
+   "resume_lu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T00:01:34+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "details": [
+    [
+     "Indicateur",
+     "Produit intérieur brut par industrie"
+    ],
+    [
+     "Période",
+     "septembre 2026"
+    ]
+   ],
+   "indicateur": "Produit intérieur brut par industrie",
+   "lien": "https://www.statcan.gc.ca/daily-quotidien/261130/dq261130b-fra.htm",
+   "liste_officielle": "https://www150.statcan.gc.ca/n1/dai-quo/cal1-fra.htm",
+   "mis_a_jour": "2026-11-30T08:30:00-05:00",
+   "periode": "septembre 2026",
+   "resume": "Le produit intérieur brut réel a diminué de 0,3 % en septembre, après avoir été essentiellement inchangé en août."
+  },
+  "direction": 0,
+  "entities": [
+   "Statistique Canada"
+  ],
+  "id": "statcan:261130/dq261130b",
+  "kind": "indicateur_principal",
+  "notes": [],
+  "occurred_on": "2026-11-30",
+  "official_id": "261130/dq261130b",
+  "official_url": "https://www.statcan.gc.ca/daily-quotidien/261130/dq261130b-fra.htm",
+  "parser_version": "statcan-1",
+  "published_on": "2026-11-30",
+  "sha256": "800076143eeb0a42dd2f3f2b9fa2ccfa98b2b330e203c04d89749098f80a1c37",
+  "source": "statcan",
+  "tickers": [],
+  "title": "Statistique Canada : Produit intérieur brut par industrie, septembre 2026"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "indicateur_de_la_liste_officielle": true,
+   "lien_du_quotidien": true,
+   "resume_lu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T00:01:34+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "details": [
+    [
+     "Indicateur",
+     "Produit intérieur brut, revenus et dépenses"
+    ],
+    [
+     "Période",
+     "troisième trimestre de 2026"
+    ]
+   ],
+   "indicateur": "Produit intérieur brut, revenus et dépenses",
+   "lien": "https://www.statcan.gc.ca/daily-quotidien/261130/dq261130a-fra.htm",
+   "liste_officielle": "https://www150.statcan.gc.ca/n1/dai-quo/cal1-fra.htm",
+   "mis_a_jour": "2026-11-30T08:30:00-05:00",
+   "periode": "troisième trimestre de 2026",
+   "resume": "Le produit intérieur brut réel a progressé de 0,5 % au troisième trimestre. L'augmentation est principalement attribuable à la hausse de la demande intérieure finale, surtout au chapitre de l'investissement en bâtiments résidentiels et en ouvrages non résidentiels et des dépenses des ménages."
+  },
+  "direction": 0,
+  "entities": [
+   "Statistique Canada"
+  ],
+  "id": "statcan:261130/dq261130a",
+  "kind": "indicateur_principal",
+  "notes": [],
+  "occurred_on": "2026-11-30",
+  "official_id": "261130/dq261130a",
+  "official_url": "https://www.statcan.gc.ca/daily-quotidien/261130/dq261130a-fra.htm",
+  "parser_version": "statcan-1",
+  "published_on": "2026-11-30",
+  "sha256": "1fa813ba41589f6b82be9e4455b65ea09bf424dd2d5109c17669119c079a4906",
+  "source": "statcan",
+  "tickers": [],
+  "title": "Statistique Canada : Produit intérieur brut, revenus et dépenses, troisième trimestre de 2026"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-01T00:01:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "209742",
+   "date_rapport": "2026-11-24",
+   "long": 81220,
+   "marche": "Nasdaq-100 (E-mini)",
+   "net": 14429,
+   "nom_officiel": "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 316859,
+   "short": 66791,
+   "variation": 10124
+  },
+  "direction": 1,
+  "entities": [
+   "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261124209742F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "261124209742F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261124209742F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-11-30",
+  "sha256": "6a64241a3ef7643c9d3db54bc83a8d4c590d52fcd92bf4c246c54e1bb3eca249",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Nasdaq-100 (E-mini) : les gros spéculateurs sont acheteurs nets de 14 429 contrats (+10 124 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-01T00:01:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "13874A",
+   "date_rapport": "2026-11-24",
+   "long": 290984,
+   "marche": "S&P 500 (E-mini)",
+   "net": -52246,
+   "nom_officiel": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 2177354,
+   "short": 343230,
+   "variation": 41720
+  },
+  "direction": 1,
+  "entities": [
+   "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:26112413874AF",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "26112413874AF",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=26112413874AF",
+  "parser_version": "cftc-1",
+  "published_on": "2026-11-30",
+  "sha256": "c8fc49e01cf9e341152edb86ed043aca3fdcffeb6427090939233045ed6a1b33",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "S&P 500 (E-mini) : les gros spéculateurs sont vendeurs nets de 52 246 contrats (+41 720 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-01T00:01:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "133741",
+   "date_rapport": "2026-11-24",
+   "long": 12838,
+   "marche": "Bitcoin (CME)",
+   "net": 2519,
+   "nom_officiel": "BITCOIN - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 16679,
+   "short": 10319,
+   "variation": 991
+  },
+  "direction": 1,
+  "entities": [
+   "BITCOIN - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261124133741F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "261124133741F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261124133741F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-11-30",
+  "sha256": "3dfa118f259a5bb08ca097f513af297f8affb4f63d7c9a7d501a5277fd9aacf6",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Bitcoin (CME) : les gros spéculateurs sont acheteurs nets de 2 519 contrats (+991 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-01T00:01:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "090741",
+   "date_rapport": "2026-11-24",
+   "long": 111745,
+   "marche": "Dollar canadien",
+   "net": -34971,
+   "nom_officiel": "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 395468,
+   "short": 146716,
+   "variation": 10077
+  },
+  "direction": 1,
+  "entities": [
+   "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261124090741F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "261124090741F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261124090741F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-11-30",
+  "sha256": "d93237ec84f231559f284ca85c99a7a5ecda5af2b5f262264f4d75c102fdf112",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Dollar canadien : les gros spéculateurs sont vendeurs nets de 34 971 contrats (+10 077 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-01T00:01:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "088691",
+   "date_rapport": "2026-11-24",
+   "long": 202707,
+   "marche": "Or",
+   "net": 157349,
+   "nom_officiel": "GOLD - COMMODITY EXCHANGE INC.",
+   "open_interest": 373563,
+   "short": 45358,
+   "variation": -8783
+  },
+  "direction": -1,
+  "entities": [
+   "GOLD - COMMODITY EXCHANGE INC."
+  ],
+  "id": "cftc_cot:261124088691F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "261124088691F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261124088691F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-11-30",
+  "sha256": "b456f16c256d225aa7d1710a5e9fa274a3d85014214ae31ea770f82820506e2f",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Or : les gros spéculateurs sont acheteurs nets de 157 349 contrats (−8 783 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-01T00:01:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "085692",
+   "date_rapport": "2026-11-24",
+   "long": 66808,
+   "marche": "Cuivre",
+   "net": 9607,
+   "nom_officiel": "COPPER- #1 - COMMODITY EXCHANGE INC.",
+   "open_interest": 293181,
+   "short": 57201,
+   "variation": -8170
+  },
+  "direction": -1,
+  "entities": [
+   "COPPER- #1 - COMMODITY EXCHANGE INC."
+  ],
+  "id": "cftc_cot:261124085692F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "261124085692F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261124085692F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-11-30",
+  "sha256": "e04868229ad16e4ef349fcc6cfc66eed6dd75bfd50a1005f8caf61094da33704",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Cuivre : les gros spéculateurs sont acheteurs nets de 9 607 contrats (−8 170 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-01T00:01:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "067651",
+   "date_rapport": "2026-11-24",
+   "long": 294850,
+   "marche": "Pétrole WTI",
+   "net": 52435,
+   "nom_officiel": "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE",
+   "open_interest": 1823549,
+   "short": 242415,
+   "variation": -10701
+  },
+  "direction": -1,
+  "entities": [
+   "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261124067651F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "261124067651F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261124067651F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-11-30",
+  "sha256": "6871d17e6a3c49ac12bcac706c1cc7a5f5cd6ab5f20fbdc213a4e9634fc4e168",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Pétrole WTI : les gros spéculateurs sont acheteurs nets de 52 435 contrats (−10 701 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-01T00:01:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "043602",
+   "date_rapport": "2026-11-24",
+   "long": 672081,
+   "marche": "Obligations américaines 10 ans",
+   "net": -1096582,
+   "nom_officiel": "UST 10Y NOTE - CHICAGO BOARD OF TRADE",
+   "open_interest": 6595402,
+   "short": 1768663,
+   "variation": -47683
+  },
+  "direction": -1,
+  "entities": [
+   "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+  ],
+  "id": "cftc_cot:261124043602F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "261124043602F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261124043602F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-11-30",
+  "sha256": "196081a1cf1975518a1bb9a55933f64d0f52d199175e44bfef06146101882178",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Obligations américaines 10 ans : les gros spéculateurs sont vendeurs nets de 1 096 582 contrats (−47 683 en une semaine)"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T00:01:29+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "OH02",
+   "elu": "David J. Taylor",
+   "lecture_complete": true,
+   "nom_sec": "PROCTER & GAMBLE Co",
+   "rapport": "20037919",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Procter & Gamble Company (PG) [ST]",
+     "avis": "2026-11-25",
+     "date": "2026-11-24",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "David J. Taylor",
+   "PROCTER & GAMBLE Co"
+  ],
+  "id": "chambre_ptr:20037919:PG:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "20037919:PG:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-11-29",
+  "sha256": "72a82350323008813431a5488e9291f39b7b16116b930f07ff26a8c0c1e9554e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "PG"
+  ],
+  "title": "David J. Taylor (Chambre, OH02) vend PG"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T00:01:29+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "OH02",
+   "elu": "David J. Taylor",
+   "lecture_complete": true,
+   "nom_sec": "LAM RESEARCH CORP",
+   "rapport": "20037919",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Lam Research Corporation - Common Stock (LRCX) [ST]",
+     "avis": "2026-11-25",
+     "date": "2026-11-24",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "David J. Taylor",
+   "LAM RESEARCH CORP"
+  ],
+  "id": "chambre_ptr:20037919:LRCX:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "20037919:LRCX:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-11-29",
+  "sha256": "72a82350323008813431a5488e9291f39b7b16116b930f07ff26a8c0c1e9554e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "LRCX"
+  ],
+  "title": "David J. Taylor (Chambre, OH02) achète LRCX"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T00:01:29+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "OH02",
+   "elu": "David J. Taylor",
+   "lecture_complete": true,
+   "nom_sec": "HOME DEPOT, INC.",
+   "rapport": "20037919",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Home Depot, Inc. (HD) [ST]",
+     "avis": "2026-11-25",
+     "date": "2026-11-24",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "David J. Taylor",
+   "HOME DEPOT, INC."
+  ],
+  "id": "chambre_ptr:20037919:HD:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-24",
+  "official_id": "20037919:HD:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-11-29",
+  "sha256": "72a82350323008813431a5488e9291f39b7b16116b930f07ff26a8c0c1e9554e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "HD"
+  ],
+  "title": "David J. Taylor (Chambre, OH02) vend HD"
+ },
+ {
+  "amount_max": 350000.0,
+  "amount_min": 150002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T00:01:28+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "senat",
+   "circonscription": null,
+   "elu": "John W Hickenlooper",
+   "lecture_complete": true,
+   "nom_sec": "SIRIUS XM HOLDINGS INC.",
+   "rapport": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
+   "recoupements": {
+    "date_de_depot": true,
+    "nom_lu": true
+   },
+   "transactions": [
+    {
+     "actif": "SiriusXM Holdings Inc. - Common Stock",
+     "commentaire": "Underlying asset of Fidelity Brokerage Account",
+     "date": "2026-11-04",
+     "montant": "$50,001 - $100,000",
+     "partielle": true,
+     "proprietaire": "Spouse",
+     "type_officiel": "Sale (Partial)"
+    },
+    {
+     "actif": "SiriusXM Holdings Inc. - Common Stock",
+     "commentaire": "Underyling asset of UBS Brokerage Account",
+     "date": "2026-10-29",
+     "montant": "$100,001 - $250,000",
+     "partielle": false,
+     "proprietaire": "Spouse",
+     "type_officiel": "Sale (Full)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "John W Hickenlooper",
+   "SIRIUS XM HOLDINGS INC."
+  ],
+  "id": "senat_ptr:1d75cb4e-2c07-44bc-b985-ef13e1142388:SIRI:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-10-29",
+  "official_id": "1d75cb4e-2c07-44bc-b985-ef13e1142388:SIRI:S",
+  "official_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+  "parser_version": "elus-1",
+  "published_on": "2026-11-29",
+  "sha256": "a7ed799e54048d01987331a690359ed3c8b6aade089eabb8dafb5b1a705911ee",
+  "source": "senat_ptr",
+  "tickers": [
+   "SIRI"
+  ],
+  "title": "John W Hickenlooper (Sénat) vend SIRI (2 transactions) — conjoint·e"
+ },
+ {
+  "amount_max": 250000.0,
+  "amount_min": 100001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-01T00:01:28+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "senat",
+   "circonscription": null,
+   "elu": "John W Hickenlooper",
+   "lecture_complete": true,
+   "nom_sec": "Liberty Media Corp",
+   "rapport": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
+   "recoupements": {
+    "date_de_depot": true,
+    "nom_lu": true
+   },
+   "transactions": [
+    {
+     "actif": "Liberty Media Corporation - Series C Common Stock",
+     "commentaire": null,
+     "date": "2026-11-09",
+     "montant": "$100,001 - $250,000",
+     "partielle": true,
+     "proprietaire": "Spouse",
+     "type_officiel": "Sale (Partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "John W Hickenlooper",
+   "Liberty Media Corp"
+  ],
+  "id": "senat_ptr:1d75cb4e-2c07-44bc-b985-ef13e1142388:FWONK:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-09",
+  "official_id": "1d75cb4e-2c07-44bc-b985-ef13e1142388:FWONK:S",
+  "official_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+  "parser_version": "elus-1",
+  "published_on": "2026-11-29",
+  "sha256": "a7ed799e54048d01987331a690359ed3c8b6aade089eabb8dafb5b1a705911ee",
+  "source": "senat_ptr",
+  "tickers": [
+   "FWONK"
+  ],
+  "title": "John W Hickenlooper (Sénat) vend FWONK — conjoint·e"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
   "category": "baleines",
   "checks": {
    "champs_requis": true,
@@ -19795,6 +20639,68 @@
    "source_officielle": true,
    "symboles_valides": true
   },
+  "collected_at": "2026-12-01T00:01:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "application": "NDA220905",
+   "classe": "TYPE 1",
+   "compagnie": "BridgeBio Pharma, Inc.",
+   "date": "20261123",
+   "fabricant": "BridgeBio Pharma, Inc.",
+   "ingredients": [
+    "RIBITOL"
+   ],
+   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220905Orig1s000ltr.pdf",
+   "marques": [
+    "WELGEMDA"
+   ],
+   "numero_soumission": "1",
+   "orphelin": true,
+   "priorite": "PRIORITY",
+   "sponsor": "ML BIO SOLUTIONS INC",
+   "statut": "AP",
+   "type_soumission": "ORIG"
+  },
+  "direction": 1,
+  "entities": [
+   "BridgeBio Pharma, Inc."
+  ],
+  "id": "fda:NDA220905-ORIG-1",
+  "kind": "approbation_fda",
+  "notes": [
+   "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important.",
+   "Médicament orphelin : maladie rare."
+  ],
+  "occurred_on": "2026-11-23",
+  "official_id": "NDA220905-ORIG-1",
+  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905",
+  "parser_version": "fda-1",
+  "published_on": "2026-11-23",
+  "sha256": "d2ef232b35a0bd6dd4c59d893366db4501c101b58234e62b3a38c847acd78135",
+  "source": "fda",
+  "tickers": [
+   "BBIO"
+  ],
+  "title": "FDA : nouveau médicament approuvé, WELGEMDA (ribitol), de BridgeBio Pharma, Inc."
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "approbation_originale": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lettre_officielle": true,
+   "nouvelle_molecule": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
   "collected_at": "2026-11-27T22:21:25+00:00",
   "confirmations": [],
   "currency": "USD",
@@ -19836,66 +20742,6 @@
   "source": "fda",
   "tickers": [],
   "title": "FDA : nouveau médicament approuvé, WILSERDLY (giredestrant), de GENENTECH INC"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "approbation_originale": true,
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lettre_officielle": true,
-   "nouvelle_molecule": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-27T22:21:25+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "application": "NDA220905",
-   "classe": "TYPE 1",
-   "compagnie": "ML BIO SOLUTIONS INC",
-   "date": "20261123",
-   "fabricant": null,
-   "ingredients": [
-    "RIBITOL"
-   ],
-   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220905Orig1s000ltr.pdf",
-   "marques": [
-    "WELGEMDA"
-   ],
-   "numero_soumission": "1",
-   "orphelin": true,
-   "priorite": "PRIORITY",
-   "sponsor": "ML BIO SOLUTIONS INC",
-   "statut": "AP",
-   "type_soumission": "ORIG"
-  },
-  "direction": 1,
-  "entities": [
-   "ML BIO SOLUTIONS INC"
-  ],
-  "id": "fda:NDA220905-ORIG-1",
-  "kind": "approbation_fda",
-  "notes": [
-   "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important.",
-   "Médicament orphelin : maladie rare."
-  ],
-  "occurred_on": "2026-11-23",
-  "official_id": "NDA220905-ORIG-1",
-  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905",
-  "parser_version": "fda-1",
-  "published_on": "2026-11-23",
-  "sha256": "d2ef232b35a0bd6dd4c59d893366db4501c101b58234e62b3a38c847acd78135",
-  "source": "fda",
-  "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, WELGEMDA (ribitol), de ML BIO SOLUTIONS INC"
  },
  {
   "amount_max": null,
@@ -32634,471 +33480,6 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-21T03:18:21+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 15147694.0,
-   "amendement": "14",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": null,
-   "cik_emetteur": "0001849396",
-   "cik_sujet_entete": "0001849396",
-   "date_evenement": "2026-11-18",
-   "declarant": "Mithaq Capital SPC",
-   "extrait_but": null,
-   "nb_personnes": 3,
-   "nom_emetteur": "Nexxen International Ltd.",
-   "pourcentage": 26.6,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "CO",
-    "IN"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Mithaq Capital SPC",
-   "Nexxen International Ltd."
-  ],
-  "id": "sec_13dg:0001834600-26-000043",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-18",
-  "official_id": "0001834600-26-000043",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1849396/000183460026000043/0001834600-26-000043-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-20",
-  "sha256": "6b7f0cc68fb1856a5a30d99bf69e440fe74b5d2ea0139f9a20ec9ce1e505d1c5",
-  "source": "sec_13dg",
-  "tickers": [
-   "NEXN"
-  ],
-  "title": "Mithaq Capital SPC détient 26,6 % de Nexxen International Ltd. (13D, intentions actives, mise à jour n° 14)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-21T03:18:21+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 117647.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0001869467",
-   "cik_sujet_entete": "0001869467",
-   "date_evenement": "2025-10-28",
-   "declarant": "Proximity Labs",
-   "extrait_but": "The Reporting Persons acquired the securities reported in this Schedule 13D in connection with the private placement transactions entered into by the Issuer on October 27, 2025 and closed on October 28, 2025 (collectively, the \"PIPE Transaction\"), in which the Issuer issued shares of Common Stock an",
-   "nb_personnes": 4,
-   "nom_emetteur": "SVRN, Inc.",
-   "pourcentage": 6.3,
-   "type": "SCHEDULE 13D",
-   "types_declarants": [
-    "CO",
-    "IN",
-    "OO"
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Proximity Labs",
-   "SVRN, Inc."
-  ],
-  "id": "sec_13dg:0001493152-26-053483",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2025-10-28",
-  "official_id": "0001493152-26-053483",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1869467/000149315226053483/0001493152-26-053483-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-20",
-  "sha256": "daee0630dc7627c71b24e881bd3bc95d7d380ee4c05e3505ec1006673c7f8d96",
-  "source": "sec_13dg",
-  "tickers": [
-   "SVRN"
-  ],
-  "title": "Proximity Labs détient 6,3 % de SVRN, Inc. (13D, intentions actives)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-21T03:18:21+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 98292876.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0001966233",
-   "cik_sujet_entete": "0001966233",
-   "date_evenement": "2026-11-13",
-   "declarant": "Noveau Jumpstar Limited",
-   "extrait_but": "On May 29, 2026, the Issuer, Noveau and certain other parties (together, the \"Sellers\") entered into a second amendment to the Tranche 2 APA (the \"Tranche 2 APA Amendment\"), pursuant to which the Issuer agreed to acquire from the Sellers on-rack crypto mining machines, in consideration of the issuan",
-   "nb_personnes": 2,
-   "nom_emetteur": "NIP Group Inc.",
-   "pourcentage": 15.2,
-   "type": "SCHEDULE 13D",
-   "types_declarants": [
-    "CO",
-    "OO"
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Noveau Jumpstar Limited",
-   "NIP Group Inc."
-  ],
-  "id": "sec_13dg:0001493152-26-053398",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-13",
-  "official_id": "0001493152-26-053398",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1966233/000149315226053398/0001493152-26-053398-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-20",
-  "sha256": "880f569ae0f2283864fe5108167d0d37d78a147d604e90d058d7f9cc05655dd0",
-  "source": "sec_13dg",
-  "tickers": [
-   "NIPG"
-  ],
-  "title": "Noveau Jumpstar Limited détient 15,2 % de NIP Group Inc. (13D, intentions actives)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-21T03:18:21+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 10144817.0,
-   "amendement": "1",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0001832487",
-   "cik_sujet_entete": "0001832487",
-   "date_evenement": "2026-11-18",
-   "declarant": "ELLIS THOMAS B",
-   "extrait_but": "Item 4 is hereby amended and supplemented to add the following at the end thereof: The information in Item 5(c) is incorporated herein by reference.",
-   "nb_personnes": 4,
-   "nom_emetteur": "Guerrilla RF, Inc.",
-   "pourcentage": 48.2,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "IN",
-    "OO",
-    "PN"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "ELLIS THOMAS B",
-   "Guerrilla RF, Inc."
-  ],
-  "id": "sec_13dg:0001437749-26-037944",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-18",
-  "official_id": "0001437749-26-037944",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926037944/0001437749-26-037944-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-20",
-  "sha256": "c76b8d9b5b604f2a4aeb155765e2d552f8f2470b91f2b9dacdfd45ffb6db59c6",
-  "source": "sec_13dg",
-  "tickers": [
-   "GUER"
-  ],
-  "title": "ELLIS THOMAS B détient 48,2 % de Guerrilla RF, Inc. (13D, intentions actives, mise à jour n° 1)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-21T03:18:21+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 9738047.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0002100848",
-   "cik_sujet_entete": "0002100848",
-   "date_evenement": "2026-11-13",
-   "declarant": "Patrick Michael George",
-   "extrait_but": "The Reporting Persons acquired the shares of Common Stock reported herein in connection with the Reorganization, pursuant to which the Issuer became the holding company of VersaBank and succeeded VersaBank as the publicly traded company in which shareholders of VersaBank held their equity interest.",
-   "nb_personnes": 2,
-   "nom_emetteur": "Versa Bancorp",
-   "pourcentage": 29.9,
-   "type": "SCHEDULE 13D",
-   "types_declarants": [
-    "CO",
-    "IN"
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Patrick Michael George",
-   "Versa Bancorp"
-  ],
-  "id": "sec_13dg:0001104659-26-130508",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-13",
-  "official_id": "0001104659-26-130508",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/2100848/000110465926130508/0001104659-26-130508-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-20",
-  "sha256": "f46c66d8f46f9f19163414a0fa5f25393ef94ca779b69b2b91aa5e5661a5f9d9",
-  "source": "sec_13dg",
-  "tickers": [
-   "VRSA"
-  ],
-  "title": "Patrick Michael George détient 29,9 % de Versa Bancorp (13D, intentions actives)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-21T03:18:20+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 162897.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": null,
-   "cik_emetteur": "0001819794",
-   "cik_sujet_entete": "0001819794",
-   "date_evenement": "2026-02-20",
-   "declarant": "Anthony Milewski",
-   "extrait_but": null,
-   "nb_personnes": 1,
-   "nom_emetteur": "Fusion Fuel Green PLC",
-   "pourcentage": 5.4,
-   "type": "SCHEDULE 13G",
-   "types_declarants": [
-    "IN"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Anthony Milewski",
-   "Fusion Fuel Green PLC"
-  ],
-  "id": "sec_13dg:0001493152-26-053524",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-02-20",
-  "official_id": "0001493152-26-053524",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1819794/000149315226053524/0001493152-26-053524-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-20",
-  "sha256": "7df800d51f2cc6b27f523e7c522d470454e569263a57e01a89a21bc786a81a23",
-  "source": "sec_13dg",
-  "tickers": [
-   "HTOO"
-  ],
-  "title": "Anthony Milewski détient 5,4 % de Fusion Fuel Green PLC (13G, placement passif)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-21T03:18:20+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 137447.0,
-   "amendement": "2",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0001780201",
-   "cik_sujet_entete": "0001780201",
-   "date_evenement": "2026-11-19",
-   "declarant": "Friedland Enterprises LLC",
-   "extrait_but": "EXPLANATORY NOTE This Amendment No. 2 amends and supplements the Schedule 13D originally filed by Christian B. Friedland (\"Friedland\" or the \"Reporting Person\"), through Friedland Enterprises, with the Securities and Exchange Commission on January 9, 2026, as amended by Amendment No. 1 filed on Apri",
-   "nb_personnes": 1,
-   "nom_emetteur": "Lulu's Fashion Lounge Holdings, Inc.",
-   "pourcentage": 4.7,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "OO"
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Friedland Enterprises LLC",
-   "Lulu's Fashion Lounge Holdings, Inc."
-  ],
-  "id": "sec_13dg:0001493152-26-053444",
-  "kind": "sous_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-19",
-  "official_id": "0001493152-26-053444",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1780201/000149315226053444/0001493152-26-053444-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-20",
-  "sha256": "20e83a147b1dac04e0f9bffc44b89c7475afcf7701e5428a9d3ddaa2e122a9d4",
-  "source": "sec_13dg",
-  "tickers": [
-   "LVLU"
-  ],
-  "title": "Friedland Enterprises LLC passe sous 5 % de Lulu's Fashion Lounge Holdings, Inc. : il en détient maintenant 4,7 % (13D, intentions actives, mise à jour n° 2)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-21T03:18:20+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 2309559.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": null,
-   "cik_emetteur": "0001637715",
-   "cik_sujet_entete": "0001637715",
-   "date_evenement": "2026-11-13",
-   "declarant": "Venrock Healthcare Capital Partners III, L.P.",
-   "extrait_but": null,
-   "nb_personnes": 7,
-   "nom_emetteur": "OnKure Therapeutics, Inc.",
-   "pourcentage": 5.7,
-   "type": "SCHEDULE 13G",
-   "types_declarants": [
-    "IN",
-    "OO",
-    "PN"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Venrock Healthcare Capital Partners III, L.P.",
-   "OnKure Therapeutics, Inc."
-  ],
-  "id": "sec_13dg:0001231919-26-001621",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-13",
-  "official_id": "0001231919-26-001621",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1637715/000123191926001621/0001231919-26-001621-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-20",
-  "sha256": "c8701cc247f5a29653b10e8524e187412ea9e32b653a7889563a34f59b339bf8",
-  "source": "sec_13dg",
-  "tickers": [
-   "OKUR"
-  ],
-  "title": "Venrock Healthcare Capital Partners III, L.P. détient 5,7 % de OnKure Therapeutics, Inc. (13G, placement passif)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
   "category": "canada",
   "checks": {
    "champs_requis": true,
@@ -35303,351 +35684,6 @@
    "TPR"
   ],
   "title": "Terri A. Sewell (Chambre, AL07) vend TPR"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-19T19:28:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "OH06",
-   "elu": "Michael Rulli",
-   "lecture_complete": true,
-   "nom_sec": "NVIDIA CORP",
-   "rapport": "20036855",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
-     "avis": "2026-10-28",
-     "date": "2026-10-28",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Michael Rulli",
-   "NVIDIA CORP"
-  ],
-  "id": "chambre_ptr:20036855:NVDA:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-28",
-  "official_id": "20036855:NVDA:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-18",
-  "sha256": "8e269d68a3effa301ebc50ead090e12f962d3e456e52394d502533e74434746c",
-  "source": "chambre_ptr",
-  "tickers": [
-   "NVDA"
-  ],
-  "title": "Michael Rulli (Chambre, OH06) vend NVDA"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-19T19:28:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "OH06",
-   "elu": "Michael Rulli",
-   "lecture_complete": true,
-   "nom_sec": "MICROSOFT CORP",
-   "rapport": "20036855",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Microsoft Corporation - Common Stock (MSFT) [ST]",
-     "avis": "2026-11-04",
-     "date": "2026-11-04",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Michael Rulli",
-   "MICROSOFT CORP"
-  ],
-  "id": "chambre_ptr:20036855:MSFT:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-04",
-  "official_id": "20036855:MSFT:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-18",
-  "sha256": "8e269d68a3effa301ebc50ead090e12f962d3e456e52394d502533e74434746c",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MSFT"
-  ],
-  "title": "Michael Rulli (Chambre, OH06) achète MSFT"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-19T19:28:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "OH06",
-   "elu": "Michael Rulli",
-   "lecture_complete": true,
-   "nom_sec": "ELI LILLY & Co",
-   "rapport": "20036855",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Eli Lilly and Company Common Stock (LLY) [ST]",
-     "avis": "2026-11-04",
-     "date": "2026-11-04",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Michael Rulli",
-   "ELI LILLY & Co"
-  ],
-  "id": "chambre_ptr:20036855:LLY:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-04",
-  "official_id": "20036855:LLY:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-18",
-  "sha256": "8e269d68a3effa301ebc50ead090e12f962d3e456e52394d502533e74434746c",
-  "source": "chambre_ptr",
-  "tickers": [
-   "LLY"
-  ],
-  "title": "Michael Rulli (Chambre, OH06) vend LLY"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-19T19:28:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "OH06",
-   "elu": "Michael Rulli",
-   "lecture_complete": true,
-   "nom_sec": "Lumentum Holdings Inc.",
-   "rapport": "20036855",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Lumentum Holdings Inc. - Common Stock (LITE) [ST]",
-     "avis": "2026-11-04",
-     "date": "2026-11-04",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Michael Rulli",
-   "Lumentum Holdings Inc."
-  ],
-  "id": "chambre_ptr:20036855:LITE:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-04",
-  "official_id": "20036855:LITE:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-18",
-  "sha256": "8e269d68a3effa301ebc50ead090e12f962d3e456e52394d502533e74434746c",
-  "source": "chambre_ptr",
-  "tickers": [
-   "LITE"
-  ],
-  "title": "Michael Rulli (Chambre, OH06) vend LITE"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-19T19:28:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "OH06",
-   "elu": "Michael Rulli",
-   "lecture_complete": true,
-   "nom_sec": "Alphabet Inc.",
-   "rapport": "20036855",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Alphabet Inc. - Class A Common Stock (GOOGL) [ST]",
-     "avis": "2026-11-04",
-     "date": "2026-11-04",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Michael Rulli",
-   "Alphabet Inc."
-  ],
-  "id": "chambre_ptr:20036855:GOOGL:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-04",
-  "official_id": "20036855:GOOGL:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-18",
-  "sha256": "8e269d68a3effa301ebc50ead090e12f962d3e456e52394d502533e74434746c",
-  "source": "chambre_ptr",
-  "tickers": [
-   "GOOGL"
-  ],
-  "title": "Michael Rulli (Chambre, OH06) vend GOOGL"
  },
  {
   "amount_max": null,
@@ -40488,15 +40524,15 @@
    "source_officielle": true,
    "symboles_valides": true
   },
-  "collected_at": "2026-11-25T04:59:15+00:00",
+  "collected_at": "2026-12-01T00:01:06+00:00",
   "confirmations": [],
   "currency": "USD",
   "data": {
    "application": "NDA220414",
    "classe": "TYPE 1",
-   "compagnie": "EMD SERONO",
+   "compagnie": "EMD Serono Inc.",
    "date": "20261110",
-   "fabricant": null,
+   "fabricant": "EMD Serono Inc.",
    "ingredients": [
     "PIMICOTINIB"
    ],
@@ -40513,7 +40549,7 @@
   },
   "direction": 1,
   "entities": [
-   "EMD SERONO"
+   "EMD Serono Inc."
   ],
   "id": "fda:NDA220414-ORIG-1",
   "kind": "approbation_fda",
@@ -40526,7 +40562,7 @@
   "sha256": "bd58a49af34d4676e285f7effcc5496f85abda5043a9dc2d420c1ff128adaa98",
   "source": "fda",
   "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, PIMJETMI (pimicotinib), de EMD SERONO"
+  "title": "FDA : nouveau médicament approuvé, PIMJETMI (pimicotinib), de EMD Serono Inc."
  },
  {
   "amount_max": null,
@@ -47060,205 +47096,6 @@
   "source": "contrats_ca_10k",
   "tickers": [],
   "title": "Contrat fédéral modifié : +29,0 M$ pour IBM CANADA LTD. (Services partagés Canada), valeur totale 63,1 M$"
- },
- {
-  "amount_max": 19134896.65,
-  "amount_min": 19134896.65,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_de_la_fiche_du_contrat": true,
-   "montant_coherent": true,
-   "seuil_de_10_millions": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "trimestre_declare_valide": true,
-   "type_d_instrument_connu": true,
-   "valeurs_lues": true
-  },
-  "collected_at": "2026-11-03T11:09:25+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "_id": 32869854,
-   "amendment_value": "19134896.65",
-   "contract_date": "2025-03-20",
-   "contract_value": "392977271.96",
-   "description_fr": "Licences/maintenance des logiciels système et utilitaires pour les serveurs, le stockage, les périphériques et les composantes",
-   "details": [
-    [
-     "Fournisseur",
-     "VMWARE INTERNATIONAL LTD"
-    ],
-    [
-     "Ministère ou organisme",
-     "Services partagés Canada"
-    ],
-    [
-     "Hausse",
-     "19,1 M$"
-    ],
-    [
-     "Nouvelle valeur totale",
-     "393,0 M$"
-    ],
-    [
-     "Valeur d'origine",
-     "373,8 M$"
-    ],
-    [
-     "Date du contrat",
-     "2025-03-20"
-    ],
-    [
-     "Description",
-     "Licences/maintenance des logiciels système et utilitaires pour les serveurs, le stockage, les périphériques et les composantes"
-    ],
-    [
-     "Type",
-     "modification d'un contrat"
-    ],
-    [
-     "Trimestre déclaré",
-     "juillet à septembre 2026"
-    ],
-    [
-     "Référence",
-     "C-2026-2027-Q2-00014"
-    ]
-   ],
-   "fournisseur": "VMWARE INTERNATIONAL LTD",
-   "instrument_type": "A",
-   "ministere": "Services partagés Canada",
-   "montant": 19134896.65,
-   "original_value": "373842375.31",
-   "owner_org": "ssc-spc",
-   "owner_org_title": "Shared Services Canada | Services partagés Canada",
-   "reference_number": "C-2026-2027-Q2-00014",
-   "reporting_period": "2026-2027-Q2",
-   "type": "modification d'un contrat",
-   "vendor_name": "VMWARE INTERNATIONAL LTD"
-  },
-  "direction": 0,
-  "entities": [
-   "VMWARE INTERNATIONAL LTD",
-   "Services partagés Canada"
-  ],
-  "id": "contrats_ca_10k:ssc-spc:C-2026-2027-Q2-00014",
-  "kind": "contrat_modifie",
-  "notes": [
-   "Date de publication : le jour où Radar a vu la ligne pour la 1re fois (le portail ne date pas chaque ligne).",
-   "Date exacte de la modification non publiée : déclarée pour le trimestre juillet à septembre 2026."
-  ],
-  "occurred_on": "2026-07-01",
-  "official_id": "ssc-spc:C-2026-2027-Q2-00014",
-  "official_url": "https://rechercher.ouvert.canada.ca/contrats/record/ssc-spc,C-2026-2027-Q2-00014",
-  "parser_version": "contrats-ca-1",
-  "published_on": "2026-11-03",
-  "sha256": "fa7e768aaec58d1babf3d8984c033c661d7f46b7eefcefec41edd65a65d7585e",
-  "source": "contrats_ca_10k",
-  "tickers": [],
-  "title": "Contrat fédéral modifié : +19,1 M$ pour VMWARE INTERNATIONAL LTD (Services partagés Canada), valeur totale 393,0 M$"
- },
- {
-  "amount_max": 16924645.63,
-  "amount_min": 16924645.63,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_de_la_fiche_du_contrat": true,
-   "montant_coherent": true,
-   "seuil_de_10_millions": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "trimestre_declare_valide": true,
-   "type_d_instrument_connu": true,
-   "valeurs_lues": true
-  },
-  "collected_at": "2026-11-03T11:09:25+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "_id": 32869851,
-   "amendment_value": "0.0",
-   "contract_date": "2026-08-24",
-   "contract_value": "16924645.63",
-   "description_fr": "Services professionnels dans les domaines de l'informatique et/ou des télécommunications",
-   "details": [
-    [
-     "Fournisseur",
-     "ONAKI CREATION S.E.N.C."
-    ],
-    [
-     "Ministère ou organisme",
-     "Services partagés Canada"
-    ],
-    [
-     "Valeur du contrat",
-     "16,9 M$"
-    ],
-    [
-     "Date du contrat",
-     "2026-08-24"
-    ],
-    [
-     "Description",
-     "Services professionnels dans les domaines de l'informatique et/ou des télécommunications"
-    ],
-    [
-     "Type",
-     "contrat"
-    ],
-    [
-     "Trimestre déclaré",
-     "juillet à septembre 2026"
-    ],
-    [
-     "Référence",
-     "C-2026-2027-Q2-00011"
-    ]
-   ],
-   "fournisseur": "ONAKI CREATION S.E.N.C.",
-   "instrument_type": "C",
-   "ministere": "Services partagés Canada",
-   "montant": 16924645.63,
-   "original_value": "16924645.63",
-   "owner_org": "ssc-spc",
-   "owner_org_title": "Shared Services Canada | Services partagés Canada",
-   "reference_number": "C-2026-2027-Q2-00011",
-   "reporting_period": "2026-2027-Q2",
-   "type": "contrat",
-   "vendor_name": "ONAKI CREATION S.E.N.C."
-  },
-  "direction": 0,
-  "entities": [
-   "ONAKI CREATION S.E.N.C.",
-   "Services partagés Canada"
-  ],
-  "id": "contrats_ca_10k:ssc-spc:C-2026-2027-Q2-00011",
-  "kind": "contrat_federal",
-  "notes": [
-   "Date de publication : le jour où Radar a vu la ligne pour la 1re fois (le portail ne date pas chaque ligne)."
-  ],
-  "occurred_on": "2026-08-24",
-  "official_id": "ssc-spc:C-2026-2027-Q2-00011",
-  "official_url": "https://rechercher.ouvert.canada.ca/contrats/record/ssc-spc,C-2026-2027-Q2-00011",
-  "parser_version": "contrats-ca-1",
-  "published_on": "2026-11-03",
-  "sha256": "d954dd02295f09d6e8d5bfa58a28eb5ee475cdafc517c1d829460b2f7e252bd3",
-  "source": "contrats_ca_10k",
-  "tickers": [],
-  "title": "Contrat fédéral de 16,9 M$ : ONAKI CREATION S.E.N.C. (Services partagés Canada)"
  },
  {
   "amount_max": null,
