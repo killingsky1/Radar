@@ -1,5 +1,107 @@
 [
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_document": true,
+   "non_retire": true,
+   "numero_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_du_meme_document": true
+  },
+  "collected_at": "2026-12-03T16:06:55+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agences": [
+    "Foreign Assets Control Office"
+   ],
+   "etape": "inspection_publique",
+   "numero": "2026-24611",
+   "numero_dans_le_texte": true,
+   "parution_prevue": "2026-12-04",
+   "sorte": "sanctions",
+   "sous_type": null,
+   "titre_officiel": "Publication of a Cuba-Related Determination",
+   "type": "Rule"
+  },
+  "direction": 0,
+  "entities": [
+   "Foreign Assets Control Office"
+  ],
+  "id": "registre_federal:2026-24611",
+  "kind": "sanctions",
+  "notes": [],
+  "occurred_on": "2026-12-03",
+  "official_id": "2026-24611",
+  "official_url": "https://www.federalregister.gov/public-inspection/2026-24611/publication-of-a-cuba-related-determination",
+  "parser_version": "registre-4",
+  "published_on": "2026-12-03",
+  "sha256": "11a9a7b203e634e33b6ab9bb76156250de11061b23f9ae3ae00018e3fbf59049",
+  "source": "registre_federal",
+  "tickers": [],
+  "title": "Sanctions (Trésor, OFAC) : Publication of a Cuba-Related Determination"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_document": true,
+   "non_retire": true,
+   "numero_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_du_meme_document": true
+  },
+  "collected_at": "2026-12-03T16:06:54+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agences": [
+    "Trade Representative, Office of United States"
+   ],
+   "etape": "inspection_publique",
+   "numero": "2026-24600",
+   "numero_dans_le_texte": true,
+   "parution_prevue": "2026-12-04",
+   "sorte": "commerce_exterieur",
+   "sous_type": null,
+   "titre_officiel": "Harmonized Tariff Schedule of the United States; Technical Corrections",
+   "type": "Notice"
+  },
+  "direction": 0,
+  "entities": [
+   "Trade Representative, Office of United States"
+  ],
+  "id": "registre_federal:2026-24600",
+  "kind": "commerce_exterieur",
+  "notes": [],
+  "occurred_on": "2026-12-03",
+  "official_id": "2026-24600",
+  "official_url": "https://www.federalregister.gov/public-inspection/2026-24600/harmonized-tariff-schedule-of-the-united-states-technical-corrections",
+  "parser_version": "registre-4",
+  "published_on": "2026-12-03",
+  "sha256": "7f17689ae05e432284b68ac9521d6bedc5959b692c4c04ce7357f1a2ba0e5009",
+  "source": "registre_federal",
+  "tickers": [],
+  "title": "Commerce extérieur (USTR) : Harmonized Tariff Schedule of the United States; Technical Corrections"
+ },
+ {
   "amount_max": 100000000.0,
   "amount_min": 100000000.0,
   "badge": "officiel",
@@ -49960,6 +50062,63 @@
   "badge": "officiel",
   "category": "gouvernement",
   "checks": {
+   "action_officielle": true,
+   "champs_requis": true,
+   "date_de_l_adresse_concorde": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "liste_sdn_lue": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "titre_et_liste_concordent": true
+  },
+  "collected_at": "2026-12-03T16:06:48+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "ajouts": {
+    "entités": 10,
+    "personnes": 5
+   },
+   "anciennes_empreintes": [
+    "789418db68d164d59e9ce8632a5ae7aacee5936bb1e2ba3604dd88dc0e0a1606"
+   ],
+   "communiques": [
+    "Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
+    "U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime",
+    "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems"
+   ],
+   "retraits": 0,
+   "titre_officiel": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question"
+  },
+  "direction": 0,
+  "entities": [],
+  "id": "sanctions_us:20261104",
+  "kind": "sanctions",
+  "notes": [
+   "Communiqué du Trésor : Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
+   "Communiqué du Trésor : U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime",
+   "Ajoutés à la liste des sanctions (SDN) : 5 personnes, 10 entités.",
+   "Document modifié à la source depuis la 1re lecture."
+  ],
+  "occurred_on": "2026-11-04",
+  "official_id": "20261104",
+  "official_url": "https://ofac.treasury.gov/recent-actions/20261104",
+  "parser_version": "ofac-1",
+  "published_on": "2026-11-04",
+  "sha256": "7c9a75bc3816db63f72d7619d1545066fec558c8eabadc9f48d2c8cbc5f0dae0",
+  "source": "sanctions_us",
+  "tickers": [],
+  "title": "Sanctions américaines (OFAC) : Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
    "champs_requis": true,
    "dates_coherentes": true,
    "domaine_officiel": true,
@@ -50003,59 +50162,6 @@
   "source": "nhtsa",
   "tickers": [],
   "title": "Rappel de BMW of North America, LLC : 720 796 véhicules — « Park Outside: Water Pump Connector May Short Circuit »"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "action_officielle": true,
-   "champs_requis": true,
-   "date_de_l_adresse_concorde": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "liste_sdn_lue": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "titre_et_liste_concordent": true
-  },
-  "collected_at": "2026-11-05T18:41:07+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "ajouts": {
-    "entités": 10,
-    "personnes": 5
-   },
-   "communiques": [
-    "Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
-    "U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime",
-    "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems"
-   ],
-   "retraits": 0,
-   "titre_officiel": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question"
-  },
-  "direction": 0,
-  "entities": [],
-  "id": "sanctions_us:20261104",
-  "kind": "sanctions",
-  "notes": [
-   "Communiqué du Trésor : Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
-   "Communiqué du Trésor : U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime",
-   "Ajoutés à la liste des sanctions (SDN) : 5 personnes, 10 entités."
-  ],
-  "occurred_on": "2026-11-04",
-  "official_id": "20261104",
-  "official_url": "https://ofac.treasury.gov/recent-actions/20261104",
-  "parser_version": "ofac-1",
-  "published_on": "2026-11-04",
-  "sha256": "789418db68d164d59e9ce8632a5ae7aacee5936bb1e2ba3604dd88dc0e0a1606",
-  "source": "sanctions_us",
-  "tickers": [],
-  "title": "Sanctions américaines (OFAC) : Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question"
  },
  {
   "amount_max": null,
@@ -53865,122 +53971,6 @@
   "source": "maison_blanche",
   "tickers": [],
   "title": "Mémorandum présidentiel : Presidential Determination Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Domestic Petroleum Production, Refining, and Logistics Capacity"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "categorie_officielle_reconnue": true,
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_d_une_action_presidentielle": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_officiel_lu": true
-  },
-  "collected_at": "2026-10-23T00:42:38+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "categories": [
-    "Presidential Actions",
-    "Executive Orders"
-   ],
-   "guid": "",
-   "resume": "Section 1 . Purpose . The American Dream of homeownership is a vital pillar of our great country. It is the policy of my Administration to reduce regulatory barriers to mortgage origination and costs impeding homeownership; embrace innovative risk and value assessment technologies that incorporate Super Intelligence to drive down mortgage and homeownership costs; and promote competition and innovation throughout the housing and mortgage market. Sec . 2 . Proactive Cancellation of Excessive Mortgage Insurance . (a) The Director of the Federal Housing Finance Agency (Director) shall, if he deter",
-   "sorte": "decret",
-   "titre_officiel": "DECREASING HOUSING COSTS FOR THE AMERICAN PEOPLE"
-  },
-  "direction": 0,
-  "entities": [
-   "The White House"
-  ],
-  "id": "maison_blanche:2026/10/decreasing-housing-costs-for-the-american-people",
-  "kind": "decret",
-  "notes": [],
-  "occurred_on": "2026-10-22",
-  "official_id": "2026/10/decreasing-housing-costs-for-the-american-people",
-  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/10/decreasing-housing-costs-for-the-american-people/",
-  "parser_version": "maison-blanche-1",
-  "published_on": "2026-10-22",
-  "sha256": "cc4dd281f5ade3d68a25a520a2019aeb6ebd708101a5899a359380c7462afee6",
-  "source": "maison_blanche",
-  "tickers": [],
-  "title": "Décret présidentiel : DECREASING HOUSING COSTS FOR THE AMERICAN PEOPLE"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "date_d_envoi_lue": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_message": true,
-   "numero_csms": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "sujet_surtaxes": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-22T20:18:04+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "codes_9903": [
-    "9903.88.69"
-   ],
-   "details": [
-    [
-     "Message",
-     "CSMS # 70261629"
-    ],
-    [
-     "Envoyé",
-     "22 octobre 2026 à 12 h 16 (heure de New York)"
-    ],
-    [
-     "Numéros du tarif cités (chapitre 99)",
-     "9903.88.69"
-    ],
-    [
-     "Extrait",
-     "This message updates CSMS #69990649 to provide guidance regarding an additional conforming amendment to Section 301 China product exclusions. The Automated Commercial Environment (ACE) functionality for the acceptance of the conforming amendment will be effective as of 6 pm on October 23, 2026. BACKGROUND On September 2, 2026 and October 7, 2026, the Office of the U.S. […]"
-    ]
-   ],
-   "envoye_le": "2026-10-22T12:16:05-04:00",
-   "extrait": "This message updates CSMS #69990649 to provide guidance regarding an additional conforming amendment to Section 301 China product exclusions. The Automated Commercial Environment (ACE) functionality for the acceptance of the conforming amendment will be effective as of 6 pm on October 23, 2026. BACKGROUND On September 2, 2026 and October 7, 2026, the Office of the U.S. […]",
-   "guid": "70261629",
-   "numero": "70261629",
-   "proclamations": [],
-   "titre_officiel": "UPDATED GUIDANCE: Section 301 China Conforming Amendment"
-  },
-  "direction": 0,
-  "entities": [
-   "U.S. Customs and Border Protection"
-  ],
-  "id": "tarifs:70261629",
-  "kind": "directive_douane",
-  "notes": [
-   "Directive de la douane : elle applique une décision officielle (proclamation, avis au Registre fédéral) sans la remplacer."
-  ],
-  "occurred_on": "2026-10-22",
-  "official_id": "70261629",
-  "official_url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4301b7d",
-  "parser_version": "douane-1",
-  "published_on": "2026-10-22",
-  "sha256": "7af4c1f0385264478dfa6ee11f8d067bf9a9a2e4b853026e9e12c8daec24625f",
-  "source": "tarifs",
-  "tickers": [],
-  "title": "Douane américaine : UPDATED GUIDANCE: Section 301 China Conforming Amendment"
  },
  {
   "amount_max": 583394000.0,
