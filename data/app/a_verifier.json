@@ -1,5 +1,150 @@
 [
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "a_verifier",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": false,
+   "domaine_officiel": true,
+   "emetteur_coherent": true,
+   "empreinte": true,
+   "pourcentage_valide": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-03T13:20:29+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "actions": 4062468.0,
+   "amendement": null,
+   "bourse": "NYSE",
+   "but_sous_evalue": null,
+   "cik_emetteur": "0001537435",
+   "cik_sujet_entete": "0001537435",
+   "date_evenement": "2022-2-14",
+   "declarant": "Bass Michael Alan",
+   "extrait_but": null,
+   "nb_personnes": 1,
+   "nom_emetteur": "TECOGEN INC.",
+   "pourcentage": 13.5,
+   "type": "SCHEDULE 13G",
+   "types_declarants": [
+    "IN"
+   ]
+  },
+  "direction": 0,
+  "entities": [
+   "Bass Michael Alan",
+   "TECOGEN INC."
+  ],
+  "id": "sec_13dg:0002167403-26-000002",
+  "kind": "plus_5_pourcent",
+  "notes": [],
+  "occurred_on": "2022-2-14",
+  "official_id": "0002167403-26-000002",
+  "official_url": "https://www.sec.gov/Archives/edgar/data/1537435/000216740326000002/0002167403-26-000002-index.htm",
+  "parser_version": "sec-8",
+  "published_on": "2026-12-02",
+  "sha256": "613e9aa06708d7b0b0f715a8f788f3ca2ef16300c41ee9d1a3db20c191cb217b",
+  "source": "sec_13dg",
+  "tickers": [
+   "TGEN"
+  ],
+  "title": "Bass Michael Alan détient 13,5 % de TECOGEN INC. (13G, placement passif)"
+ },
+ {
+  "amount_max": 1029999.18,
+  "amount_min": 1029999.18,
+  "badge": "a_verifier",
+  "category": "compagnies",
+  "checks": {
+   "champs_requis": true,
+   "code_achat_ou_vente_reel": false,
+   "dates_coherentes": true,
+   "dates_transaction_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "montant_coherent": true,
+   "montant_plausible": true,
+   "montant_recalcule": true,
+   "prix_et_actions_positifs": true,
+   "prix_plausible": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_conforme_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-03T13:17:34+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "actions": 1107526.0,
+   "automatique": null,
+   "bourse": "Nasdaq",
+   "cik_emetteur": "0000788611",
+   "hors_bourse": null,
+   "plan_10b5_1": false,
+   "prix_moyen": 0.93,
+   "proprietaires_cik": [
+    "1447019"
+   ],
+   "roles": [
+    "Chief executive officer"
+   ],
+   "symbole_declare": "NTRP",
+   "symboles_sec": [
+    "NTRP"
+   ],
+   "transactions": [
+    {
+     "acquis_cede": "A",
+     "actions": 161290.0,
+     "apres": 1740742.0,
+     "automatique": null,
+     "code": "S",
+     "date": "2026-11-30",
+     "hors_bourse": null,
+     "prix": 0.93,
+     "titre_valeur": "Common Stock"
+    },
+    {
+     "acquis_cede": "A",
+     "actions": 946236.0,
+     "apres": 1010300.0,
+     "automatique": null,
+     "code": "S",
+     "date": "2026-11-30",
+     "hors_bourse": null,
+     "prix": 0.93,
+     "titre_valeur": "Common Stock"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "KERBY WILLIAM",
+   "NextTrip, Inc."
+  ],
+  "id": "sec_form4:0001493152-26-055064:S",
+  "kind": "vente_initie",
+  "notes": [],
+  "occurred_on": "2026-11-30",
+  "official_id": "0001493152-26-055064:S",
+  "official_url": "https://www.sec.gov/Archives/edgar/data/788611/000149315226055064/0001493152-26-055064-index.htm",
+  "parser_version": "sec-8",
+  "published_on": "2026-12-02",
+  "sha256": "9c9f30080b493be68be26a0fb401d6f5f99f02770e29a2802921575af6aa793f",
+  "source": "sec_form4",
+  "tickers": [
+   "NTRP"
+  ],
+  "title": "KERBY WILLIAM (Chief executive officer) vend 1 107 526 actions de NextTrip, Inc."
+ },
+ {
   "amount_max": 36950.0,
   "amount_min": 36950.0,
   "badge": "a_verifier",
@@ -8012,153 +8157,5 @@
   "source": "grands_projets_ca",
   "tickers": [],
   "title": "Projet d'intérêt national : avis d'inscription possible, Décret modifiant l’annexe 1 de la Loi visant à bâtir le Canada"
- },
- {
-  "amount_max": 2173259998.8,
-  "amount_min": 2173259998.8,
-  "badge": "a_verifier",
-  "category": "compagnies",
-  "checks": {
-   "champs_requis": true,
-   "code_achat_ou_vente_reel": true,
-   "dates_coherentes": true,
-   "dates_transaction_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "montant_coherent": true,
-   "montant_plausible": true,
-   "montant_recalcule": true,
-   "prix_et_actions_positifs": true,
-   "prix_plausible": false,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_conforme_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-10T09:56:45+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 43111.0,
-   "automatique": null,
-   "bourse": "NYSE",
-   "cik_emetteur": "0000082473",
-   "hors_bourse": null,
-   "plan_10b5_1": true,
-   "prix_moyen": 50410.8,
-   "proprietaires_cik": [
-    "1055365"
-   ],
-   "roles": [
-    "President & CEO"
-   ],
-   "symbole_declare": "IHT",
-   "symboles_sec": [
-    "IHT"
-   ],
-   "transactions": [
-    {
-     "acquis_cede": "D",
-     "actions": 43111.0,
-     "apres": 7940275.0,
-     "automatique": null,
-     "code": "S",
-     "date": "2026-10-07",
-     "hors_bourse": null,
-     "prix": 50410.8,
-     "titre_valeur": "INNSUITES HOSPITALITY REIT"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "WIRTH JAMES F",
-   "INNSUITES HOSPITALITY TRUST"
-  ],
-  "id": "sec_form4:0001493152-26-046636:S",
-  "kind": "vente_initie",
-  "notes": [
-   "Vente prévue d'avance (plan 10b5-1) : moins révélatrice qu'une vente décidée sur le moment."
-  ],
-  "occurred_on": "2026-10-07",
-  "official_id": "0001493152-26-046636:S",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226046636/0001493152-26-046636-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-10-09",
-  "sha256": "c10b9da548834ba2992a2eee6d16e438ee4f61c0721e214f1a7107910f9b1a6c",
-  "source": "sec_form4",
-  "tickers": [
-   "IHT"
-  ],
-  "title": "WIRTH JAMES F (President & CEO) vend 43 111 actions de INNSUITES HOSPITALITY TRUST"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": false,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-08T21:29:16+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "FL27",
-   "elu": "Maria Elvira Salazar",
-   "lecture_complete": true,
-   "nom_sec": "GENERAL ELECTRIC CO",
-   "rapport": "20035562",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "GE Aerospace Common Stock (GE) [ST]",
-     "avis": "2026-10-01",
-     "date": "2026-09-24",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Maria Elvira Salazar",
-   "GENERAL ELECTRIC CO"
-  ],
-  "id": "chambre_ptr:20035562:GE:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-09-24",
-  "official_id": "20035562:GE:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035562.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-07",
-  "sha256": "4a91f7f92ee000d092ca0a8298b4ee2d17f8b3579a2248875db32900eb1c9665",
-  "source": "chambre_ptr",
-  "tickers": [
-   "GE"
-  ],
-  "title": "Maria Elvira Salazar (Chambre, FL27) vend GE"
  }
 ]
