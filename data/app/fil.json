@@ -17,6 +17,57 @@
    "symboles_valides": true,
    "texte_du_meme_document": true
   },
+  "collected_at": "2026-12-03T02:29:07+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agences": [
+    "Industry and Security Bureau"
+   ],
+   "etape": "inspection_publique",
+   "numero": "2026-24712",
+   "numero_dans_le_texte": true,
+   "parution_prevue": "2026-12-07",
+   "sorte": "exportations",
+   "sous_type": null,
+   "titre_officiel": "Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
+   "type": "Notice"
+  },
+  "direction": 0,
+  "entities": [
+   "Industry and Security Bureau"
+  ],
+  "id": "registre_federal:2026-24712",
+  "kind": "exportations",
+  "notes": [],
+  "occurred_on": "2026-12-02",
+  "official_id": "2026-24712",
+  "official_url": "https://www.federalregister.gov/public-inspection/2026-24712/clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed-by",
+  "parser_version": "registre-4",
+  "published_on": "2026-12-02",
+  "sha256": "4842de775a2de429fe7c4d24fb14916108efd23e5d519d41e80baeb19b2c0ce0",
+  "source": "registre_federal",
+  "tickers": [],
+  "title": "Exportations (Commerce, BIS) : Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_document": true,
+   "non_retire": true,
+   "numero_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_du_meme_document": true
+  },
   "collected_at": "2026-12-02T17:29:18+00:00",
   "confirmations": [],
   "currency": "USD",
@@ -41079,17 +41130,20 @@
    "source_officielle": true,
    "symboles_valides": true
   },
-  "collected_at": "2026-11-26T04:14:11+00:00",
+  "collected_at": "2026-12-03T02:28:54+00:00",
   "confirmations": [],
   "currency": "USD",
   "data": {
+   "anciennes_empreintes": [
+    "cc65d22dbbd5c56f34ef0ca3ef40a4ae6545c191f1be1d1faf752ba2018cf7ef"
+   ],
    "application": "NDA221251",
    "classe": "TYPE 1",
-   "compagnie": "REGENERON PHARMACEUTICALS",
+   "compagnie": "REGENERON",
    "date": "20261118",
    "fabricant": null,
    "ingredients": [
-    "CEMDISIRAN"
+    "CEMDISIRAN SODIUM"
    ],
    "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221251Orig1s000ltr.pdf",
    "marques": [
@@ -41098,31 +41152,30 @@
    "numero_soumission": "1",
    "orphelin": true,
    "priorite": "PRIORITY",
-   "sponsor": "REGENERON PHARMACEUTICALS",
+   "sponsor": "REGENERON",
    "statut": "AP",
    "type_soumission": "ORIG"
   },
   "direction": 1,
   "entities": [
-   "REGENERON PHARMACEUTICALS"
+   "REGENERON"
   ],
   "id": "fda:NDA221251-ORIG-1",
   "kind": "approbation_fda",
   "notes": [
    "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important.",
-   "Médicament orphelin : maladie rare."
+   "Médicament orphelin : maladie rare.",
+   "Document modifié à la source depuis la 1re lecture."
   ],
   "occurred_on": "2026-11-18",
   "official_id": "NDA221251-ORIG-1",
   "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221251",
   "parser_version": "fda-1",
   "published_on": "2026-11-18",
-  "sha256": "cc65d22dbbd5c56f34ef0ca3ef40a4ae6545c191f1be1d1faf752ba2018cf7ef",
+  "sha256": "cd835ff0d9ff1f9103a9cb1d8095018a0f7bf38418956cab84cc68daf61a737d",
   "source": "fda",
-  "tickers": [
-   "REGN"
-  ],
-  "title": "FDA : nouveau médicament approuvé, LIVSAYIS (cemdisiran), de REGENERON PHARMACEUTICALS"
+  "tickers": [],
+  "title": "FDA : nouveau médicament approuvé, LIVSAYIS (cemdisiran sodium), de REGENERON"
  },
  {
   "amount_max": null,
@@ -41141,17 +41194,20 @@
    "source_officielle": true,
    "symboles_valides": true
   },
-  "collected_at": "2026-11-25T04:59:15+00:00",
+  "collected_at": "2026-12-03T02:28:54+00:00",
   "confirmations": [],
   "currency": "USD",
   "data": {
+   "anciennes_empreintes": [
+    "064de5a6a58eeaf32afe77ec9565b30a6db0aadfaa073a46fad4b8f546873205"
+   ],
    "application": "NDA221144",
    "classe": "TYPE 1",
-   "compagnie": "GENZYME CORP A SANOFI CO",
+   "compagnie": "GENZYME SANOFI",
    "date": "20261118",
    "fabricant": null,
    "ingredients": [
-    "VENGLUSTAT"
+    "VENGLUSTAT MALATE"
    ],
    "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221144Orig1s000ltr.pdf",
    "marques": [
@@ -41160,29 +41216,30 @@
    "numero_soumission": "1",
    "orphelin": true,
    "priorite": "PRIORITY",
-   "sponsor": "GENZYME CORP A SANOFI CO",
+   "sponsor": "GENZYME SANOFI",
    "statut": "AP",
    "type_soumission": "ORIG"
   },
   "direction": 1,
   "entities": [
-   "GENZYME CORP A SANOFI CO"
+   "GENZYME SANOFI"
   ],
   "id": "fda:NDA221144-ORIG-1",
   "kind": "approbation_fda",
   "notes": [
    "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important.",
-   "Médicament orphelin : maladie rare."
+   "Médicament orphelin : maladie rare.",
+   "Document modifié à la source depuis la 1re lecture."
   ],
   "occurred_on": "2026-11-18",
   "official_id": "NDA221144-ORIG-1",
   "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221144",
   "parser_version": "fda-1",
   "published_on": "2026-11-18",
-  "sha256": "064de5a6a58eeaf32afe77ec9565b30a6db0aadfaa073a46fad4b8f546873205",
+  "sha256": "17f4ef03431911739eec97b6d2ad1414f593a1863394ec07810f51f66d239f0a",
   "source": "fda",
   "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, INFILBRAY (venglustat), de GENZYME CORP A SANOFI CO"
+  "title": "FDA : nouveau médicament approuvé, INFILBRAY (venglustat malate), de GENZYME SANOFI"
  },
  {
   "amount_max": null,
@@ -42782,6 +42839,70 @@
   "badge": "officiel",
   "category": "gouvernement",
   "checks": {
+   "approbation_originale": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lettre_officielle": true,
+   "nouvelle_molecule": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-03T02:28:54+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "anciennes_empreintes": [
+    "e5139a37b9128ad0651ae345cb0c0b30cedc62fa4fb0d93dcbe1224e68b33ef1"
+   ],
+   "application": "NDA220996",
+   "classe": "TYPE 1",
+   "compagnie": "MANDOS",
+   "date": "20261117",
+   "fabricant": null,
+   "ingredients": [
+    "ADRABETADEX"
+   ],
+   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220996Orig1s000ltr.pdf",
+   "marques": [
+    "LEMBAZ"
+   ],
+   "numero_soumission": "1",
+   "orphelin": true,
+   "priorite": "PRIORITY",
+   "sponsor": "MANDOS",
+   "statut": "AP",
+   "type_soumission": "ORIG"
+  },
+  "direction": 1,
+  "entities": [
+   "MANDOS"
+  ],
+  "id": "fda:NDA220996-ORIG-1",
+  "kind": "approbation_fda",
+  "notes": [
+   "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important.",
+   "Médicament orphelin : maladie rare.",
+   "Document modifié à la source depuis la 1re lecture."
+  ],
+  "occurred_on": "2026-11-17",
+  "official_id": "NDA220996-ORIG-1",
+  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220996",
+  "parser_version": "fda-1",
+  "published_on": "2026-11-17",
+  "sha256": "630e597e7f38986b17b839f00f1aa9e3c1e310a223801086477949ea709cda3f",
+  "source": "fda",
+  "tickers": [],
+  "title": "FDA : nouveau médicament approuvé, LEMBAZ (adrabetadex), de MANDOS"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
    "champs_requis": true,
    "dates_coherentes": true,
    "domaine_officiel": true,
@@ -42878,66 +42999,6 @@
   "source": "statcan",
   "tickers": [],
   "title": "Statistique Canada : Opérations internationales du Canada en valeurs mobilières, septembre 2026"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "approbation_originale": true,
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lettre_officielle": true,
-   "nouvelle_molecule": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-21T03:18:37+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "application": "NDA220996",
-   "classe": "TYPE 1",
-   "compagnie": "MANDOS LLC",
-   "date": "20261117",
-   "fabricant": null,
-   "ingredients": [
-    "ADRABETADEX"
-   ],
-   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220996Orig1s000ltr.pdf",
-   "marques": [
-    "LEMBAZ"
-   ],
-   "numero_soumission": "1",
-   "orphelin": true,
-   "priorite": "PRIORITY",
-   "sponsor": "MANDOS LLC",
-   "statut": "AP",
-   "type_soumission": "ORIG"
-  },
-  "direction": 1,
-  "entities": [
-   "MANDOS LLC"
-  ],
-  "id": "fda:NDA220996-ORIG-1",
-  "kind": "approbation_fda",
-  "notes": [
-   "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important.",
-   "Médicament orphelin : maladie rare."
-  ],
-  "occurred_on": "2026-11-17",
-  "official_id": "NDA220996-ORIG-1",
-  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220996",
-  "parser_version": "fda-1",
-  "published_on": "2026-11-17",
-  "sha256": "e5139a37b9128ad0651ae345cb0c0b30cedc62fa4fb0d93dcbe1224e68b33ef1",
-  "source": "fda",
-  "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, LEMBAZ (adrabetadex), de MANDOS LLC"
  },
  {
   "amount_max": null,
@@ -43890,17 +43951,20 @@
    "source_officielle": true,
    "symboles_valides": true
   },
-  "collected_at": "2026-11-20T11:49:47+00:00",
+  "collected_at": "2026-12-03T02:28:54+00:00",
   "confirmations": [],
   "currency": "USD",
   "data": {
+   "anciennes_empreintes": [
+    "0f615f1f9c6f3df389ec113b13a51e845d82020ae4625cf3836a4b53d966b676"
+   ],
    "application": "NDA220791",
    "classe": "TYPE 1",
    "compagnie": "GENENTECH INC",
    "date": "20261116",
    "fabricant": null,
    "ingredients": [
-    "GIREDESTRAN"
+    "GIREDESTRANT TARTRATE"
    ],
    "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220791Orig1s000ltr.pdf",
    "marques": [
@@ -43919,16 +43983,18 @@
   ],
   "id": "fda:NDA220791-ORIG-1",
   "kind": "approbation_fda",
-  "notes": [],
+  "notes": [
+   "Document modifié à la source depuis la 1re lecture."
+  ],
   "occurred_on": "2026-11-16",
   "official_id": "NDA220791-ORIG-1",
   "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220791",
   "parser_version": "fda-1",
   "published_on": "2026-11-16",
-  "sha256": "0f615f1f9c6f3df389ec113b13a51e845d82020ae4625cf3836a4b53d966b676",
+  "sha256": "1b81cedab498a3f0144a76f617a5ff4af4e7c621e47d32544edba63b6eb026fe",
   "source": "fda",
   "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, WILSERDLY (giredestran), de GENENTECH INC"
+  "title": "FDA : nouveau médicament approuvé, WILSERDLY (giredestrant tartrate), de GENENTECH INC"
  },
  {
   "amount_max": null,
@@ -46023,17 +46089,20 @@
    "source_officielle": true,
    "symboles_valides": true
   },
-  "collected_at": "2026-12-01T00:01:06+00:00",
+  "collected_at": "2026-12-03T02:28:54+00:00",
   "confirmations": [],
   "currency": "USD",
   "data": {
+   "anciennes_empreintes": [
+    "bd58a49af34d4676e285f7effcc5496f85abda5043a9dc2d420c1ff128adaa98"
+   ],
    "application": "NDA220414",
    "classe": "TYPE 1",
    "compagnie": "EMD Serono Inc.",
    "date": "20261110",
    "fabricant": "EMD Serono Inc.",
    "ingredients": [
-    "PIMICOTINIB"
+    "PIMICOTINIB HYDROCHLORIDE"
    ],
    "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220414Orig1s000ltr.pdf",
    "marques": [
@@ -46042,7 +46111,7 @@
    "numero_soumission": "1",
    "orphelin": false,
    "priorite": "STANDARD",
-   "sponsor": "EMD SERONO",
+   "sponsor": "EMD SERONO INC",
    "statut": "AP",
    "type_soumission": "ORIG"
   },
@@ -46052,16 +46121,18 @@
   ],
   "id": "fda:NDA220414-ORIG-1",
   "kind": "approbation_fda",
-  "notes": [],
+  "notes": [
+   "Document modifié à la source depuis la 1re lecture."
+  ],
   "occurred_on": "2026-11-10",
   "official_id": "NDA220414-ORIG-1",
   "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220414",
   "parser_version": "fda-1",
   "published_on": "2026-11-10",
-  "sha256": "bd58a49af34d4676e285f7effcc5496f85abda5043a9dc2d420c1ff128adaa98",
+  "sha256": "b5c21634638434fb7aa948ef0decfe1e57737af8e0c37cbb3437734d763fb619",
   "source": "fda",
   "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, PIMJETMI (pimicotinib), de EMD Serono Inc."
+  "title": "FDA : nouveau médicament approuvé, PIMJETMI (pimicotinib hydrochloride), de EMD Serono Inc."
  },
  {
   "amount_max": null,
@@ -53178,53 +53249,6 @@
   "source": "tarifs",
   "tickers": [],
   "title": "Douane américaine : UPDATED GUIDANCE: Section 301 China Conforming Amendment"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "categorie_officielle_reconnue": true,
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_d_une_action_presidentielle": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_officiel_lu": true
-  },
-  "collected_at": "2026-10-22T20:17:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "categories": [
-    "Presidential Actions",
-    "Executive Orders"
-   ],
-   "guid": "",
-   "resume": "2. Among other things, the Secretary found that wind energy is an unreliable and intermittent energy source and that the use of wind energy diverts the United States electrical grid from more reliable energy sources. The Secretary also found that products used to generate and use wind energy pose serious national security concerns, including by relying on foreign parts that contain cybersecurity vulnerabilities that could lead to remote control access to wind turbines and cause power disruption; undermining the United States’ electrical grid, and potentially causing disruptions to critical inf",
-   "sorte": "decret",
-   "titre_officiel": "Adjusting Imports of Wind Turbines and Their Parts and Components into the United States"
-  },
-  "direction": 0,
-  "entities": [
-   "The White House"
-  ],
-  "id": "maison_blanche:2026/10/adjusting-imports-of-wind-turbines-and-their-parts-and-components-into-the-united-states",
-  "kind": "decret",
-  "notes": [],
-  "occurred_on": "2026-10-22",
-  "official_id": "2026/10/adjusting-imports-of-wind-turbines-and-their-parts-and-components-into-the-united-states",
-  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-wind-turbines-and-their-parts-and-components-into-the-united-states/",
-  "parser_version": "maison-blanche-1",
-  "published_on": "2026-10-22",
-  "sha256": "7dff5fd312f4daa905a6d9b3784a45bd8fc0f81eceae6a34e6cbe1b276f0601f",
-  "source": "maison_blanche",
-  "tickers": [],
-  "title": "Décret présidentiel : Adjusting Imports of Wind Turbines and Their Parts and Components into the United States"
  },
  {
   "amount_max": 583394000.0,
