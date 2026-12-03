@@ -6,6 +6,152 @@
   "category": "gouvernement",
   "checks": {
    "champs_requis": true,
+   "date_d_envoi_lue": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_message": true,
+   "numero_csms": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "sujet_surtaxes": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-03T21:36:05+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "codes_9903": [
+    "9903.05.20",
+    "9903.05.84",
+    "9903.05.90",
+    "9903.45.40",
+    "9903.45.41",
+    "9903.45.42",
+    "9903.45.43",
+    "9903.45.44",
+    "9903.45.45",
+    "9903.45.46",
+    "9903.45.47",
+    "9903.45.48",
+    "9903.45.49",
+    "9903.45.50",
+    "9903.45.51",
+    "9903.45.52",
+    "9903.45.53"
+   ],
+   "details": [
+    [
+     "Message",
+     "CSMS # 70580692"
+    ],
+    [
+     "Envoyé",
+     "3 décembre 2026 à 12 h 44 (heure de New York)"
+    ],
+    [
+     "Proclamations citées",
+     "11052"
+    ],
+    [
+     "Numéros du tarif cités (chapitre 99)",
+     "9903.05.20, 9903.05.84, 9903.05.90, 9903.45.40, 9903.45.41, 9903.45.42, 9903.45.43, 9903.45.44, 9903.45.45, 9903.45.46, 9903.45.47, 9903.45.48 et 5 autres"
+    ],
+    [
+     "Extrait",
+     "The purpose of this message is to provide updated guidance on the implementation of Presidential Proclamation 11052, “Adjusting Imports of Polysilicon and Its Derivatives Into the United States.” BACKGROUND On August 6, 2026, the President issued Proclamation 11052, imposing additional duties on certain imports of polysilicon and certain polysilicon derivative products under Section 232 of the Trade Expansion Act of  […]"
+    ]
+   ],
+   "envoye_le": "2026-12-03T12:44:39-05:00",
+   "extrait": "The purpose of this message is to provide updated guidance on the implementation of Presidential Proclamation 11052, “Adjusting Imports of Polysilicon and Its Derivatives Into the United States.” BACKGROUND On August 6, 2026, the President issued Proclamation 11052, imposing additional duties on certain imports of polysilicon and certain polysilicon derivative products under Section 232 of the Trade Expansion Act of  […]",
+   "guid": "70580692",
+   "numero": "70580692",
+   "proclamations": [
+    "11052"
+   ],
+   "titre_officiel": "GUIDANCE: Section 232 Duties on Imports of Polysilicon and Polysilicon Derivatives"
+  },
+  "direction": 0,
+  "entities": [
+   "U.S. Customs and Border Protection"
+  ],
+  "id": "tarifs:70580692",
+  "kind": "directive_douane",
+  "notes": [
+   "Directive de la douane : elle applique une décision officielle (proclamation, avis au Registre fédéral) sans la remplacer."
+  ],
+  "occurred_on": "2026-12-03",
+  "official_id": "70580692",
+  "official_url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434f9d4",
+  "parser_version": "douane-1",
+  "published_on": "2026-12-03",
+  "sha256": "ad31240050265eae88b173f218f06dc1e6fb6d81631f568f5d1386044630c512",
+  "source": "tarifs",
+  "tickers": [],
+  "title": "Douane américaine : GUIDANCE: Section 232 Duties on Imports of Polysilicon and Polysilicon Derivatives"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "indicateur_de_la_liste_officielle": true,
+   "lien_du_quotidien": true,
+   "resume_lu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-03T21:35:54+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "details": [
+    [
+     "Indicateur",
+     "Productivité du travail, rémunération horaire et coût unitaire de main-d'œuvre"
+    ],
+    [
+     "Période",
+     "troisième trimestre de 2026"
+    ]
+   ],
+   "indicateur": "Productivité du travail, rémunération horaire et coût unitaire de main-d'œuvre",
+   "lien": "https://www.statcan.gc.ca/daily-quotidien/261203/dq261203b-fra.htm",
+   "liste_officielle": "https://www150.statcan.gc.ca/n1/dai-quo/cal1-fra.htm",
+   "mis_a_jour": "2026-12-03T08:30:00-05:00",
+   "periode": "troisième trimestre de 2026",
+   "resume": "La productivité du travail dans les entreprises canadiennes a diminué de 0,6 % au troisième trimestre, après avoir progressé de 1,2 % au deuxième trimestre. Le recul enregistré au troisième trimestre s'explique par une hausse du nombre d'heures travaillées (+1,2 %) supérieure à celle de la valeur ajoutée réelle (+0,6 %)."
+  },
+  "direction": 0,
+  "entities": [
+   "Statistique Canada"
+  ],
+  "id": "statcan:261203/dq261203b",
+  "kind": "indicateur_principal",
+  "notes": [],
+  "occurred_on": "2026-12-03",
+  "official_id": "261203/dq261203b",
+  "official_url": "https://www.statcan.gc.ca/daily-quotidien/261203/dq261203b-fra.htm",
+  "parser_version": "statcan-1",
+  "published_on": "2026-12-03",
+  "sha256": "eeb7b13c9714f72e83bcb5a3a0271517234143d727930a297ac3fbccb12761bb",
+  "source": "statcan",
+  "tickers": [],
+  "title": "Statistique Canada : Productivité du travail, rémunération horaire et coût unitaire de main-d'œuvre, troisième trimestre de 2026"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
    "dates_coherentes": true,
    "domaine_officiel": true,
    "empreinte": true,
@@ -100,6 +246,76 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Commerce extérieur (USTR) : Harmonized Tariff Schedule of the United States; Technical Corrections"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "etape_datee": true,
+   "lien_legisinfo": true,
+   "projet_du_gouvernement": true,
+   "sanction_confirmee": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-03T21:35:56+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "champ": "PassedSenateSecondReadingDateTime",
+   "cle": "senat-2",
+   "date_officielle": "2026-12-02T05:50:00-05:00",
+   "details": [
+    [
+     "Projet de loi",
+     "C-31"
+    ],
+    [
+     "Titre",
+     "Loi no 2 portant exécution de certaines dispositions du budget déposé au Parlement le 4 novembre 2025"
+    ],
+    [
+     "Étape",
+     "adopté en deuxième lecture au Sénat"
+    ],
+    [
+     "Où il en est",
+     "À l'examen en comité au Sénat"
+    ]
+   ],
+   "etape": "adopté en deuxième lecture au Sénat",
+   "numero": "C-31",
+   "sanction": false,
+   "session": "45-1",
+   "statut": "À l'examen en comité au Sénat",
+   "titre": "Loi no 2 d'exécution du budget de 2025",
+   "titre_long": "Loi no 2 portant exécution de certaines dispositions du budget déposé au Parlement le 4 novembre 2025",
+   "type": "Projet de loi émanant du gouvernement (Cdc)",
+   "type_en": "House Government Bill"
+  },
+  "direction": 0,
+  "entities": [
+   "Parlement du Canada"
+  ],
+  "id": "legisinfo:45-1:C-31:senat-2",
+  "kind": "etape_projet_de_loi",
+  "notes": [],
+  "occurred_on": "2026-12-02",
+  "official_id": "45-1:C-31:senat-2",
+  "official_url": "https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-31",
+  "parser_version": "legisinfo-1",
+  "published_on": "2026-12-02",
+  "sha256": "8c2414e053d3c15da5f52da5e2b2d90ff05bdd7fc1a1e438dc366243335ba4b3",
+  "source": "legisinfo",
+  "tickers": [],
+  "title": "Projet de loi C-31 (Loi no 2 d'exécution du budget de 2025) : adopté en deuxième lecture au Sénat"
  },
  {
   "amount_max": 50000.0,
@@ -50551,160 +50767,6 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-05T11:10:13+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "HZ Capital Group Inc",
-   "cibles": [
-    "OPB Finance Trust II",
-    "Cornwall Centre Inc"
-   ],
-   "code": "en cours",
-   "conclusion": "en cours",
-   "debut": "2026-10-27",
-   "details": [
-    [
-     "Acquéreur",
-     "HZ Capital Group Inc"
-    ],
-    [
-     "Visé(s)",
-     "OPB Finance Trust II, Cornwall Centre Inc"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-10-27"
-    ],
-    [
-     "Résultat",
-     "en cours"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "5311"
-    ]
-   ],
-   "page_modifiee_le": "2026-11-04",
-   "parties": "HZ Capital Group Inc / OPB Finance Trust II et Cornwall Centre Inc",
-   "resultat": "",
-   "scian": "5311"
-  },
-  "direction": 0,
-  "entities": [
-   "HZ Capital Group Inc",
-   "OPB Finance Trust II",
-   "Cornwall Centre Inc"
-  ],
-  "id": "concurrence_ca:2026-10-27:hz-capital-group-inc-opb-finance-trust-ii-et-cornwall-centre-inc:ouvert",
-  "kind": "fusion_examen_ouvert",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-10-27",
-  "official_id": "2026-10-27:hz-capital-group-inc-opb-finance-trust-ii-et-cornwall-centre-inc:ouvert",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-11-04",
-  "sha256": "a782c2928dd78d74933e863227ac57ddb62f4e20eb3e0776ca351390dea5f86b",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion ouvert, HZ Capital Group Inc / OPB Finance Trust II et Cornwall Centre Inc"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-05T11:10:13+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "Hexagon AB",
-   "cibles": [
-    "Rocscience Inc"
-   ],
-   "code": "en cours",
-   "conclusion": "en cours",
-   "debut": "2026-10-26",
-   "details": [
-    [
-     "Acquéreur",
-     "Hexagon AB"
-    ],
-    [
-     "Visé(s)",
-     "Rocscience Inc"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-10-26"
-    ],
-    [
-     "Résultat",
-     "en cours"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "5112"
-    ]
-   ],
-   "page_modifiee_le": "2026-11-04",
-   "parties": "Hexagon AB / Rocscience Inc",
-   "resultat": "",
-   "scian": "5112"
-  },
-  "direction": 0,
-  "entities": [
-   "Hexagon AB",
-   "Rocscience Inc"
-  ],
-  "id": "concurrence_ca:2026-10-26:hexagon-ab-rocscience-inc:ouvert",
-  "kind": "fusion_examen_ouvert",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-10-26",
-  "official_id": "2026-10-26:hexagon-ab-rocscience-inc:ouvert",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-11-04",
-  "sha256": "1d5fa5f4f781a829b19ca2dce07d59c044263078c14a989c991d4140c5b0ff70",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion ouvert, Hexagon AB / Rocscience Inc"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
   "category": "gouvernement",
   "checks": {
    "champs_requis": true,
@@ -53924,53 +53986,6 @@
   "source": "nouvelles_defense_ca",
   "tickers": [],
   "title": "Les Forces armées canadiennes font le point sur l’accident survenu à la Base des Forces canadiennes Wainwright"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "categorie_officielle_reconnue": true,
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_d_une_action_presidentielle": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_officiel_lu": true
-  },
-  "collected_at": "2026-10-23T00:42:38+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "categories": [
-    "Presidential Actions",
-    "Presidential Memoranda"
-   ],
-   "guid": "",
-   "resume": "SUBJECT: Presidential Determination Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Domestic Petroleum Production, Refining, and Logistics Capacity On January 20, 2025, I issued Executive Order 14156 (Declaring a National Energy Emergency), under the National Emergencies Act. That order found that America’s inadequate energy production, transportation, refining, and generation capacity constitute an unusual and extraordinary threat to the Nation’s economy, national security, and foreign policy. It emphasized that our Nation’s current inadequate and intermittent en",
-   "sorte": "memorandum",
-   "titre_officiel": "Presidential Determination Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Domestic Petroleum Production, Refining, and Logistics Capacity"
-  },
-  "direction": 0,
-  "entities": [
-   "The White House"
-  ],
-  "id": "maison_blanche:2026/10/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-domestic-petroleum-production-refining-and-logistics-capacity-c139",
-  "kind": "memorandum",
-  "notes": [],
-  "occurred_on": "2026-10-22",
-  "official_id": "2026/10/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-domestic-petroleum-production-refining-and-logistics-capacity-c139",
-  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/10/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-domestic-petroleum-production-refining-and-logistics-capacity-c139/",
-  "parser_version": "maison-blanche-1",
-  "published_on": "2026-10-22",
-  "sha256": "91fc84a1d276f5b91b4662f625a92b084ae5ccdf0f3807719befe307d087389a",
-  "source": "maison_blanche",
-  "tickers": [],
-  "title": "Mémorandum présidentiel : Presidential Determination Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Domestic Petroleum Production, Refining, and Logistics Capacity"
  },
  {
   "amount_max": 583394000.0,
