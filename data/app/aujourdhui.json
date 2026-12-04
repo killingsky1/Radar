@@ -7,6 +7,83 @@
    },
    "contexte": [
     {
+     "id": "sec_8k:0002001557-26-000198",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_8k:0002001557-26-000196",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_13dg:0002041777-26-000006",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    },
+    {
+     "id": "sec_13dg:0002041777-26-000005",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    },
+    {
+     "id": "sec_8k:0001140361-26-038822",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    }
+   ],
+   "depot_recent": "2026-12-03",
+   "depuis": "2026-12-04T04:26:34+00:00",
+   "derniere_info": "2026-12-03",
+   "groupes": [
+    {
+     "famille": "compagnie",
+     "infos": [
+      {
+       "age": 0,
+       "base": -5.0,
+       "compte": true,
+       "facteurs": [],
+       "id": "sec_8k:0002001557-26-000209",
+       "points": -5.0,
+       "regle": "faillite",
+       "temps": 1.0
+      }
+     ],
+     "points": -5.0,
+     "sens": -1
+    }
+   ],
+   "moins": -5.0,
+   "nom": "Innventure, Inc.",
+   "note10": 0.8,
+   "note10_sans_bonus": 0.8,
+   "note10_sans_taille": 0.8,
+   "plus": 0.0,
+   "recent": true,
+   "score": -5.0,
+   "symbole": "INV",
+   "taille": {
+    "actions": [
+     104700186,
+     "2026-11-09"
+    ],
+    "prix": [
+     "20261113",
+     0.16
+    ],
+    "seuils": {
+     "mois": "202609",
+     "p30": 2090.64,
+     "p70": 12588.71
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 16.8
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [
+    {
      "id": "sec_8k:0001871638-26-000095",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     },
@@ -197,6 +274,10 @@
    },
    "contexte": [
     {
+     "id": "sec_8k:0001171843-26-007890",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
      "id": "sec_8k:0001171843-26-007588",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     },
@@ -210,10 +291,6 @@
     },
     {
      "id": "sec_8k:0001171843-26-007312",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_8k:0001171843-26-007147",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     }
    ],
@@ -1014,8 +1091,100 @@
    }
   }
  ],
- "compagnies_notees": 1041,
+ "compagnies_notees": 1061,
  "ecartees": [
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [],
+   "depot_recent": "2026-12-03",
+   "depuis": "2026-12-04T04:26:34+00:00",
+   "derniere_info": "2026-12-03",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0000897069-26-002027:P",
+       "points": 7.88,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0000897069-26-002024:P",
+       "points": 7.88,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      }
+     ],
+     "points": 7.88,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "OXBRIDGE RE HOLDINGS Ltd",
+   "note10": 10.0,
+   "note10_sans_bonus": 10.0,
+   "note10_sans_taille": 9.4,
+   "plus": 7.88,
+   "recent": true,
+   "score": 7.88,
+   "symbole": "OXBR",
+   "taille": {
+    "actions": [
+     8178577,
+     "2026-11-09"
+    ],
+    "prix": [
+     "20261112",
+     0.91
+    ],
+    "seuils": {
+     "mois": "202609",
+     "p30": 2090.64,
+     "p70": 12588.71
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 7.4
+   }
+  },
   {
    "bonus": {
     "moins": 1.0,
@@ -1888,6 +2057,76 @@
     "source_actions": "frames",
     "taille": "petite",
     "valeur_m": 64.6
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [
+    {
+     "id": "sec_13dg:0000072971-26-000328",
+     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
+    }
+   ],
+   "depot_recent": "2026-12-03",
+   "depuis": "2026-12-04T04:26:34+00:00",
+   "derniere_info": "2026-12-03",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001477932-26-007386:P",
+       "points": 4.5,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      }
+     ],
+     "points": 4.5,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "Cosmos Health Inc.",
+   "note10": 8.8,
+   "note10_sans_bonus": 8.8,
+   "note10_sans_taille": 7.5,
+   "plus": 4.5,
+   "recent": true,
+   "score": 4.5,
+   "symbole": "COSM",
+   "taille": {
+    "actions": [
+     5430385,
+     "2026-11-23"
+    ],
+    "prix": [
+     "20261112",
+     0.24
+    ],
+    "seuils": {
+     "mois": "202609",
+     "p30": 2090.64,
+     "p70": 12588.71
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 1.3
    }
   },
   {
@@ -2907,141 +3146,6 @@
     "taille": "petite",
     "valeur_m": 27.7
    }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [
-    {
-     "id": "sec_form4:0001878313-26-000106:P",
-     "pourquoi": "Initié « routinier » : il a acheté ou vendu des actions de cette compagnie en bourse dans le même mois de l'année, chacune des 3 années précédentes (jeux de données officiels de la SEC). Selon Cohen, Malloy et Pomorski (2012), ces transactions ne prédisent rien ; celles des autres initiés, oui. Mois : mars (2023, 2024 et 2025)."
-    }
-   ],
-   "depot_recent": "2026-11-17",
-   "depuis": "2026-11-18T03:43:43+00:00",
-   "derniere_info": "2026-11-17",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 16,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001878313-26-000104:P",
-       "points": 3.11,
-       "regle": "achat_dirigeant",
-       "temps": 0.691
-      }
-     ],
-     "points": 3.11,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "MAIA Biotechnology, Inc.",
-   "note10": 7.6,
-   "note10_sans_bonus": 7.6,
-   "note10_sans_taille": 6.7,
-   "plus": 3.11,
-   "recent": false,
-   "score": 3.11,
-   "symbole": "MAIA",
-   "taille": {
-    "actions": [
-     61750308,
-     "2026-11-09"
-    ],
-    "prix": [
-     "20261112",
-     1.03
-    ],
-    "seuils": {
-     "mois": "202609",
-     "p30": 2090.64,
-     "p70": 12588.71
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 63.6
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [],
-   "depot_recent": "2026-11-17",
-   "depuis": "2026-11-18T03:43:43+00:00",
-   "derniere_info": "2026-11-17",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 16,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001493152-26-052696:P",
-       "points": 3.11,
-       "regle": "achat_dirigeant",
-       "temps": 0.691
-      }
-     ],
-     "points": 3.11,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "RenovoRx, Inc.",
-   "note10": 7.6,
-   "note10_sans_bonus": 7.6,
-   "note10_sans_taille": 6.7,
-   "plus": 3.11,
-   "recent": false,
-   "score": 3.11,
-   "symbole": "RNXT",
-   "taille": {
-    "actions": [
-     48250592,
-     "2026-10-30"
-    ],
-    "prix": [
-     "20261103",
-     1.26
-    ],
-    "seuils": {
-     "mois": "202609",
-     "p30": 2090.64,
-     "p70": 12588.71
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 60.8
-   }
   }
  ],
  "evenements": {
@@ -3122,6 +3226,63 @@
     "MERC"
    ],
    "title": "Bureau de la concurrence : examen de fusion ouvert, Millstreet Credit Fund LP / Mercer International Inc"
+  },
+  "sec_13dg:0000072971-26-000328": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-10-30T10:11:18+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 5119640.0,
+    "amendement": null,
+    "bourse": "Nasdaq",
+    "but_sous_evalue": null,
+    "cik_emetteur": "0001474167",
+    "cik_sujet_entete": "0001474167",
+    "date_evenement": "2026-09-30",
+    "declarant": "Wells Fargo & Company",
+    "extrait_but": null,
+    "nb_personnes": 1,
+    "nom_emetteur": "COSMOS HEALTH INC",
+    "pourcentage": 5.1,
+    "type": "SCHEDULE 13G",
+    "types_declarants": [
+     "HC"
+    ]
+   },
+   "direction": 0,
+   "entities": [
+    "Wells Fargo & Company",
+    "Cosmos Health Inc."
+   ],
+   "id": "sec_13dg:0000072971-26-000328",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-09-30",
+   "official_id": "0000072971-26-000328",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1474167/000007297126000328/0000072971-26-000328-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-10-29",
+   "sha256": "af26d5e160a7e27e7a4c535616e31c91cd7ce8b788dbde766299f4018fa195b0",
+   "source": "sec_13dg",
+   "tickers": [
+    "COSM"
+   ],
+   "title": "Wells Fargo & Company détient 5,1 % de Cosmos Health Inc. (13G, placement passif)"
   },
   "sec_13dg:0000093751-26-000635": {
    "amount_max": null,
@@ -4749,6 +4910,122 @@
    ],
    "title": "T. Rowe Price Investment Management, Inc. détient 7,1 % de Goosehead Insurance, Inc. (13G, placement passif)"
   },
+  "sec_13dg:0002041777-26-000005": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-10-20T08:40:58+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 9310922.0,
+    "amendement": "3",
+    "bourse": "Nasdaq",
+    "but_sous_evalue": true,
+    "cik_emetteur": "0002001557",
+    "cik_sujet_entete": "0002001557",
+    "date_evenement": "2026-10-19",
+    "declarant": "Ascent Capital Partners LLC",
+    "extrait_but": "Ascent criticized the company?s sale of up to $60 million in stock at a valuation significantly below intrinsic value, arguing that the transaction materially undervalues Innventure and dilutes existing shareholders.",
+    "nb_personnes": 3,
+    "nom_emetteur": "Innventure, Inc.",
+    "pourcentage": 10.7,
+    "type": "SCHEDULE 13D/A",
+    "types_declarants": [
+     "IA",
+     "IN"
+    ]
+   },
+   "direction": 0,
+   "entities": [
+    "Ascent Capital Partners LLC",
+    "Innventure, Inc."
+   ],
+   "id": "sec_13dg:0002041777-26-000005",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-10-19",
+   "official_id": "0002041777-26-000005",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000204177726000005/0002041777-26-000005-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-10-19",
+   "sha256": "6ae72d4e82b4147cd1a16e8a433b98c58f562dfd743fe96c686f3ee73de4fa36",
+   "source": "sec_13dg",
+   "tickers": [
+    "INV"
+   ],
+   "title": "Ascent Capital Partners LLC détient 10,7 % de Innventure, Inc. (13D, intentions actives, mise à jour n° 3)"
+  },
+  "sec_13dg:0002041777-26-000006": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-10-21T08:42:34+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 9310922.0,
+    "amendement": "4",
+    "bourse": "Nasdaq",
+    "but_sous_evalue": true,
+    "cik_emetteur": "0002001557",
+    "cik_sujet_entete": "0002001557",
+    "date_evenement": "2026-10-19",
+    "declarant": "Ascent Capital Partners LLC",
+    "extrait_but": "Ascent criticized the company's sale of up to $60 million in stock at a valuation significantly below intrinsic value, arguing that the transaction materially undervalues Innventure and dilutes existing shareholders.",
+    "nb_personnes": 3,
+    "nom_emetteur": "Innventure, Inc.",
+    "pourcentage": 10.7,
+    "type": "SCHEDULE 13D/A",
+    "types_declarants": [
+     "IA",
+     "IN"
+    ]
+   },
+   "direction": 0,
+   "entities": [
+    "Ascent Capital Partners LLC",
+    "Innventure, Inc."
+   ],
+   "id": "sec_13dg:0002041777-26-000006",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-10-19",
+   "official_id": "0002041777-26-000006",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000204177726000006/0002041777-26-000006-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-10-20",
+   "sha256": "b6054715e3bc39450a19cbbec0f10d652aafd0a6bbe4eaf0c6febc1b4895395a",
+   "source": "sec_13dg",
+   "tickers": [
+    "INV"
+   ],
+   "title": "Ascent Capital Partners LLC détient 10,7 % de Innventure, Inc. (13D, intentions actives, mise à jour n° 4)"
+  },
   "sec_13dg:0002057190-26-000002": {
    "amount_max": null,
    "amount_min": null,
@@ -5568,7 +5845,7 @@
    ],
    "title": "Childrens Place, Inc. : contrat important signé"
   },
-  "sec_8k:0001171843-26-007147": {
+  "sec_8k:0001140361-26-038822": {
    "amount_max": null,
    "amount_min": null,
    "badge": "officiel",
@@ -5584,12 +5861,12 @@
     "symboles_valides": true,
     "type_8k": true
    },
-   "collected_at": "2026-11-06T11:04:49+00:00",
+   "collected_at": "2026-10-07T10:24:10+00:00",
    "confirmations": [],
    "currency": "USD",
    "data": {
     "bourse": "Nasdaq",
-    "cik": "0000799850",
+    "cik": "0002001557",
     "items": [
      {
       "direction": 0,
@@ -5602,22 +5879,22 @@
    },
    "direction": 0,
    "entities": [
-    "AMERICAS CARMART INC"
+    "Innventure, Inc."
    ],
-   "id": "sec_8k:0001171843-26-007147",
+   "id": "sec_8k:0001140361-26-038822",
    "kind": "evenement_8k",
    "notes": [],
-   "occurred_on": "2026-11-04",
-   "official_id": "0001171843-26-007147",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007147/0001171843-26-007147-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-05",
-   "sha256": "262ce94d26361efc31bae90eb844d24decfd58789b79cfe751d350b63e79923f",
+   "occurred_on": "2026-10-06",
+   "official_id": "0001140361-26-038822",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000114036126038822/0001140361-26-038822-index.htm",
+   "parser_version": "sec-7",
+   "published_on": "2026-10-06",
+   "sha256": "81e7c758a273b78b65616c433e44b57b7bd3411cb6a44ff1fdc3cced2b650044",
    "source": "sec_8k",
    "tickers": [
-    "CRMT"
+    "INV"
    ],
-   "title": "AMERICAS CARMART INC : contrat important signé"
+   "title": "Innventure, Inc. : contrat important signé"
   },
   "sec_8k:0001171843-26-007312": {
    "amount_max": null,
@@ -5879,6 +6156,57 @@
     "CRMT"
    ],
    "title": "AMERICAS CARMART INC : contrat important signé + faillite ou mise sous séquestre"
+  },
+  "sec_8k:0001171843-26-007890": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-04T04:31:49+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0000799850",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": 0,
+   "entities": [
+    "AMERICAS CARMART INC"
+   ],
+   "id": "sec_8k:0001171843-26-007890",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-11-25",
+   "official_id": "0001171843-26-007890",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007890/0001171843-26-007890-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-03",
+   "sha256": "01a678fda1bf754a0eea702b956b85b30cc771f6ba93eda35c6d54e18939f261",
+   "source": "sec_8k",
+   "tickers": [
+    "CRMT"
+   ],
+   "title": "AMERICAS CARMART INC : contrat important signé"
   },
   "sec_8k:0001193125-26-417370": {
    "amount_max": null,
@@ -7179,6 +7507,57 @@
    ],
    "title": "Workhorse Group Inc. : contrat important signé"
   },
+  "sec_8k:0001628280-26-068462": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-10-31T09:46:22+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0001309402",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": 0,
+   "entities": [
+    "Green Plains Inc."
+   ],
+   "id": "sec_8k:0001628280-26-068462",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-10-29",
+   "official_id": "0001628280-26-068462",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026068462/0001628280-26-068462-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-10-30",
+   "sha256": "977d0e26785e98e8aaaa93e0d58178df3c76aa8fe9bbe1dad4f44ca6c47c6cb9",
+   "source": "sec_8k",
+   "tickers": [
+    "GPRE"
+   ],
+   "title": "Green Plains Inc. : contrat important signé"
+  },
   "sec_8k:0001628280-26-068874": {
    "amount_max": null,
    "amount_min": null,
@@ -7950,6 +8329,159 @@
    ],
    "title": "Blaize Holdings, Inc. : avis de retrait de la bourse"
   },
+  "sec_8k:0002001557-26-000196": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-10-21T08:42:13+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0002001557",
+    "items": [
+     {
+      "direction": 0,
+      "item": "5.01",
+      "libelle": "changement de contrôle",
+      "officiel": "Changes in Control of Registrant"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": 0,
+   "entities": [
+    "Innventure, Inc."
+   ],
+   "id": "sec_8k:0002001557-26-000196",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-10-19",
+   "official_id": "0002001557-26-000196",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000196/0002001557-26-000196-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-10-20",
+   "sha256": "4ed7de8e370ca1270a681b880dc9719a8c81cb1e1b87e791d8a952a947dad45c",
+   "source": "sec_8k",
+   "tickers": [
+    "INV"
+   ],
+   "title": "Innventure, Inc. : changement de contrôle"
+  },
+  "sec_8k:0002001557-26-000198": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-10-24T08:14:51+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0002001557",
+    "items": [
+     {
+      "direction": -1,
+      "item": "3.01",
+      "libelle": "avis de retrait de la bourse",
+      "officiel": "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Innventure, Inc."
+   ],
+   "id": "sec_8k:0002001557-26-000198",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-10-23",
+   "official_id": "0002001557-26-000198",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000198/0002001557-26-000198-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-10-23",
+   "sha256": "b98ed7e3deaa1b90d1c03ab67e4bbde24c2cc65919b5b9d9875dd2e1334e59c1",
+   "source": "sec_8k",
+   "tickers": [
+    "INV"
+   ],
+   "title": "Innventure, Inc. : avis de retrait de la bourse"
+  },
+  "sec_8k:0002001557-26-000209": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-04T04:31:38+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0002001557",
+    "items": [
+     {
+      "direction": -1,
+      "item": "1.03",
+      "libelle": "faillite ou mise sous séquestre",
+      "officiel": "Bankruptcy or Receivership"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Innventure, Inc."
+   ],
+   "id": "sec_8k:0002001557-26-000209",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-12-02",
+   "official_id": "0002001557-26-000209",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/0002001557-26-000209-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-03",
+   "sha256": "2a111b2e3c693c9b41c9d9a2537aa99248d737c2e9c1e38f25ddaeb4f97fd1c2",
+   "source": "sec_8k",
+   "tickers": [
+    "INV"
+   ],
+   "title": "Innventure, Inc. : faillite ou mise sous séquestre"
+  },
   "sec_8k:0002048951-26-000030": {
    "amount_max": null,
    "amount_min": null,
@@ -8006,6 +8538,213 @@
     "TMS"
    ],
    "title": "Teamshares Inc : contrat important signé + contrat important résilié"
+  },
+  "sec_8k:0002048951-26-000058": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-04T04:31:39+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0002048951",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": 0,
+   "entities": [
+    "Teamshares Inc"
+   ],
+   "id": "sec_8k:0002048951-26-000058",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-12-02",
+   "official_id": "0002048951-26-000058",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2048951/000204895126000058/0002048951-26-000058-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-03",
+   "sha256": "b19a947eb5595212e0a5a433488218dd5198b4176430ad028634f2d67fa98428",
+   "source": "sec_8k",
+   "tickers": [
+    "TMS"
+   ],
+   "title": "Teamshares Inc : contrat important signé"
+  },
+  "sec_form4:0000897069-26-002024:P": {
+   "amount_max": 49220.0,
+   "amount_min": 49220.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-04T04:27:56+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 100000.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001584831",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 0.4922,
+    "proprietaires_cik": [
+     "1439935"
+    ],
+    "roles": [
+     "CEO, President"
+    ],
+    "symbole_declare": "OXBR",
+    "symboles_sec": [
+     "OXBR",
+     "OXBRW"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 100000.0,
+      "apres": 479679.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-02",
+      "hors_bourse": null,
+      "prix": 0.4922,
+      "titre_valeur": "Ordinary Shares"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Madhu Sanjay",
+    "OXBRIDGE RE HOLDINGS Ltd"
+   ],
+   "id": "sec_form4:0000897069-26-002024:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-02",
+   "official_id": "0000897069-26-002024:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1584831/000089706926002024/0000897069-26-002024-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-03",
+   "sha256": "4a7379e3d278c9b3a34802850b61f2f752361e0aa39d780a9ce77d24fa977801",
+   "source": "sec_form4",
+   "tickers": [
+    "OXBR"
+   ],
+   "title": "Madhu Sanjay (CEO, President) achète 100 000 actions de OXBRIDGE RE HOLDINGS Ltd"
+  },
+  "sec_form4:0000897069-26-002027:P": {
+   "amount_max": 42374.97,
+   "amount_min": 42374.97,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-04T04:28:35+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 79250.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001584831",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 0.5347,
+    "proprietaires_cik": [
+     "1603598"
+    ],
+    "roles": [
+     "CFO & Secretary"
+    ],
+    "symbole_declare": "OXBR",
+    "symboles_sec": [
+     "OXBR",
+     "OXBRW"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 79250.0,
+      "apres": 259280.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-02",
+      "hors_bourse": null,
+      "prix": 0.5347,
+      "titre_valeur": "Ordinary Shares"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "TIMOTHY WRENDON",
+    "OXBRIDGE RE HOLDINGS Ltd"
+   ],
+   "id": "sec_form4:0000897069-26-002027:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-02",
+   "official_id": "0000897069-26-002027:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1584831/000089706926002027/0000897069-26-002027-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-03",
+   "sha256": "49cc0cd5de8eeb13b4d4f9b0d7c31743e515193d55852fe0f4cdeddca09abf07",
+   "source": "sec_form4",
+   "tickers": [
+    "OXBR"
+   ],
+   "title": "TIMOTHY WRENDON (CFO & Secretary) achète 79 250 actions de OXBRIDGE RE HOLDINGS Ltd"
   },
   "sec_form4:0000941542-26-000004:P": {
    "amount_max": 149779.23,
@@ -10418,6 +11157,96 @@
     "BHR"
    ],
    "title": "Coe Justin (CFO and CAO) achète 15 784 actions de Braemar Hotels & Resorts Inc."
+  },
+  "sec_form4:0001104659-26-134466:P": {
+   "amount_max": 92450.0,
+   "amount_min": 92450.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-04T04:27:58+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 50000.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001574085",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 1.849,
+    "proprietaires_cik": [
+     "1453077"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "BHR",
+    "symboles_sec": [
+     "BHR",
+     "BHR-PB",
+     "BHR-PD"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 15000.0,
+      "apres": 15000.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-02",
+      "hors_bourse": null,
+      "prix": 1.8,
+      "titre_valeur": "Common Stock"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 35000.0,
+      "apres": 50000.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-03",
+      "hors_bourse": null,
+      "prix": 1.87,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Hirsch Daniel J.",
+    "Braemar Hotels & Resorts Inc."
+   ],
+   "id": "sec_form4:0001104659-26-134466:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-02",
+   "official_id": "0001104659-26-134466:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1574085/000110465926134466/0001104659-26-134466-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-03",
+   "sha256": "13d22803608f779f89962493536d8f9386402cbd5aceead9ed6f26f650be505a",
+   "source": "sec_form4",
+   "tickers": [
+    "BHR"
+   ],
+   "title": "Hirsch Daniel J. (administrateur) achète 50 000 actions de Braemar Hotels & Resorts Inc."
   },
   "sec_form4:0001140361-26-042891:P": {
    "amount_max": 52600.0,
@@ -15313,9 +16142,9 @@
    ],
    "title": "ULM SCOTT (CEO) achète 5 000 actions de Armour Residential REIT, Inc."
   },
-  "sec_form4:0001493152-26-052696:P": {
-   "amount_max": 46485.0,
-   "amount_min": 46485.0,
+  "sec_form4:0001477932-26-007386:P": {
+   "amount_max": 165000.06,
+   "amount_min": 165000.06,
    "badge": "officiel",
    "category": "compagnies",
    "checks": {
@@ -15335,60 +16164,60 @@
     "symbole_conforme_sec": true,
     "symboles_valides": true
    },
-   "collected_at": "2026-11-18T03:45:32+00:00",
+   "collected_at": "2026-12-04T04:28:02+00:00",
    "confirmations": [],
    "currency": "USD",
    "data": {
-    "actions": 50000.0,
+    "actions": 60219.0,
     "automatique": null,
     "bourse": "Nasdaq",
-    "cik_emetteur": "0001574094",
+    "cik_emetteur": "0001474167",
     "hors_bourse": null,
     "plan_10b5_1": false,
-    "prix_moyen": 0.9297,
+    "prix_moyen": 2.74,
     "proprietaires_cik": [
-     "1862617"
+     "1660125"
     ],
     "roles": [
-     "Executive Chairman and CMO"
+     "Chief Executive Officer"
     ],
-    "symbole_declare": "RNXT",
+    "symbole_declare": "COSM",
     "symboles_sec": [
-     "RNXT"
+     "COSM"
     ],
     "transactions": [
      {
       "acquis_cede": "A",
-      "actions": 50000.0,
-      "apres": 848460.0,
+      "actions": 60219.0,
+      "apres": 790115.0,
       "automatique": null,
       "code": "P",
-      "date": "2026-11-16",
+      "date": "2026-12-02",
       "hors_bourse": null,
-      "prix": 0.9297,
-      "titre_valeur": "Common Stock"
+      "prix": 2.74,
+      "titre_valeur": "Common Stock, par value $.001"
      }
     ]
    },
    "direction": 1,
    "entities": [
-    "Agah Ramtin",
-    "RenovoRx, Inc."
+    "Siokas Grigorios",
+    "Cosmos Health Inc."
    ],
-   "id": "sec_form4:0001493152-26-052696:P",
+   "id": "sec_form4:0001477932-26-007386:P",
    "kind": "achat_initie",
    "notes": [],
-   "occurred_on": "2026-11-16",
-   "official_id": "0001493152-26-052696:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1574094/000149315226052696/0001493152-26-052696-index.htm",
+   "occurred_on": "2026-12-02",
+   "official_id": "0001477932-26-007386:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007386/0001477932-26-007386-index.htm",
    "parser_version": "sec-8",
-   "published_on": "2026-11-17",
-   "sha256": "6f8f43f372eae7fdfc0b002800625d205708db3ee0b3be4bcd5b7e43ce9fc1d8",
+   "published_on": "2026-12-03",
+   "sha256": "31bd45a2e9f13c0e9aa13b1d10a8328bd46f9de34afd0db1951920599922b5a9",
    "source": "sec_form4",
    "tickers": [
-    "RNXT"
+    "COSM"
    ],
-   "title": "Agah Ramtin (Executive Chairman and CMO) achète 50 000 actions de RenovoRx, Inc."
+   "title": "Siokas Grigorios (Chief Executive Officer) achète 60 219 actions de Cosmos Health Inc."
   },
   "sec_form4:0001493152-26-054988:P": {
    "amount_max": 101356.9,
@@ -16590,9 +17419,9 @@
    ],
    "title": "Moore Evan Charles (administrateur) achète 28 516 actions de Teamshares Inc"
   },
-  "sec_form4:0001642974-26-000005:P": {
-   "amount_max": 88550.0,
-   "amount_min": 88550.0,
+  "sec_form4:0001628280-26-076930:P": {
+   "amount_max": 59350.0,
+   "amount_min": 59350.0,
    "badge": "officiel",
    "category": "compagnies",
    "checks": {
@@ -16612,63 +17441,291 @@
     "symbole_conforme_sec": true,
     "symboles_valides": true
    },
-   "collected_at": "2026-11-24T06:06:57+00:00",
+   "collected_at": "2026-12-04T04:27:34+00:00",
    "confirmations": [],
    "currency": "USD",
    "data": {
-    "actions": 55000.0,
+    "actions": 5000.0,
     "automatique": null,
     "bourse": "Nasdaq",
-    "cik_emetteur": "0001830033",
+    "cik_emetteur": "0001309402",
     "hors_bourse": null,
     "plan_10b5_1": false,
-    "prix_moyen": 1.61,
+    "prix_moyen": 11.87,
     "proprietaires_cik": [
-     "1642974"
+     "1447751"
     ],
     "roles": [
      "administrateur"
     ],
-    "symbole_declare": "PCT",
+    "symbole_declare": "GPRE",
     "symboles_sec": [
-     "PCT",
-     "PCTBP",
-     "PCTTU",
-     "PCTTW"
+     "GPRE"
     ],
     "transactions": [
      {
       "acquis_cede": "A",
-      "actions": 55000.0,
-      "apres": 211843.0,
+      "actions": 5000.0,
+      "apres": 137150.0,
       "automatique": null,
       "code": "P",
-      "date": "2026-11-20",
+      "date": "2026-12-02",
       "hors_bourse": null,
-      "prix": 1.61,
+      "prix": 11.87,
       "titre_valeur": "Common Stock"
      }
     ]
    },
    "direction": 1,
    "entities": [
-    "Coombs Daniel M",
-    "PureCycle Technologies, Inc."
+    "Anderson James D",
+    "Green Plains Inc."
    ],
-   "id": "sec_form4:0001642974-26-000005:P",
+   "id": "sec_form4:0001628280-26-076930:P",
    "kind": "achat_initie",
    "notes": [],
-   "occurred_on": "2026-11-20",
-   "official_id": "0001642974-26-000005:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1830033/000164297426000005/0001642974-26-000005-index.htm",
+   "occurred_on": "2026-12-02",
+   "official_id": "0001628280-26-076930:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026076930/0001628280-26-076930-index.htm",
    "parser_version": "sec-8",
-   "published_on": "2026-11-23",
-   "sha256": "1c5d2461a36db21cede4dd4435ccae56f81cf05e9ed0ada87eb877420f010fa5",
+   "published_on": "2026-12-03",
+   "sha256": "6603c0ddf565dcf6ddf0ce78660267fe226a9b205e59831ef27a8a772ec54351",
    "source": "sec_form4",
    "tickers": [
-    "PCT"
+    "GPRE"
    ],
-   "title": "Coombs Daniel M (administrateur) achète 55 000 actions de PureCycle Technologies, Inc."
+   "title": "Anderson James D (administrateur) achète 5 000 actions de Green Plains Inc."
+  },
+  "sec_form4:0001628280-26-076931:P": {
+   "amount_max": 49986.42,
+   "amount_min": 49986.42,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-04T04:27:34+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 4287.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001309402",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 11.66,
+    "proprietaires_cik": [
+     "1906415"
+    ],
+    "roles": [
+     "President and CEO"
+    ],
+    "symbole_declare": "GPRE",
+    "symboles_sec": [
+     "GPRE"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 4287.0,
+      "apres": 230688.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-02",
+      "hors_bourse": null,
+      "prix": 11.66,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Osowski Chris",
+    "Green Plains Inc."
+   ],
+   "id": "sec_form4:0001628280-26-076931:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-02",
+   "official_id": "0001628280-26-076931:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026076931/0001628280-26-076931-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-03",
+   "sha256": "0e3a5cc331bf78f89437a8dda34f0d32cc582dcdf18cfbf1e0073188a4f5f59c",
+   "source": "sec_form4",
+   "tickers": [
+    "GPRE"
+   ],
+   "title": "Osowski Chris (President and CEO) achète 4 287 actions de Green Plains Inc."
+  },
+  "sec_form4:0001628280-26-076933:P": {
+   "amount_max": 105460.42,
+   "amount_min": 105460.42,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-04T04:27:35+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 8983.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001309402",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 11.74,
+    "proprietaires_cik": [
+     "2061681"
+    ],
+    "roles": [
+     "SVP Trading and Commercial Ops"
+    ],
+    "symbole_declare": "GPRE",
+    "symboles_sec": [
+     "GPRE"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 8983.0,
+      "apres": 79983.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-02",
+      "hors_bourse": null,
+      "prix": 11.74,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Havasi Imre",
+    "Green Plains Inc."
+   ],
+   "id": "sec_form4:0001628280-26-076933:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-02",
+   "official_id": "0001628280-26-076933:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026076933/0001628280-26-076933-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-03",
+   "sha256": "5b0289e87ee55d6a508e88b3b0e24d7e373f43b65880743c3cbd5f87e88bdda1",
+   "source": "sec_form4",
+   "tickers": [
+    "GPRE"
+   ],
+   "title": "Havasi Imre (SVP Trading and Commercial Ops) achète 8 983 actions de Green Plains Inc."
+  },
+  "sec_form4:0001628280-26-076934:P": {
+   "amount_max": 116900.0,
+   "amount_min": 116900.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-04T04:27:35+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 10000.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001309402",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 11.69,
+    "proprietaires_cik": [
+     "1810207"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "GPRE",
+    "symboles_sec": [
+     "GPRE"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 10000.0,
+      "apres": 10000.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-02",
+      "hors_bourse": null,
+      "prix": 11.69,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "GRASSI CARL J.",
+    "Green Plains Inc."
+   ],
+   "id": "sec_form4:0001628280-26-076934:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-02",
+   "official_id": "0001628280-26-076934:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026076934/0001628280-26-076934-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-03",
+   "sha256": "f9ec40e06dc804411e82883b73af57d388264517301c43b144de2302c190e96b",
+   "source": "sec_form4",
+   "tickers": [
+    "GPRE"
+   ],
+   "title": "GRASSI CARL J. (administrateur) achète 10 000 actions de Green Plains Inc."
   },
   "sec_form4:0001683168-26-009220:P": {
    "amount_max": 45375.0,
@@ -17606,166 +18663,6 @@
    ],
    "title": "Weldon Raymond F (administrateur) achète 409 836 actions de SelectQuote, Inc."
   },
-  "sec_form4:0001847066-26-000009:P": {
-   "amount_max": 98496.0,
-   "amount_min": 98496.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-17T04:33:53+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 57600.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001830033",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 1.71,
-    "proprietaires_cik": [
-     "1847066"
-    ],
-    "roles": [
-     "Executive Chairman"
-    ],
-    "symbole_declare": "PCT",
-    "symboles_sec": [
-     "PCT",
-     "PCTBP",
-     "PCTTU",
-     "PCTTW"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 57600.0,
-      "apres": 386957.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-13",
-      "hors_bourse": null,
-      "prix": 1.71,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Musa Fernando",
-    "PureCycle Technologies, Inc."
-   ],
-   "id": "sec_form4:0001847066-26-000009:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-13",
-   "official_id": "0001847066-26-000009:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1830033/000184706626000009/0001847066-26-000009-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-16",
-   "sha256": "0b3a807bf502bc9e541b0b4bf720c5d7ba180459eed7198f14dc1a6c368e1b0f",
-   "source": "sec_form4",
-   "tickers": [
-    "PCT"
-   ],
-   "title": "Musa Fernando (Executive Chairman) achète 57 600 actions de PureCycle Technologies, Inc."
-  },
-  "sec_form4:0001847079-26-000013:P": {
-   "amount_max": 371800.0,
-   "amount_min": 371800.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-18T03:46:30+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 220000.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001830033",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 1.69,
-    "proprietaires_cik": [
-     "1847079"
-    ],
-    "roles": [
-     "Chief Executive Officer"
-    ],
-    "symbole_declare": "PCT",
-    "symboles_sec": [
-     "PCT",
-     "PCTBP",
-     "PCTTU",
-     "PCTTW"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 220000.0,
-      "apres": 1529960.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-16",
-      "hors_bourse": null,
-      "prix": 1.69,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Olson Dustin",
-    "PureCycle Technologies, Inc."
-   ],
-   "id": "sec_form4:0001847079-26-000013:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-16",
-   "official_id": "0001847079-26-000013:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1830033/000184707926000013/0001847079-26-000013-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-17",
-   "sha256": "73c601d80d5dc5023965a39e6eec7d9b7073ca60c3fdcc421c891108499e4f82",
-   "source": "sec_form4",
-   "tickers": [
-    "PCT"
-   ],
-   "title": "Olson Dustin (Chief Executive Officer) achète 220 000 actions de PureCycle Technologies, Inc."
-  },
   "sec_form4:0001853874-26-000016:P": {
    "amount_max": 258279.42,
    "amount_min": 258279.42,
@@ -18085,182 +18982,6 @@
    ],
    "title": "Kumar Rakhi (administrateur) achète 11 361 actions de NeuroPace Inc"
   },
-  "sec_form4:0001878313-26-000104:P": {
-   "amount_max": 100000.0,
-   "amount_min": 100000.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-18T03:46:42+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 100000.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0001878313",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 1.0,
-    "proprietaires_cik": [
-     "1913257"
-    ],
-    "roles": [
-     "Chief Executive Officer"
-    ],
-    "symbole_declare": "MAIA",
-    "symboles_sec": [
-     "MAIA"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 60400.0,
-      "apres": 1109521.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-13",
-      "hors_bourse": null,
-      "prix": 1.0,
-      "titre_valeur": "Common Stock"
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 39600.0,
-      "apres": 1149121.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-16",
-      "hors_bourse": null,
-      "prix": 1.0,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Vitoc Vlad",
-    "MAIA Biotechnology, Inc."
-   ],
-   "id": "sec_form4:0001878313-26-000104:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-13",
-   "official_id": "0001878313-26-000104:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1878313/000187831326000104/0001878313-26-000104-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-17",
-   "sha256": "5dbe03c3c07b0c7d495cc891163c8e4cf64d1e51e400e7d865b0805386f20b2d",
-   "source": "sec_form4",
-   "tickers": [
-    "MAIA"
-   ],
-   "title": "Vitoc Vlad (Chief Executive Officer) achète 100 000 actions de MAIA Biotechnology, Inc."
-  },
-  "sec_form4:0001878313-26-000106:P": {
-   "amount_max": 100000.0,
-   "amount_min": 100000.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-18T03:46:42+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 100000.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0001878313",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 1.0,
-    "proprietaires_cik": [
-     "1913199"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "MAIA",
-    "symboles_sec": [
-     "MAIA"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 81218.0,
-      "apres": 1600396.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-13",
-      "hors_bourse": null,
-      "prix": 1.0,
-      "titre_valeur": "Common Stock"
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 18782.0,
-      "apres": 1619178.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-16",
-      "hors_bourse": null,
-      "prix": 1.0,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Smith Stan",
-    "MAIA Biotechnology, Inc."
-   ],
-   "id": "sec_form4:0001878313-26-000106:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-13",
-   "official_id": "0001878313-26-000106:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1878313/000187831326000106/0001878313-26-000106-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-17",
-   "sha256": "7fa1a3e2c733f757223b9f319cd831a0c1b6a400c763ef772e3a506099f238c8",
-   "source": "sec_form4",
-   "tickers": [
-    "MAIA"
-   ],
-   "title": "Smith Stan (administrateur) achète 100 000 actions de MAIA Biotechnology, Inc."
-  },
   "sec_form4:0002049395-26-000013:P": {
    "amount_max": 29999.99,
    "amount_min": 29999.99,
@@ -18350,6 +19071,83 @@
     "CLW"
    ],
    "title": "Passarello Mathew D (Sr. V.P. CFO) achète 1 785 actions de Clearwater Paper Corp"
+  },
+  "sec_form4:0002066643-26-000004:P": {
+   "amount_max": 105840.0,
+   "amount_min": 105840.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-03T13:17:10+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 9000.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001309402",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 11.76,
+    "proprietaires_cik": [
+     "2066643"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "GPRE",
+    "symboles_sec": [
+     "GPRE"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 9000.0,
+      "apres": 60738.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-02",
+      "hors_bourse": null,
+      "prix": 11.76,
+      "titre_valeur": "Common Stock, par value $0.01 per share"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Sweeney Patrick Francis",
+    "Green Plains Inc."
+   ],
+   "id": "sec_form4:0002066643-26-000004:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-02",
+   "official_id": "0002066643-26-000004:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1309402/000206664326000004/0002066643-26-000004-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-02",
+   "sha256": "7353a2a644479a9c3d5e1262ce50120c8e480e48e7df4c87bbfd17ebc7739caa",
+   "source": "sec_form4",
+   "tickers": [
+    "GPRE"
+   ],
+   "title": "Sweeney Patrick Francis (administrateur) achète 9 000 actions de Green Plains Inc."
   },
   "sec_form4:0002097345-26-000018:P": {
    "amount_max": 182972.72,
@@ -18703,7 +19501,7 @@
    "title": "Braemar Hotels & Resorts Inc. : nouveau programme de rachat d'actions, jusqu'à 20 M$"
   }
  },
- "genere_a": "2026-12-03T21:35:32+00:00",
+ "genere_a": "2026-12-04T04:26:34+00:00",
  "hausse": [
   {
    "bonus": {
@@ -18810,6 +19608,156 @@
     "source_actions": "frames",
     "taille": "moyenne",
     "valeur_m": 2206.5
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [
+    {
+     "id": "sec_8k:0001628280-26-068462",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    }
+   ],
+   "depot_recent": "2026-12-03",
+   "depuis": "2026-12-04T04:26:34+00:00",
+   "derniere_info": "2026-12-03",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001628280-26-076931:P",
+       "points": 7.88,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001628280-26-076934:P",
+       "points": 5.25,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001628280-26-076933:P",
+       "points": 5.25,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001628280-26-076930:P",
+       "points": 5.25,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 1,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0002066643-26-000004:P",
+       "points": 5.13,
+       "regle": "achat_dirigeant",
+       "temps": 0.977
+      }
+     ],
+     "points": 7.88,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "Green Plains Inc.",
+   "note10": 10.0,
+   "note10_sans_bonus": 10.0,
+   "note10_sans_taille": 9.4,
+   "plus": 7.88,
+   "recent": true,
+   "score": 7.88,
+   "symbole": "GPRE",
+   "taille": {
+    "actions": [
+     70619488,
+     "2026-11-02"
+    ],
+    "prix": [
+     "20261110",
+     13.97
+    ],
+    "seuils": {
+     "mois": "202609",
+     "p30": 2090.64,
+     "p70": 12588.71
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 986.6
    }
   },
   {
@@ -19029,7 +19977,7 @@
    ],
    "depot_recent": "2026-12-01",
    "depuis": "2026-12-02T08:46:21+00:00",
-   "derniere_info": "2026-12-01",
+   "derniere_info": "2026-12-03",
    "groupes": [
     {
      "famille": "inities",
@@ -19079,6 +20027,25 @@
        "points": 7.52,
        "regle": "achat_dirigeant",
        "temps": 0.955
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001104659-26-134466:P",
+       "points": 5.25,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
       },
       {
        "age": 2,
@@ -19999,6 +20966,10 @@
     "plus": 1.0
    },
    "contexte": [
+    {
+     "id": "sec_8k:0002048951-26-000058",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
     {
      "id": "sec_8k:0002048951-26-000030",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
@@ -20943,113 +21914,6 @@
     "source_actions": "frames",
     "taille": "petite",
     "valeur_m": 414.1
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [],
-   "depot_recent": "2026-11-17",
-   "depuis": "2026-11-18T03:43:43+00:00",
-   "derniere_info": "2026-11-23",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 16,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001847079-26-000013:P",
-       "points": 5.44,
-       "regle": "achat_dirigeant",
-       "temps": 0.691
-      },
-      {
-       "age": 17,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001847066-26-000009:P",
-       "points": 5.32,
-       "regle": "achat_dirigeant",
-       "temps": 0.675
-      },
-      {
-       "age": 10,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001642974-26-000005:P",
-       "points": 2.38,
-       "regle": "achat_dirigeant",
-       "temps": 0.794
-      }
-     ],
-     "points": 5.44,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "PureCycle Technologies, Inc.",
-   "note10": 9.5,
-   "note10_sans_bonus": 9.5,
-   "note10_sans_taille": 8.0,
-   "plus": 5.44,
-   "recent": false,
-   "score": 5.44,
-   "symbole": "PCT",
-   "taille": {
-    "actions": [
-     201002081,
-     "2026-11-02"
-    ],
-    "prix": [
-     "20261113",
-     1.8
-    ],
-    "seuils": {
-     "mois": "202609",
-     "p30": 2090.64,
-     "p70": 12588.71
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 361.8
    }
   }
  ],
