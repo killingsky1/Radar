@@ -5203,6 +5203,32 @@
    "symbole": "COSM",
    "taille": "petite",
    "vue": "2026-12-04"
+  },
+  {
+   "entree": "2026-12-05T03:41:04+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "Chiron Real Estate Inc.",
+   "note10": 10.0,
+   "note10_sans_bonus": 10.0,
+   "note10_sans_taille": 9.4,
+   "sens": "hausse",
+   "signaux": [
+    {
+     "facteurs": [
+      "PDG, directeur financier ou président du conseil",
+      "Groupe d'achats",
+      "Petite compagnie"
+     ],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    }
+   ],
+   "symbole": "XRN",
+   "taille": "petite",
+   "vue": "2026-12-04"
   }
  ]
 }

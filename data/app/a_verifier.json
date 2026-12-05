@@ -1,5 +1,93 @@
 [
  {
+  "amount_max": 31441166.7,
+  "amount_min": 31441166.7,
+  "badge": "a_verifier",
+  "category": "compagnies",
+  "checks": {
+   "champs_requis": true,
+   "code_achat_ou_vente_reel": true,
+   "dates_coherentes": true,
+   "dates_transaction_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "montant_coherent": true,
+   "montant_plausible": true,
+   "montant_recalcule": true,
+   "prix_et_actions_positifs": true,
+   "prix_plausible": false,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_conforme_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-05T03:42:20+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "actions": 345.91700000000003,
+   "automatique": null,
+   "bourse": "NYSE",
+   "cik_emetteur": "0001711375",
+   "hors_bourse": null,
+   "plan_10b5_1": false,
+   "prix_moyen": 90892.2276,
+   "proprietaires_cik": [
+    "2022936"
+   ],
+   "roles": [
+    "administrateur"
+   ],
+   "symbole_declare": "LOMA",
+   "symboles_sec": [
+    "LOMA"
+   ],
+   "transactions": [
+    {
+     "acquis_cede": "A",
+     "actions": 319.031,
+     "apres": 319.031,
+     "automatique": null,
+     "code": "P",
+     "date": "2026-12-03",
+     "hors_bourse": null,
+     "prix": 90900.0,
+     "titre_valeur": "American Depositary Shares"
+    },
+    {
+     "acquis_cede": "A",
+     "actions": 26.886,
+     "apres": 345917.0,
+     "automatique": null,
+     "code": "P",
+     "date": "2026-12-04",
+     "hors_bourse": null,
+     "prix": 90800.0,
+     "titre_valeur": "American Depositary Shares"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Mindlin Marcos Marcelo",
+   "Loma Negra Compania Industrial Argentina Sociedad Anonima"
+  ],
+  "id": "sec_form4:0002022936-26-000021:P",
+  "kind": "achat_initie",
+  "notes": [],
+  "occurred_on": "2026-12-03",
+  "official_id": "0002022936-26-000021:P",
+  "official_url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
+  "parser_version": "sec-8",
+  "published_on": "2026-12-04",
+  "sha256": "4a0192a1f858bb28731889e52700b213a298bf752747188fd107213e0316e5b3",
+  "source": "sec_form4",
+  "tickers": [
+   "LOMA"
+  ],
+  "title": "Mindlin Marcos Marcelo (administrateur) achète 346 actions de Loma Negra Compania Industrial Argentina Sociedad Anonima"
+ },
+ {
   "amount_max": null,
   "amount_min": null,
   "badge": "a_verifier",
@@ -8094,68 +8182,5 @@
    "HEI"
   ],
   "title": "MENDELSON VICTOR H (Co-COB and Co-CEO) achète 795 actions de HEICO CORP"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "a_verifier",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_de_la_gazette": true,
-   "loi_visant_a_batir_le_canada": true,
-   "projet_nomme": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_officiel_de_l_avis": false
-  },
-  "collected_at": "2026-10-09T21:35:19+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "description": "",
-   "details": [
-    [
-     "Projet",
-     "Décret modifiant l’annexe 1 de la Loi visant à bâtir le Canada"
-    ],
-    [
-     "Loi",
-     "Loi visant à bâtir le Canada"
-    ],
-    [
-     "Publié dans",
-     "Gazette du Canada, Partie I, 2026-10-10"
-    ]
-   ],
-   "jour": "2026-10-10",
-   "loi": "Loi visant à bâtir le Canada",
-   "projet": "Décret modifiant l’annexe 1 de la Loi visant à bâtir le Canada",
-   "resume": "C.P. 2026-925 Le 1 er octobre 2026",
-   "texte": "C.P. 2026-925 Le 1 er octobre 2026",
-   "titre": "Décret modifiant l’annexe 1 de la Loi visant à bâtir le Canada"
-  },
-  "direction": 0,
-  "entities": [
-   "Bureau des grands projets"
-  ],
-  "id": "grands_projets_ca:avis:2026-10-10:da1",
-  "kind": "avis_projet",
-  "notes": [
-   "Étape officielle : l'avis paraît au moins 30 jours avant que le projet puisse être inscrit."
-  ],
-  "occurred_on": "2026-10-10",
-  "official_id": "avis:2026-10-10:da1",
-  "official_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-10-10/html/order-decret-fra.html#da1",
-  "parser_version": "gazette-1",
-  "published_on": "2026-10-10",
-  "sha256": "11243e7314fbdaaeadef92fb9f8d3fb0c946b9872a4243e7a15e5a9ba5055746",
-  "source": "grands_projets_ca",
-  "tickers": [],
-  "title": "Projet d'intérêt national : avis d'inscription possible, Décret modifiant l’annexe 1 de la Loi visant à bâtir le Canada"
  }
 ]

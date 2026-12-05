@@ -7,6 +7,14 @@
    },
    "contexte": [
     {
+     "id": "sec_8k:0002001557-26-000211",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_13dg:0000921895-26-003312",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    },
+    {
      "id": "sec_8k:0002001557-26-000198",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     },
@@ -17,14 +25,6 @@
     {
      "id": "sec_13dg:0002041777-26-000006",
      "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_13dg:0002041777-26-000005",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_8k:0001140361-26-038822",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     }
    ],
    "depot_recent": "2026-12-03",
@@ -406,6 +406,14 @@
     "plus": 1.0
    },
    "contexte": [
+    {
+     "id": "sec_8k:0000911147-26-000063",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_8k:0000911147-26-000061",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
     {
      "id": "sec_8k:0000911147-26-000059",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
@@ -1091,7 +1099,7 @@
    }
   }
  ],
- "compagnies_notees": 1061,
+ "compagnies_notees": 1077,
  "ecartees": [
   {
    "bonus": {
@@ -3927,6 +3935,66 @@
    ],
    "title": "Alpha Wave Global, LP détient 16,9 % de Apnimed, Inc. (13G, placement passif)"
   },
+  "sec_13dg:0000921895-26-003312": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-05T03:44:06+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 4366739.0,
+    "amendement": "1",
+    "bourse": "Nasdaq",
+    "but_sous_evalue": null,
+    "cik_emetteur": "0002001557",
+    "cik_sujet_entete": "0002001557",
+    "date_evenement": "2026-11-12",
+    "declarant": "Fisher Adam",
+    "extrait_but": null,
+    "nb_personnes": 5,
+    "nom_emetteur": "Innventure, Inc.",
+    "pourcentage": 4.1,
+    "type": "SCHEDULE 13D/A",
+    "types_declarants": [
+     "HC",
+     "IN",
+     "OO",
+     "PN"
+    ]
+   },
+   "direction": -1,
+   "entities": [
+    "Fisher Adam",
+    "Innventure, Inc."
+   ],
+   "id": "sec_13dg:0000921895-26-003312",
+   "kind": "sous_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-11-12",
+   "official_id": "0000921895-26-003312",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000092189526003312/0000921895-26-003312-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-04",
+   "sha256": "f2ca378cca65668d7fa41574c51828a040c50ad5f6731e03544a317f24b0fba1",
+   "source": "sec_13dg",
+   "tickers": [
+    "INV"
+   ],
+   "title": "Fisher Adam passe sous 5 % de Innventure, Inc. : il en détient maintenant 4,1 % (13D, intentions actives, mise à jour n° 1)"
+  },
   "sec_13dg:0000947871-26-000976": {
    "amount_max": null,
    "amount_min": null,
@@ -4910,64 +4978,6 @@
    ],
    "title": "T. Rowe Price Investment Management, Inc. détient 7,1 % de Goosehead Insurance, Inc. (13G, placement passif)"
   },
-  "sec_13dg:0002041777-26-000005": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-20T08:40:58+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 9310922.0,
-    "amendement": "3",
-    "bourse": "Nasdaq",
-    "but_sous_evalue": true,
-    "cik_emetteur": "0002001557",
-    "cik_sujet_entete": "0002001557",
-    "date_evenement": "2026-10-19",
-    "declarant": "Ascent Capital Partners LLC",
-    "extrait_but": "Ascent criticized the company?s sale of up to $60 million in stock at a valuation significantly below intrinsic value, arguing that the transaction materially undervalues Innventure and dilutes existing shareholders.",
-    "nb_personnes": 3,
-    "nom_emetteur": "Innventure, Inc.",
-    "pourcentage": 10.7,
-    "type": "SCHEDULE 13D/A",
-    "types_declarants": [
-     "IA",
-     "IN"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "Ascent Capital Partners LLC",
-    "Innventure, Inc."
-   ],
-   "id": "sec_13dg:0002041777-26-000005",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-10-19",
-   "official_id": "0002041777-26-000005",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000204177726000005/0002041777-26-000005-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-19",
-   "sha256": "6ae72d4e82b4147cd1a16e8a433b98c58f562dfd743fe96c686f3ee73de4fa36",
-   "source": "sec_13dg",
-   "tickers": [
-    "INV"
-   ],
-   "title": "Ascent Capital Partners LLC détient 10,7 % de Innventure, Inc. (13D, intentions actives, mise à jour n° 3)"
-  },
   "sec_13dg:0002041777-26-000006": {
    "amount_max": null,
    "amount_min": null,
@@ -5025,6 +5035,63 @@
     "INV"
    ],
    "title": "Ascent Capital Partners LLC détient 10,7 % de Innventure, Inc. (13D, intentions actives, mise à jour n° 4)"
+  },
+  "sec_13dg:0002052113-26-001076": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-10-28T09:49:28+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 731963.0,
+    "amendement": null,
+    "bourse": "NYSE",
+    "but_sous_evalue": null,
+    "cik_emetteur": "0001533615",
+    "cik_sujet_entete": "0001533615",
+    "date_evenement": "2026-09-30",
+    "declarant": "BlackRock Portfolio Management LLC",
+    "extrait_but": null,
+    "nb_personnes": 1,
+    "nom_emetteur": "CHIRON REAL ESTATE INC",
+    "pourcentage": 5.5,
+    "type": "SCHEDULE 13G",
+    "types_declarants": [
+     "HC"
+    ]
+   },
+   "direction": 0,
+   "entities": [
+    "BlackRock Portfolio Management LLC",
+    "Chiron Real Estate Inc."
+   ],
+   "id": "sec_13dg:0002052113-26-001076",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-09-30",
+   "official_id": "0002052113-26-001076",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1533615/000205211326001076/0002052113-26-001076-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-10-27",
+   "sha256": "42bcb55381a3f5c41e2306d1cbf173330e931a032966cdf0e2df50af25ff1680",
+   "source": "sec_13dg",
+   "tickers": [
+    "XRN"
+   ],
+   "title": "BlackRock Portfolio Management LLC détient 5,5 % de Chiron Real Estate Inc. (13G, placement passif)"
   },
   "sec_13dg:0002057190-26-000002": {
    "amount_max": null,
@@ -5464,6 +5531,114 @@
    ],
    "title": "CENTURY CASINOS INC /CO/ : avis de retrait de la bourse"
   },
+  "sec_8k:0000911147-26-000061": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-05T03:43:59+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0000911147",
+    "items": [
+     {
+      "direction": -1,
+      "item": "3.01",
+      "libelle": "avis de retrait de la bourse",
+      "officiel": "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "CENTURY CASINOS INC /CO/"
+   ],
+   "id": "sec_8k:0000911147-26-000061",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-11-30",
+   "official_id": "0000911147-26-000061",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/911147/000091114726000061/0000911147-26-000061-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-04",
+   "sha256": "8a99a6513d9084183dd5e5d6001f493663250c045dc44ab5a8e5c829543995eb",
+   "source": "sec_8k",
+   "tickers": [
+    "CNTY"
+   ],
+   "title": "CENTURY CASINOS INC /CO/ : avis de retrait de la bourse"
+  },
+  "sec_8k:0000911147-26-000063": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-05T03:43:59+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0000911147",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     },
+     {
+      "direction": 0,
+      "item": "2.01",
+      "libelle": "acquisition ou vente d'actifs complétée",
+      "officiel": "Completion of Acquisition or Disposition of Assets"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": 0,
+   "entities": [
+    "CENTURY CASINOS INC /CO/"
+   ],
+   "id": "sec_8k:0000911147-26-000063",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-11-30",
+   "official_id": "0000911147-26-000063",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/911147/000091114726000063/0000911147-26-000063-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-04",
+   "sha256": "ba9c6b9275b6551c3153ad183f68cfee49a104b2c5549b222898c2e4880e7614",
+   "source": "sec_8k",
+   "tickers": [
+    "CNTY"
+   ],
+   "title": "CENTURY CASINOS INC /CO/ : contrat important signé + acquisition ou vente d'actifs complétée"
+  },
   "sec_8k:0001104659-26-114863": {
    "amount_max": null,
    "amount_min": null,
@@ -5844,57 +6019,6 @@
     "PLCE"
    ],
    "title": "Childrens Place, Inc. : contrat important signé"
-  },
-  "sec_8k:0001140361-26-038822": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-07T10:24:10+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0002001557",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "Innventure, Inc."
-   ],
-   "id": "sec_8k:0001140361-26-038822",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-10-06",
-   "official_id": "0001140361-26-038822",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000114036126038822/0001140361-26-038822-index.htm",
-   "parser_version": "sec-7",
-   "published_on": "2026-10-06",
-   "sha256": "81e7c758a273b78b65616c433e44b57b7bd3411cb6a44ff1fdc3cced2b650044",
-   "source": "sec_8k",
-   "tickers": [
-    "INV"
-   ],
-   "title": "Innventure, Inc. : contrat important signé"
   },
   "sec_8k:0001171843-26-007312": {
    "amount_max": null,
@@ -7354,6 +7478,57 @@
    ],
    "title": "Eightco Holdings Inc. : avis de retrait de la bourse"
   },
+  "sec_8k:0001533615-26-000004": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-10-06T02:24:47+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "NYSE",
+    "cik": "0001533615",
+    "items": [
+     {
+      "direction": 0,
+      "item": "2.01",
+      "libelle": "acquisition ou vente d'actifs complétée",
+      "officiel": "Completion of Acquisition or Disposition of Assets"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": 0,
+   "entities": [
+    "Chiron Real Estate Inc."
+   ],
+   "id": "sec_8k:0001533615-26-000004",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-10-01",
+   "official_id": "0001533615-26-000004",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1533615/000153361526000004/0001533615-26-000004-index.htm",
+   "parser_version": "sec-7",
+   "published_on": "2026-10-05",
+   "sha256": "468859ea4d476f3f72bb5ee497fb4deda57cc72a8e90d7decb1927ca904d7255",
+   "source": "sec_8k",
+   "tickers": [
+    "XRN"
+   ],
+   "title": "Chiron Real Estate Inc. : acquisition ou vente d'actifs complétée"
+  },
   "sec_8k:0001574085-26-000162": {
    "amount_max": null,
    "amount_min": null,
@@ -7761,6 +7936,57 @@
     "DRVN"
    ],
    "title": "Driven Brands Holdings Inc. : avis de retrait de la bourse"
+  },
+  "sec_8k:0001628280-26-076537": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-02T08:49:52+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "NYSE",
+    "cik": "0001533615",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": 0,
+   "entities": [
+    "Chiron Real Estate Inc."
+   ],
+   "id": "sec_8k:0001628280-26-076537",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-11-27",
+   "official_id": "0001628280-26-076537",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026076537/0001628280-26-076537-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-01",
+   "sha256": "755600715ae1e9139cd8c9a6e358a947f55f10ab745c04026c95f44b6aa94a5a",
+   "source": "sec_8k",
+   "tickers": [
+    "XRN"
+   ],
+   "title": "Chiron Real Estate Inc. : contrat important signé"
   },
   "sec_8k:0001654954-26-008801": {
    "amount_max": null,
@@ -8481,6 +8707,57 @@
     "INV"
    ],
    "title": "Innventure, Inc. : faillite ou mise sous séquestre"
+  },
+  "sec_8k:0002001557-26-000211": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-05T03:43:49+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0002001557",
+    "items": [
+     {
+      "direction": -1,
+      "item": "3.01",
+      "libelle": "avis de retrait de la bourse",
+      "officiel": "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Innventure, Inc."
+   ],
+   "id": "sec_8k:0002001557-26-000211",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-12-04",
+   "official_id": "0002001557-26-000211",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000211/0002001557-26-000211-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-04",
+   "sha256": "d1cfbe003d3bcacb1d9fb77526c6137281b713f7775ef3c104a17932f083a234",
+   "source": "sec_8k",
+   "tickers": [
+    "INV"
+   ],
+   "title": "Innventure, Inc. : avis de retrait de la bourse"
   },
   "sec_8k:0002048951-26-000030": {
    "amount_max": null,
@@ -16373,160 +16650,6 @@
    ],
    "title": "O'Donnell Kevin J (CEO) achète 50 000 actions de Eightco Holdings Inc."
   },
-  "sec_form4:0001533175-26-000018:P": {
-   "amount_max": 99293.42,
-   "amount_min": 99293.42,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-18T03:45:21+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 11891.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001528287",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 8.3503,
-    "proprietaires_cik": [
-     "1533175"
-    ],
-    "roles": [
-     "CHIEF EXECUTIVE OFFICER"
-    ],
-    "symbole_declare": "NPCE",
-    "symboles_sec": [
-     "NPCE"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 11891.0,
-      "apres": 149891.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-17",
-      "hors_bourse": null,
-      "prix": 8.3503,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Becker Joel",
-    "NeuroPace Inc"
-   ],
-   "id": "sec_form4:0001533175-26-000018:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-17",
-   "official_id": "0001533175-26-000018:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1528287/000153317526000018/0001533175-26-000018-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-17",
-   "sha256": "dba7c72edb95dba001d99f7c6d8ccf0367a1e77790ea5df0bda0eeffe3e59fba",
-   "source": "sec_form4",
-   "tickers": [
-    "NPCE"
-   ],
-   "title": "Becker Joel (CHIEF EXECUTIVE OFFICER) achète 11 891 actions de NeuroPace Inc"
-  },
-  "sec_form4:0001562229-26-000007:P": {
-   "amount_max": 99148.35,
-   "amount_min": 99148.35,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-18T03:45:21+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 11891.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001528287",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 8.3381,
-    "proprietaires_cik": [
-     "1562229"
-    ],
-    "roles": [
-     "Chief Financial Officer"
-    ],
-    "symbole_declare": "NPCE",
-    "symboles_sec": [
-     "NPCE"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 11891.0,
-      "apres": 79399.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-17",
-      "hors_bourse": null,
-      "prix": 8.3381,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Williams Patrick F.",
-    "NeuroPace Inc"
-   ],
-   "id": "sec_form4:0001562229-26-000007:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-17",
-   "official_id": "0001562229-26-000007:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1528287/000156222926000007/0001562229-26-000007-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-17",
-   "sha256": "f7e55f290d6c2d8ff22ac68a0482b6b3aeacb29859d58e7bd023bfd4f33f4d4e",
-   "source": "sec_form4",
-   "tickers": [
-    "NPCE"
-   ],
-   "title": "Williams Patrick F. (Chief Financial Officer) achète 11 891 actions de NeuroPace Inc"
-  },
   "sec_form4:0001567675-26-000007:P": {
    "amount_max": 1669736.8,
    "amount_min": 1669736.8,
@@ -16716,83 +16839,6 @@
     "EFC"
    ],
    "title": "Penn Laurence (CEO and President) achète 10 000 actions de Ellington Financial Inc."
-  },
-  "sec_form4:0001628280-26-074869:P": {
-   "amount_max": 103661.25,
-   "amount_min": 103661.25,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-19T03:31:54+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 12500.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001528287",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 8.2929,
-    "proprietaires_cik": [
-     "1365493"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "NPCE",
-    "symboles_sec": [
-     "NPCE"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 12500.0,
-      "apres": 12500.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-18",
-      "hors_bourse": null,
-      "prix": 8.2929,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Huennekens R Scott",
-    "NeuroPace Inc"
-   ],
-   "id": "sec_form4:0001628280-26-074869:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-18",
-   "official_id": "0001628280-26-074869:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1528287/000162828026074869/0001628280-26-074869-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-18",
-   "sha256": "202bac1f422119dc4e55b405533b674dfb19df10e8e12d7042073f86b6a8fa44",
-   "source": "sec_form4",
-   "tickers": [
-    "NPCE"
-   ],
-   "title": "Huennekens R Scott (administrateur) achète 12 500 actions de NeuroPace Inc"
   },
   "sec_form4:0001628280-26-074987:P": {
    "amount_max": 2075344.0,
@@ -17726,6 +17772,265 @@
     "GPRE"
    ],
    "title": "GRASSI CARL J. (administrateur) achète 10 000 actions de Green Plains Inc."
+  },
+  "sec_form4:0001628280-26-077478:P": {
+   "amount_max": 96551.4,
+   "amount_min": 96551.4,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-05T03:41:56+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 3000.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001533615",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 32.1838,
+    "proprietaires_cik": [
+     "1681625"
+    ],
+    "roles": [
+     "CEO and President"
+    ],
+    "symbole_declare": "XRN",
+    "symboles_sec": [
+     "XRN",
+     "XRN-PA",
+     "XRN-PB"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 3000.0,
+      "apres": 78199.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-02",
+      "hors_bourse": null,
+      "prix": 32.1838,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Decker Mark Okey Jr",
+    "Chiron Real Estate Inc."
+   ],
+   "id": "sec_form4:0001628280-26-077478:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-02",
+   "official_id": "0001628280-26-077478:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077478/0001628280-26-077478-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-04",
+   "sha256": "ccf62beac432bd672b1b926c40833dcd2ff9fd0a005c06ea93d3abe778609d09",
+   "source": "sec_form4",
+   "tickers": [
+    "XRN"
+   ],
+   "title": "Decker Mark Okey Jr (CEO and President) achète 3 000 actions de Chiron Real Estate Inc."
+  },
+  "sec_form4:0001628280-26-077486:P": {
+   "amount_max": 1304440.15,
+   "amount_min": 1304440.15,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-05T03:41:38+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 40125.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001533615",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 32.5094,
+    "proprietaires_cik": [
+     "1337373"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "XRN",
+    "symboles_sec": [
+     "XRN",
+     "XRN-PA",
+     "XRN-PB"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 30930.0,
+      "apres": 30930.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-02",
+      "hors_bourse": null,
+      "prix": 32.4286,
+      "titre_valeur": "Common Stock"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 70.0,
+      "apres": 31000.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-02",
+      "hors_bourse": null,
+      "prix": 31.64,
+      "titre_valeur": "Common Stock"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 9125.0,
+      "apres": 148018.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-03",
+      "hors_bourse": null,
+      "prix": 32.79,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Fitzgerald Charles",
+    "Chiron Real Estate Inc."
+   ],
+   "id": "sec_form4:0001628280-26-077486:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-02",
+   "official_id": "0001628280-26-077486:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077486/0001628280-26-077486-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-04",
+   "sha256": "8b18da9798ad7dd408cccbdf7da2871521245336405ebcf90b0546e22754c93c",
+   "source": "sec_form4",
+   "tickers": [
+    "XRN"
+   ],
+   "title": "Fitzgerald Charles (administrateur) achète 40 125 actions de Chiron Real Estate Inc."
+  },
+  "sec_form4:0001628280-26-077496:P": {
+   "amount_max": 33530.0,
+   "amount_min": 33530.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-05T03:41:57+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 1000.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001533615",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 33.53,
+    "proprietaires_cik": [
+     "2148306"
+    ],
+    "roles": [
+     "Chief Investment Officer"
+    ],
+    "symbole_declare": "XRN",
+    "symboles_sec": [
+     "XRN",
+     "XRN-PA",
+     "XRN-PB"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 1000.0,
+      "apres": 3000.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-04",
+      "hors_bourse": null,
+      "prix": 33.53,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Whitlock Matthew Fitzsimmons",
+    "Chiron Real Estate Inc."
+   ],
+   "id": "sec_form4:0001628280-26-077496:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-04",
+   "official_id": "0001628280-26-077496:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077496/0001628280-26-077496-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-04",
+   "sha256": "57967359cda5749f5d5c8c522b3c6cf870ef604559bab14d56c6b4e1bc82b44c",
+   "source": "sec_form4",
+   "tickers": [
+    "XRN"
+   ],
+   "title": "Whitlock Matthew Fitzsimmons (Chief Investment Officer) achète 1 000 actions de Chiron Real Estate Inc."
   },
   "sec_form4:0001683168-26-009220:P": {
    "amount_max": 45375.0,
@@ -18905,83 +19210,6 @@
    ],
    "title": "McLaughlin Matthew F. (Chief Executive Officer) achète 25 907 actions de COMSCORE, INC."
   },
-  "sec_form4:0001856296-26-000009:P": {
-   "amount_max": 97228.57,
-   "amount_min": 97228.57,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-25T04:56:36+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 11361.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001528287",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 8.5581,
-    "proprietaires_cik": [
-     "1856296"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "NPCE",
-    "symboles_sec": [
-     "NPCE"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 11361.0,
-      "apres": 34400.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-24",
-      "hors_bourse": null,
-      "prix": 8.5581,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Kumar Rakhi",
-    "NeuroPace Inc"
-   ],
-   "id": "sec_form4:0001856296-26-000009:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-24",
-   "official_id": "0001856296-26-000009:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1528287/000185629626000009/0001856296-26-000009-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-24",
-   "sha256": "e8dfe201c9426a4dbcd23614986179ceba3e0128d1a06b91e9002fd71552fbaa",
-   "source": "sec_form4",
-   "tickers": [
-    "NPCE"
-   ],
-   "title": "Kumar Rakhi (administrateur) achète 11 361 actions de NeuroPace Inc"
-  },
   "sec_form4:0002049395-26-000013:P": {
    "amount_max": 29999.99,
    "amount_min": 29999.99,
@@ -19501,7 +19729,7 @@
    "title": "Braemar Hotels & Resorts Inc. : nouveau programme de rachat d'actions, jusqu'à 20 M$"
   }
  },
- "genere_a": "2026-12-04T23:29:50+00:00",
+ "genere_a": "2026-12-05T03:41:04+00:00",
  "hausse": [
   {
    "bonus": {
@@ -19608,6 +19836,126 @@
     "source_actions": "frames",
     "taille": "moyenne",
     "valeur_m": 2206.5
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [
+    {
+     "id": "sec_8k:0001628280-26-076537",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_13dg:0002052113-26-001076",
+     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
+    },
+    {
+     "id": "sec_8k:0001533615-26-000004",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    }
+   ],
+   "depot_recent": "2026-12-04",
+   "depuis": "2026-12-05T03:41:04+00:00",
+   "derniere_info": "2026-12-04",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001628280-26-077478:P",
+       "points": 7.88,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001628280-26-077496:P",
+       "points": 5.25,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001628280-26-077486:P",
+       "points": 5.25,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      }
+     ],
+     "points": 7.88,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "Chiron Real Estate Inc.",
+   "note10": 10.0,
+   "note10_sans_bonus": 10.0,
+   "note10_sans_taille": 9.4,
+   "plus": 7.88,
+   "recent": true,
+   "score": 7.88,
+   "symbole": "XRN",
+   "taille": {
+    "actions": [
+     13246683,
+     "2026-11-02"
+    ],
+    "prix": [
+     "20261113",
+     26.58
+    ],
+    "seuils": {
+     "mois": "202609",
+     "p30": 2090.64,
+     "p70": 12588.71
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 352.1
    }
   },
   {
@@ -21788,132 +22136,6 @@
     "source_actions": "frames",
     "taille": "petite",
     "valeur_m": 375.2
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [],
-   "depot_recent": "2026-11-17",
-   "depuis": "2026-11-18T03:43:43+00:00",
-   "derniere_info": "2026-11-24",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 17,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001562229-26-000007:P",
-       "points": 5.32,
-       "regle": "achat_dirigeant",
-       "temps": 0.675
-      },
-      {
-       "age": 17,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001533175-26-000018:P",
-       "points": 5.32,
-       "regle": "achat_dirigeant",
-       "temps": 0.675
-      },
-      {
-       "age": 16,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001628280-26-074869:P",
-       "points": 3.63,
-       "regle": "achat_dirigeant",
-       "temps": 0.691
-      },
-      {
-       "age": 10,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001856296-26-000009:P",
-       "points": 2.38,
-       "regle": "achat_dirigeant",
-       "temps": 0.794
-      }
-     ],
-     "points": 5.32,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "NeuroPace Inc",
-   "note10": 9.4,
-   "note10_sans_bonus": 9.4,
-   "note10_sans_taille": 8.0,
-   "plus": 5.32,
-   "recent": false,
-   "score": 5.32,
-   "symbole": "NPCE",
-   "taille": {
-    "actions": [
-     34451570,
-     "2026-11-10"
-    ],
-    "prix": [
-     "20261113",
-     12.02
-    ],
-    "seuils": {
-     "mois": "202609",
-     "p30": 2090.64,
-     "p70": 12588.71
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 414.1
    }
   }
  ],
