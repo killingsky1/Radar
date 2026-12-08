@@ -1,5 +1,171 @@
 [
  {
+  "amount_max": 1120588440.97,
+  "amount_min": 1120588440.97,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "contrat_federal": true,
+   "date_de_signature_lue": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "fournisseur_lu": true,
+   "lien_de_la_fiche_du_contrat": true,
+   "montant_coherent": true,
+   "seuil_de_100_millions": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-08T05:27:54+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agence": "Department of Veterans Affairs",
+   "debut": "2026-10-01",
+   "description": "EXPRESS REPORT: PHARMACEUTICAL PRIME VENDOR (PPV) FY2027",
+   "details": [
+    [
+     "Fournisseur",
+     "MCKESSON CORPORATION"
+    ],
+    [
+     "Ministère ou agence",
+     "Department of Veterans Affairs"
+    ],
+    [
+     "Sous-agence",
+     "Department of Veterans Affairs"
+    ],
+    [
+     "Sommes engagées",
+     "1,12 G$"
+    ],
+    [
+     "Signé le",
+     "2026-10-01"
+    ],
+    [
+     "Type",
+     "commande dans un contrat-cadre"
+    ],
+    [
+     "Description",
+     "EXPRESS REPORT: PHARMACEUTICAL PRIME VENDOR (PPV) FY2027"
+    ],
+    [
+     "Numéro",
+     "36C24027K1001"
+    ]
+   ],
+   "fournisseur": "MCKESSON CORPORATION",
+   "id": "CONT_AWD_36C24027K1001_3600_36W79720D0001_3600",
+   "modifie_le": "2026-12-03 14:37:27",
+   "montant": 1120588440.97,
+   "numero": "36C24027K1001",
+   "plafond": 1120588440.97,
+   "signe_le": "2026-10-01",
+   "societe_mere": "MCKESSON CORPORATION",
+   "sous_agence": "Department of Veterans Affairs",
+   "type": "DELIVERY ORDER",
+   "uei": "S1RUKWWRYFL6"
+  },
+  "direction": 0,
+  "entities": [
+   "MCKESSON CORPORATION",
+   "Department of Veterans Affairs"
+  ],
+  "id": "usaspending:CONT_AWD_36C24027K1001_3600_36W79720D0001_3600",
+  "kind": "contrat_federal_us",
+  "notes": [
+   "Date de publication : le jour où Radar a vu le contrat pour la 1re fois (USAspending ne date pas la mise en ligne).",
+   "Montant : les sommes engagées (« obligations ») à la lecture ; le plafond, si toutes les options sont levées, est dans les détails."
+  ],
+  "occurred_on": "2026-10-01",
+  "official_id": "CONT_AWD_36C24027K1001_3600_36W79720D0001_3600",
+  "official_url": "https://www.usaspending.gov/award/CONT_AWD_36C24027K1001_3600_36W79720D0001_3600",
+  "parser_version": "usaspending-1",
+  "published_on": "2026-12-08",
+  "sha256": "744a68bdb3fe2e68944baf821a285ca622822020b0e0e6914251b5b107fbd20b",
+  "source": "usaspending",
+  "tickers": [
+   "MCK"
+  ],
+  "title": "Contrat fédéral américain de 1,12 G$ : MCKESSON CORPORATION (Anciens combattants)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "etape_datee": true,
+   "lien_legisinfo": true,
+   "projet_du_gouvernement": true,
+   "sanction_confirmee": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-08T05:26:47+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "champ": "PassedHouseSecondReadingDateTime",
+   "cle": "chambre-2",
+   "date_officielle": "2026-12-07T10:25:00-05:00",
+   "details": [
+    [
+     "Projet de loi",
+     "C-43"
+    ],
+    [
+     "Titre",
+     "Loi portant exécution de certaines dispositions du budget déposé au Parlement le 5 novembre 2026"
+    ],
+    [
+     "Étape",
+     "adopté en deuxième lecture à la Chambre des communes"
+    ],
+    [
+     "Où il en est",
+     "À l'examen en comité à la Chambre des communes"
+    ]
+   ],
+   "etape": "adopté en deuxième lecture à la Chambre des communes",
+   "numero": "C-43",
+   "sanction": false,
+   "session": "45-1",
+   "statut": "À l'examen en comité à la Chambre des communes",
+   "titre": "Loi no 1 d'exécution du budget de 2026",
+   "titre_long": "Loi portant exécution de certaines dispositions du budget déposé au Parlement le 5 novembre 2026",
+   "type": "Projet de loi émanant du gouvernement (Cdc)",
+   "type_en": "House Government Bill"
+  },
+  "direction": 0,
+  "entities": [
+   "Parlement du Canada"
+  ],
+  "id": "legisinfo:45-1:C-43:chambre-2",
+  "kind": "etape_projet_de_loi",
+  "notes": [],
+  "occurred_on": "2026-12-07",
+  "official_id": "45-1:C-43:chambre-2",
+  "official_url": "https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-43",
+  "parser_version": "legisinfo-1",
+  "published_on": "2026-12-07",
+  "sha256": "8b1cfa062c7a896ee01cbf6d93e779a3c981f5b0553712c325ce94e0aec32834",
+  "source": "legisinfo",
+  "tickers": [],
+  "title": "Projet de loi C-43 (Loi no 1 d'exécution du budget de 2026) : adopté en deuxième lecture à la Chambre des communes"
+ },
+ {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -49552,51 +49718,6 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_identique_au_fil": true,
-   "lien_ministere_coherent": true,
-   "ministere_reconnu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "type_communique": true
-  },
-  "collected_at": "2026-11-13T18:30:05+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "id_fil": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/11/la-ministre-joly-presente-les-investissements-du-gouvernement-du-canada-prevus-dans-le-budget-de-2026--maitres-chez-nous-pour-soutenir-les-industries.html",
-   "ministere": "Innovation, Sciences et Développement économique Canada",
-   "mis_a_jour": "2026-11-13T10:30:13-05:00",
-   "resume": "Dans un contexte mondial en mutation, marqué par les rivalités géopolitiques, le protectionnisme et l’évolution rapide des technologies, le Canada se démarque par ses atouts.",
-   "type": "communiqués de presse"
-  },
-  "direction": 0,
-  "entities": [
-   "Innovation, Sciences et Développement économique Canada"
-  ],
-  "id": "nouvelles_eco_ca:innovation-sciences-developpement-economique/nouvelles/2026/11/la-ministre-joly-presente-les-investissements-du-gouvernement-du-canada-prevus-dans-le-budget-de-2026--maitres-chez-nous-pour-soutenir-les-industries.html",
-  "kind": "nouvelle_officielle",
-  "notes": [],
-  "occurred_on": "2026-11-13",
-  "official_id": "innovation-sciences-developpement-economique/nouvelles/2026/11/la-ministre-joly-presente-les-investissements-du-gouvernement-du-canada-prevus-dans-le-budget-de-2026--maitres-chez-nous-pour-soutenir-les-industries.html",
-  "official_url": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/11/la-ministre-joly-presente-les-investissements-du-gouvernement-du-canada-prevus-dans-le-budget-de-2026--maitres-chez-nous-pour-soutenir-les-industries.html",
-  "parser_version": "canada-1",
-  "published_on": "2026-11-13",
-  "sha256": "8553a7a3c42a2cecc471f8760bdcb955fa36c51a97d7e8df1ed89e9a10e27ab4",
-  "source": "nouvelles_eco_ca",
-  "tickers": [],
-  "title": "La ministre Joly présente les investissements du gouvernement du Canada prévus dans le budget de 2026 : Maîtres chez nous pour soutenir les industries"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
   "category": "gouvernement",
   "checks": {
    "champs_requis": true,
@@ -54307,57 +54428,6 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Document présidentiel : Wind Turbines, Parts, and Components, Imports Into U.S.; Adjustment (Proc. 11074)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-10-27T16:26:32+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Foreign Assets Control Office"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-21944",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-10-28",
-   "sorte": "sanctions",
-   "sous_type": null,
-   "titre_officiel": "Sanctions Action",
-   "type": "Notice"
-  },
-  "direction": 0,
-  "entities": [
-   "Foreign Assets Control Office"
-  ],
-  "id": "registre_federal:2026-21944",
-  "kind": "sanctions",
-  "notes": [],
-  "occurred_on": "2026-10-27",
-  "official_id": "2026-21944",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-21944/sanctions-action",
-  "parser_version": "registre-4",
-  "published_on": "2026-10-27",
-  "sha256": "cb073442db58b3eaafd8d41160f1558593938ae6fc8c5a1a24ce40a26557f750",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
  },
  {
   "amount_max": null,
