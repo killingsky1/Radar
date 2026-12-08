@@ -9,6 +9,103 @@
    "dates_coherentes": true,
    "domaine_officiel": true,
    "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-08T22:19:30+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/bureau-concurrence/nouvelles/2026/12/le-bureau-de-la-concurrence-avertit-spring-financial-au-sujet-de-pratiques-commerciales-potentiellement-trompeuses.html",
+   "ministere": "Bureau de la concurrence Canada",
+   "mis_a_jour": "2026-12-08T13:07:41-05:00",
+   "resume": "Le Bureau de la concurrence a effectué une visite sans préavis au siège social de Spring Financial Inc. à Vancouver afin de signaler ses préoccupations concernant des pratiques commerciales potentiellement trompeuses et d’encourager l’entreprise à revoir ses activités de commercialisation et à s’assurer de respecter la Loi sur la concurrence.",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Bureau de la concurrence Canada"
+  ],
+  "id": "nouvelles_eco_ca:bureau-concurrence/nouvelles/2026/12/le-bureau-de-la-concurrence-avertit-spring-financial-au-sujet-de-pratiques-commerciales-potentiellement-trompeuses.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-08",
+  "official_id": "bureau-concurrence/nouvelles/2026/12/le-bureau-de-la-concurrence-avertit-spring-financial-au-sujet-de-pratiques-commerciales-potentiellement-trompeuses.html",
+  "official_url": "https://www.canada.ca/fr/bureau-concurrence/nouvelles/2026/12/le-bureau-de-la-concurrence-avertit-spring-financial-au-sujet-de-pratiques-commerciales-potentiellement-trompeuses.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-08",
+  "sha256": "034378e154ffade84c40099c8787e798cec1bd191ea53784b622b8b8517a0443",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Le Bureau de la concurrence avertit Spring Financial au sujet de pratiques commerciales potentiellement trompeuses"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "action_officielle": true,
+   "champs_requis": true,
+   "date_de_l_adresse_concorde": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "liste_sdn_lue": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "titre_et_liste_concordent": true
+  },
+  "collected_at": "2026-12-08T22:19:13+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "ajouts": {
+    "entités": 21,
+    "navires": 2,
+    "personnes": 11
+   },
+   "communiques": [
+    "Operation Economic Outcast Targets Major Oil Network"
+   ],
+   "retraits": 3,
+   "titre_officiel": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals"
+  },
+  "direction": 0,
+  "entities": [],
+  "id": "sanctions_us:20261208",
+  "kind": "sanctions",
+  "notes": [
+   "Communiqué du Trésor : Operation Economic Outcast Targets Major Oil Network",
+   "Ajoutés à la liste des sanctions (SDN) : 11 personnes, 21 entités, 2 navires.",
+   "Retirés de la liste : 3 fiches."
+  ],
+  "occurred_on": "2026-12-08",
+  "official_id": "20261208",
+  "official_url": "https://ofac.treasury.gov/recent-actions/20261208",
+  "parser_version": "ofac-1",
+  "published_on": "2026-12-08",
+  "sha256": "bf79862208b44cb3428fd73f370eb2b1e0ea360d22221e7e62493a1b3d48a69e",
+  "source": "sanctions_us",
+  "tickers": [],
+  "title": "Sanctions américaines (OFAC) : Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
    "indicateur_de_la_liste_officielle": true,
    "lien_du_quotidien": true,
    "resume_lu": true,
@@ -190,55 +287,6 @@
   "title": "Le ministre de la Défense nationale présente une feuille de route stratégique axée sur les investissements dans les infrastructures de défense du Nord canadien"
  },
  {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "action_officielle": true,
-   "champs_requis": true,
-   "date_de_l_adresse_concorde": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "liste_sdn_lue": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "titre_et_liste_concordent": true
-  },
-  "collected_at": "2026-12-08T14:34:50+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "ajouts": {
-    "entités": 21,
-    "navires": 2,
-    "personnes": 11
-   },
-   "communiques": [],
-   "retraits": 3,
-   "titre_officiel": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals"
-  },
-  "direction": 0,
-  "entities": [],
-  "id": "sanctions_us:20261208",
-  "kind": "sanctions",
-  "notes": [
-   "Ajoutés à la liste des sanctions (SDN) : 11 personnes, 21 entités, 2 navires.",
-   "Retirés de la liste : 3 fiches."
-  ],
-  "occurred_on": "2026-12-08",
-  "official_id": "20261208",
-  "official_url": "https://ofac.treasury.gov/recent-actions/20261208",
-  "parser_version": "ofac-1",
-  "published_on": "2026-12-08",
-  "sha256": "bf79862208b44cb3428fd73f370eb2b1e0ea360d22221e7e62493a1b3d48a69e",
-  "source": "sanctions_us",
-  "tickers": [],
-  "title": "Sanctions américaines (OFAC) : Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals"
- },
- {
   "amount_max": 1120588440.97,
   "amount_min": 1120588440.97,
   "badge": "officiel",
@@ -333,6 +381,282 @@
    "MCK"
   ],
   "title": "Contrat fédéral américain de 1,12 G$ : MCKESSON CORPORATION (Anciens combattants)"
+ },
+ {
+  "amount_max": 50000.0,
+  "amount_min": 15001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-08T22:19:28+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WV01",
+   "elu": "Carol Devine Miller",
+   "lecture_complete": true,
+   "nom_sec": "S&P Global Inc.",
+   "rapport": "20037987",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "S&P Global Inc. Common Stock (SPGI) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-02",
+     "description": null,
+     "montant": "$15,001 - $50,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Carol Devine Miller",
+   "S&P Global Inc."
+  ],
+  "id": "chambre_ptr:20037987:SPGI:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-02",
+  "official_id": "20037987:SPGI:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-07",
+  "sha256": "943d90e1a1e9e3cb4838cdec663fa5f4e0cf2c2b47bb6ad146c21f1148ef29bc",
+  "source": "chambre_ptr",
+  "tickers": [
+   "SPGI"
+  ],
+  "title": "Carol Devine Miller (Chambre, WV01) achète SPGI — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-08T22:19:28+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WV01",
+   "elu": "Carol Devine Miller",
+   "lecture_complete": true,
+   "nom_sec": "EOG RESOURCES INC",
+   "rapport": "20037987",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "EOG Resources, Inc. Common Stock (EOG) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-02",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Carol Devine Miller",
+   "EOG RESOURCES INC"
+  ],
+  "id": "chambre_ptr:20037987:EOG:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-02",
+  "official_id": "20037987:EOG:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-07",
+  "sha256": "943d90e1a1e9e3cb4838cdec663fa5f4e0cf2c2b47bb6ad146c21f1148ef29bc",
+  "source": "chambre_ptr",
+  "tickers": [
+   "EOG"
+  ],
+  "title": "Carol Devine Miller (Chambre, WV01) vend EOG — conjoint·e"
+ },
+ {
+  "amount_max": 50000.0,
+  "amount_min": 15001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-08T22:19:28+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WV01",
+   "elu": "Carol Devine Miller",
+   "lecture_complete": true,
+   "nom_sec": "CHEVRON CORP",
+   "rapport": "20037987",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Chevron Corporation Common Stock (CVX) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-02",
+     "description": null,
+     "montant": "$15,001 - $50,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Carol Devine Miller",
+   "CHEVRON CORP"
+  ],
+  "id": "chambre_ptr:20037987:CVX:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-02",
+  "official_id": "20037987:CVX:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-07",
+  "sha256": "943d90e1a1e9e3cb4838cdec663fa5f4e0cf2c2b47bb6ad146c21f1148ef29bc",
+  "source": "chambre_ptr",
+  "tickers": [
+   "CVX"
+  ],
+  "title": "Carol Devine Miller (Chambre, WV01) vend CVX — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-08T22:19:28+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "NY10",
+   "elu": "Daniel Goldman",
+   "lecture_complete": true,
+   "nom_sec": "Taboola.com Ltd.",
+   "rapport": "20037942",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Taboola.com Ltd. - Ordinary Shares (TBLA) [ST]",
+     "avis": "2026-12-02",
+     "date": "2026-11-16",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Daniel Goldman",
+   "Taboola.com Ltd."
+  ],
+  "id": "chambre_ptr:20037942:TBLA:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-16",
+  "official_id": "20037942:TBLA:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-07",
+  "sha256": "7958e91dc0063e359ab9f67775bda071f9f37deb673e4d66d6ba8b0a9781625b",
+  "source": "chambre_ptr",
+  "tickers": [
+   "TBLA"
+  ],
+  "title": "Daniel Goldman (Chambre, NY10) vend TBLA"
  },
  {
   "amount_max": null,
@@ -15315,6 +15639,65 @@
   "source": "cftc_cot",
   "tickers": [],
   "title": "Obligations américaines 10 ans : les gros spéculateurs sont vendeurs nets de 880 046 contrats (+216 536 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "approbation_originale": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lettre_officielle": true,
+   "nouvelle_molecule": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-08T22:19:11+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "application": "NDA219758",
+   "classe": "TYPE 1",
+   "compagnie": "Deciphera Pharmaceuticals, LLC",
+   "date": "20261203",
+   "fabricant": "Deciphera Pharmaceuticals, LLC",
+   "ingredients": [
+    "TIRABRUTINIB"
+   ],
+   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219758Orig1s000ltr.pdf",
+   "marques": [
+    "VELEXBRU"
+   ],
+   "numero_soumission": "1",
+   "orphelin": true,
+   "priorite": "STANDARD",
+   "sponsor": "DECIPHERA PHARMS",
+   "statut": "AP",
+   "type_soumission": "ORIG"
+  },
+  "direction": 1,
+  "entities": [
+   "Deciphera Pharmaceuticals, LLC"
+  ],
+  "id": "fda:NDA219758-ORIG-1",
+  "kind": "approbation_fda",
+  "notes": [
+   "Médicament orphelin : maladie rare."
+  ],
+  "occurred_on": "2026-12-03",
+  "official_id": "NDA219758-ORIG-1",
+  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758",
+  "parser_version": "fda-1",
+  "published_on": "2026-12-03",
+  "sha256": "2a9ceaf055e8f41a885ca2c4e99a35c8396e55268246d1d8de378f756d7c5a78",
+  "source": "fda",
+  "tickers": [],
+  "title": "FDA : nouveau médicament approuvé, VELEXBRU (tirabrutinib), de Deciphera Pharmaceuticals, LLC"
  },
  {
   "amount_max": null,
@@ -43052,318 +43435,6 @@
   "title": "Harriet Hageman (Chambre, WY00) vend LMT — conjoint·e"
  },
  {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "ELI LILLY & Co",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Eli Lilly and Company Common Stock (LLY) [ST]",
-     "avis": "2026-10-14",
-     "date": "2026-10-14",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "ELI LILLY & Co"
-  ],
-  "id": "chambre_ptr:20035776:LLY:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-14",
-  "official_id": "20035776:LLY:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "LLY"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend LLY — conjoint·e"
- },
- {
-  "amount_max": 30000.0,
-  "amount_min": 2002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "COCA COLA CO",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Coca-Cola Company (KO) [ST]",
-     "avis": "2026-10-14",
-     "date": "2026-10-14",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    },
-    {
-     "actif": "Coca-Cola Company (KO) [ST]",
-     "avis": "2026-03-31",
-     "date": "2026-03-31",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "COCA COLA CO"
-  ],
-  "id": "chambre_ptr:20035776:KO:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-03-31",
-  "official_id": "20035776:KO:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "KO"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend KO (2 transactions) — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "KLA CORP",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "KLA Corporation - Common Stock (KLAC) [ST]",
-     "avis": "2026-04-21",
-     "date": "2026-04-21",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "KLA CORP"
-  ],
-  "id": "chambre_ptr:20035776:KLAC:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-21",
-  "official_id": "20035776:KLAC:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "KLAC"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète KLAC — conjoint·e"
- },
- {
-  "amount_max": 45000.0,
-  "amount_min": 3003.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "JPMORGAN CHASE & CO",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
-     "avis": "2026-08-27",
-     "date": "2026-08-27",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    },
-    {
-     "actif": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
-     "avis": "2026-08-26",
-     "date": "2026-08-26",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    },
-    {
-     "actif": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
-     "avis": "2026-08-26",
-     "date": "2026-08-26",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "JPMORGAN CHASE & CO"
-  ],
-  "id": "chambre_ptr:20035776:JPM:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-08-26",
-  "official_id": "20035776:JPM:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "JPM"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend JPM (3 transactions) — conjoint·e"
- },
- {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -49777,51 +49848,6 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_identique_au_fil": true,
-   "lien_ministere_coherent": true,
-   "ministere_reconnu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "type_communique": true
-  },
-  "collected_at": "2026-11-13T18:30:05+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "id_fil": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/11/le-secretaire-detat-long-souligne-la-reforme-fiscale-generationnelle-et-la-suite-dautres-mesures-pour-les-petites-entreprises-annoncees-dans-le-bud.html",
-   "ministere": "Ministère des Finances Canada",
-   "mis_a_jour": "2026-11-13T12:56:27-05:00",
-   "resume": "Aujourd’hui, l’honorable Wayne Long, secrétaire d’État (Agence du revenu du Canada et Institutions financières), a rencontré des représentants de Downtown Winery à Toronto pour souligner la réforme fiscale générationnelle et la suite d’autres mesures pour les petites entreprises annoncées dans le Budget de 2026 - Maîtres chez nous.",
-   "type": "communiqués de presse"
-  },
-  "direction": 0,
-  "entities": [
-   "Ministère des Finances Canada"
-  ],
-  "id": "nouvelles_eco_ca:ministere-finances/nouvelles/2026/11/le-secretaire-detat-long-souligne-la-reforme-fiscale-generationnelle-et-la-suite-dautres-mesures-pour-les-petites-entreprises-annoncees-dans-le-bud.html",
-  "kind": "nouvelle_officielle",
-  "notes": [],
-  "occurred_on": "2026-11-13",
-  "official_id": "ministere-finances/nouvelles/2026/11/le-secretaire-detat-long-souligne-la-reforme-fiscale-generationnelle-et-la-suite-dautres-mesures-pour-les-petites-entreprises-annoncees-dans-le-bud.html",
-  "official_url": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/11/le-secretaire-detat-long-souligne-la-reforme-fiscale-generationnelle-et-la-suite-dautres-mesures-pour-les-petites-entreprises-annoncees-dans-le-bud.html",
-  "parser_version": "canada-1",
-  "published_on": "2026-11-13",
-  "sha256": "34c2f09bd14af5876181cedae08f6a1247a9fdc15488f251d50d77d85c67da26",
-  "source": "nouvelles_eco_ca",
-  "tickers": [],
-  "title": "Le secrétaire d’État Long souligne la réforme fiscale générationnelle et la suite d’autres mesures pour les petites entreprises annoncées dans le Budget de 2026 - Maîtres chez nous"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
   "category": "gouvernement",
   "checks": {
    "champs_requis": true,
@@ -54430,57 +54456,6 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Document présidentiel : Housing Costs; Efforts To Decrease (EO 14438)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-10-27T16:26:34+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Executive Office of the President"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-22050",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-10-28",
-   "sorte": "presidentiel",
-   "sous_type": null,
-   "titre_officiel": "Special Observances: National Seafood Month (Proc. 11075)",
-   "type": "Presidential Document"
-  },
-  "direction": 0,
-  "entities": [
-   "Executive Office of the President"
-  ],
-  "id": "registre_federal:2026-22050",
-  "kind": "presidentiel",
-  "notes": [],
-  "occurred_on": "2026-10-27",
-  "official_id": "2026-22050",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-22050/special-observances-national-seafood-month-proc-11075",
-  "parser_version": "registre-4",
-  "published_on": "2026-10-27",
-  "sha256": "1282be0d98396c68ed6df92f48914e8b8147c0567c4cc5bd0aeeeb1e2055e7da",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Document présidentiel : Special Observances: National Seafood Month (Proc. 11075)"
  },
  {
   "amount_max": null,
