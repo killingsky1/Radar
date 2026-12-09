@@ -3,6 +3,1312 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "action_officielle": true,
+   "champs_requis": true,
+   "date_de_l_adresse_concorde": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "liste_sdn_lue": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "titre_et_liste_concordent": true
+  },
+  "collected_at": "2026-12-09T16:54:49+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "ajouts": {
+    "entités": 10,
+    "personnes": 23
+   },
+   "communiques": [
+    "CHART - CJNG Influence Across Jalisco and Nayarit - December 2026",
+    "CHART - CJNG Timeshare Fraud Network - December 2026",
+    "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network"
+   ],
+   "retraits": 0,
+   "titre_officiel": "Counter Terrorism and Counter Narcotics Designations"
+  },
+  "direction": 0,
+  "entities": [],
+  "id": "sanctions_us:20261209",
+  "kind": "sanctions",
+  "notes": [
+   "Communiqué du Trésor : CHART - CJNG Influence Across Jalisco and Nayarit - December 2026",
+   "Communiqué du Trésor : CHART - CJNG Timeshare Fraud Network - December 2026",
+   "Ajoutés à la liste des sanctions (SDN) : 23 personnes, 10 entités."
+  ],
+  "occurred_on": "2026-12-09",
+  "official_id": "20261209",
+  "official_url": "https://ofac.treasury.gov/recent-actions/20261209",
+  "parser_version": "ofac-1",
+  "published_on": "2026-12-09",
+  "sha256": "9aa894195ec36f22727c565608907b5a980507425c5d9972d9d09928013d88cc",
+  "source": "sanctions_us",
+  "tickers": [],
+  "title": "Sanctions américaines (OFAC) : Counter Terrorism and Counter Narcotics Designations"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "VA05",
+   "elu": "John J Mr McGuire",
+   "lecture_complete": true,
+   "nom_sec": "NVIDIA CORP",
+   "rapport": "20037974",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+     "avis": "2026-12-04",
+     "date": "2026-11-12",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "John J Mr McGuire",
+   "NVIDIA CORP"
+  ],
+  "id": "chambre_ptr:20037974:NVDA:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-12",
+  "official_id": "20037974:NVDA:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "c43a3d97948051c5c1b629a7a202154d7a344d5cffa0792ecebb3b8d86e6e636",
+  "source": "chambre_ptr",
+  "tickers": [
+   "NVDA"
+  ],
+  "title": "John J Mr McGuire (Chambre, VA05) vend NVDA — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "VA05",
+   "elu": "John J Mr McGuire",
+   "lecture_complete": true,
+   "nom_sec": "MICRON TECHNOLOGY INC",
+   "rapport": "20037974",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Micron Technology, Inc. - Common Stock (MU) [ST]",
+     "avis": "2026-12-04",
+     "date": "2026-11-12",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "John J Mr McGuire",
+   "MICRON TECHNOLOGY INC"
+  ],
+  "id": "chambre_ptr:20037974:MU:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-12",
+  "official_id": "20037974:MU:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "c43a3d97948051c5c1b629a7a202154d7a344d5cffa0792ecebb3b8d86e6e636",
+  "source": "chambre_ptr",
+  "tickers": [
+   "MU"
+  ],
+  "title": "John J Mr McGuire (Chambre, VA05) achète MU — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "VA05",
+   "elu": "John J Mr McGuire",
+   "lecture_complete": true,
+   "nom_sec": "MICROSOFT CORP",
+   "rapport": "20037974",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+     "avis": "2026-12-04",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "John J Mr McGuire",
+   "MICROSOFT CORP"
+  ],
+  "id": "chambre_ptr:20037974:MSFT:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-20",
+  "official_id": "20037974:MSFT:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "c43a3d97948051c5c1b629a7a202154d7a344d5cffa0792ecebb3b8d86e6e636",
+  "source": "chambre_ptr",
+  "tickers": [
+   "MSFT"
+  ],
+  "title": "John J Mr McGuire (Chambre, VA05) achète MSFT — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "VA05",
+   "elu": "John J Mr McGuire",
+   "lecture_complete": true,
+   "nom_sec": "Broadcom Inc.",
+   "rapport": "20037974",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Broadcom Inc. - Common Stock (AVGO) [ST]",
+     "avis": "2026-12-04",
+     "date": "2026-11-12",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "John J Mr McGuire",
+   "Broadcom Inc."
+  ],
+  "id": "chambre_ptr:20037974:AVGO:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-12",
+  "official_id": "20037974:AVGO:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "c43a3d97948051c5c1b629a7a202154d7a344d5cffa0792ecebb3b8d86e6e636",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AVGO"
+  ],
+  "title": "John J Mr McGuire (Chambre, VA05) achète AVGO — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "VA05",
+   "elu": "John J Mr McGuire",
+   "lecture_complete": true,
+   "nom_sec": "AMAZON COM INC",
+   "rapport": "20037974",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+     "avis": "2026-12-04",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "John J Mr McGuire",
+   "AMAZON COM INC"
+  ],
+  "id": "chambre_ptr:20037974:AMZN:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-20",
+  "official_id": "20037974:AMZN:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "c43a3d97948051c5c1b629a7a202154d7a344d5cffa0792ecebb3b8d86e6e636",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AMZN"
+  ],
+  "title": "John J Mr McGuire (Chambre, VA05) achète AMZN — conjoint·e"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "PFIZER INC",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Pfizer, Inc. Common Stock (PFE) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Pfizer, Inc. Common Stock (PFE) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "PFIZER INC"
+  ],
+  "id": "chambre_ptr:20037940:PFE:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-05",
+  "official_id": "20037940:PFE:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "PFE"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) achète PFE (2 transactions)"
+ },
+ {
+  "amount_max": 45000.0,
+  "amount_min": 3003.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "NVIDIA CORP",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-10",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-10",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-30",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "NVIDIA CORP"
+  ],
+  "id": "chambre_ptr:20037940:NVDA:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-10",
+  "official_id": "20037940:NVDA:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "NVDA"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) achète NVDA (3 transactions)"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "MICROSOFT CORP",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "MICROSOFT CORP"
+  ],
+  "id": "chambre_ptr:20037940:MSFT:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-05",
+  "official_id": "20037940:MSFT:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "MSFT"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) achète MSFT"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "Marvell Technology, Inc.",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Marvell Technology, Inc. - Common Stock (MRVL) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "Marvell Technology, Inc."
+  ],
+  "id": "chambre_ptr:20037940:MRVL:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-11",
+  "official_id": "20037940:MRVL:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "MRVL"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) achète MRVL"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "3M CO",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "3M Company Common Stock (MMM) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "3M Company Common Stock (MMM) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "3M CO"
+  ],
+  "id": "chambre_ptr:20037940:MMM:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-05",
+  "official_id": "20037940:MMM:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "MMM"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) achète MMM (2 transactions)"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "Meta Platforms, Inc.",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Meta Platforms, Inc. - Class A Common Stock (META) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Meta Platforms, Inc. - Class A Common Stock (META) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-30",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "Meta Platforms, Inc."
+  ],
+  "id": "chambre_ptr:20037940:META:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-05",
+  "official_id": "20037940:META:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "META"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) achète META (2 transactions)"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "W.W. GRAINGER, INC.",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "W.W. Grainger, Inc. Common Stock (GWW) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "W.W. GRAINGER, INC."
+  ],
+  "id": "chambre_ptr:20037940:GWW:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-05",
+  "official_id": "20037940:GWW:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "GWW"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) achète GWW"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "CORNING INC /NY",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Corning Incorporated Common Stock (GLW) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-30",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "CORNING INC /NY"
+  ],
+  "id": "chambre_ptr:20037940:GLW:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-30",
+  "official_id": "20037940:GLW:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "GLW"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) vend GLW"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "GE HealthCare Technologies Inc.",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "GE HealthCare Technologies Inc. - Common Stock (GEHC) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "GE HealthCare Technologies Inc. - Common Stock (GEHC) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "GE HealthCare Technologies Inc."
+  ],
+  "id": "chambre_ptr:20037940:GEHC:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-05",
+  "official_id": "20037940:GEHC:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "GEHC"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) achète GEHC (2 transactions)"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "Brookfield Renewable Partners L.P.",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Brookfield Renewable Partners L.P. Limited Partnership Units (BEP) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-30",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "Brookfield Renewable Partners L.P."
+  ],
+  "id": "chambre_ptr:20037940:BEP:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-30",
+  "official_id": "20037940:BEP:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "BEP"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) achète BEP"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "AMAZON COM INC",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "AMAZON COM INC"
+  ],
+  "id": "chambre_ptr:20037940:AMZN:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-05",
+  "official_id": "20037940:AMZN:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AMZN"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) achète AMZN (2 transactions)"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-09T16:55:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL27",
+   "elu": "Maria Elvira Salazar",
+   "lecture_complete": true,
+   "nom_sec": "Apple Inc.",
+   "rapport": "20037940",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Apple Inc. - Common Stock (AAPL) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Apple Inc. - Common Stock (AAPL) [ST]",
+     "avis": "2026-12-01",
+     "date": "2026-11-05",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Maria Elvira Salazar",
+   "Apple Inc."
+  ],
+  "id": "chambre_ptr:20037940:AAPL:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-05",
+  "official_id": "20037940:AAPL:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-08",
+  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AAPL"
+  ],
+  "title": "Maria Elvira Salazar (Chambre, FL27) achète AAPL (2 transactions)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
   "category": "canada",
   "checks": {
    "champs_requis": true,
@@ -42442,1279 +43748,6 @@
   "title": "Harriet Hageman (Chambre, WY00) vend NVDA — conjoint·e"
  },
  {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "NVIDIA CORP",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
-     "avis": "2026-04-29",
-     "date": "2026-04-29",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "NVIDIA CORP"
-  ],
-  "id": "chambre_ptr:20035776:NVDA:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-29",
-  "official_id": "20035776:NVDA:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "NVDA"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète NVDA — conjoint·e"
- },
- {
-  "amount_max": 30000.0,
-  "amount_min": 2002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "ServiceNow, Inc.",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "ServiceNow, Inc. Common Stock (NOW) [ST]",
-     "avis": "2026-04-21",
-     "date": "2026-04-21",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    },
-    {
-     "actif": "ServiceNow, Inc. Common Stock (NOW) [ST]",
-     "avis": "2026-01-14",
-     "date": "2026-01-14",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "ServiceNow, Inc."
-  ],
-  "id": "chambre_ptr:20035776:NOW:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-01-14",
-  "official_id": "20035776:NOW:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "NOW"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend NOW (2 transactions) — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "ServiceNow, Inc.",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "ServiceNow, Inc. Common Stock (NOW) [ST]",
-     "avis": "2026-10-20",
-     "date": "2026-10-20",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "ServiceNow, Inc."
-  ],
-  "id": "chambre_ptr:20035776:NOW:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-10-20",
-  "official_id": "20035776:NOW:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "NOW"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète NOW — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "NIKE, Inc.",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Nike, Inc. Common Stock (NKE) [ST]",
-     "avis": "2026-03-31",
-     "date": "2026-03-31",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "NIKE, Inc."
-  ],
-  "id": "chambre_ptr:20035776:NKE:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-03-31",
-  "official_id": "20035776:NKE:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "NKE"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend NKE — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "NIKE, Inc.",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Nike, Inc. Common Stock (NKE) [ST]",
-     "avis": "2026-04-29",
-     "date": "2026-04-29",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "NIKE, Inc."
-  ],
-  "id": "chambre_ptr:20035776:NKE:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-29",
-  "official_id": "20035776:NKE:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "NKE"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète NKE — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "MICRON TECHNOLOGY INC",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Micron Technology, Inc. - Common Stock (MU) [ST]",
-     "avis": "2026-07-02",
-     "date": "2026-07-02",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "MICRON TECHNOLOGY INC"
-  ],
-  "id": "chambre_ptr:20035776:MU:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-07-02",
-  "official_id": "20035776:MU:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MU"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète MU — conjoint·e"
- },
- {
-  "amount_max": 30000.0,
-  "amount_min": 2002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "MICROSOFT CORP",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Microsoft Corporation - Common Stock (MSFT) [ST]",
-     "avis": "2026-07-02",
-     "date": "2026-07-02",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    },
-    {
-     "actif": "Microsoft Corporation - Common Stock (MSFT) [ST]",
-     "avis": "2026-10-14",
-     "date": "2026-10-14",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "MICROSOFT CORP"
-  ],
-  "id": "chambre_ptr:20035776:MSFT:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-07-02",
-  "official_id": "20035776:MSFT:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MSFT"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend MSFT (2 transactions) — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "MICROSOFT CORP",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Microsoft Corporation - Common Stock (MSFT) [ST]",
-     "avis": "2026-04-29",
-     "date": "2026-04-29",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "MICROSOFT CORP"
-  ],
-  "id": "chambre_ptr:20035776:MSFT:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-29",
-  "official_id": "20035776:MSFT:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MSFT"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète MSFT — conjoint·e"
- },
- {
-  "amount_max": 45000.0,
-  "amount_min": 3003.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "MORGAN STANLEY",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Morgan Stanley Common Stock (MS) [ST]",
-     "avis": "2026-01-21",
-     "date": "2026-01-21",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    },
-    {
-     "actif": "Morgan Stanley Common Stock (MS) [ST]",
-     "avis": "2026-01-21",
-     "date": "2026-01-21",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    },
-    {
-     "actif": "Morgan Stanley Common Stock (MS) [ST]",
-     "avis": "2026-01-22",
-     "date": "2026-01-22",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "MORGAN STANLEY"
-  ],
-  "id": "chambre_ptr:20035776:MS:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-01-21",
-  "official_id": "20035776:MS:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MS"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend MS (3 transactions) — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "Marvell Technology, Inc.",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Marvell Technology, Inc. - Common Stock (MRVL) [ST]",
-     "avis": "2026-09-16",
-     "date": "2026-09-16",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "Marvell Technology, Inc."
-  ],
-  "id": "chambre_ptr:20035776:MRVL:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-09-16",
-  "official_id": "20035776:MRVL:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MRVL"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète MRVL — conjoint·e"
- },
- {
-  "amount_max": 30000.0,
-  "amount_min": 2002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "Merck & Co., Inc.",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Merck & Company, Inc. Common Stock (MRK) [ST]",
-     "avis": "2026-04-29",
-     "date": "2026-04-29",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    },
-    {
-     "actif": "Merck & Company, Inc. Common Stock (MRK) [ST]",
-     "avis": "2026-10-14",
-     "date": "2026-10-14",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "Merck & Co., Inc."
-  ],
-  "id": "chambre_ptr:20035776:MRK:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-29",
-  "official_id": "20035776:MRK:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MRK"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend MRK (2 transactions) — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "Medtronic plc",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Medtronic plc. Ordinary Shares (MDT) [ST]",
-     "avis": "2026-04-29",
-     "date": "2026-04-29",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "Medtronic plc"
-  ],
-  "id": "chambre_ptr:20035776:MDT:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-29",
-  "official_id": "20035776:MDT:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MDT"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend MDT — conjoint·e"
- },
- {
-  "amount_max": 45000.0,
-  "amount_min": 3003.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "MCDONALDS CORP",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "McDonald's Corporation Common Stock (MCD) [ST]",
-     "avis": "2026-08-27",
-     "date": "2026-08-27",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "McDonald's Corporation Common Stock (MCD) [ST]",
-     "avis": "2026-08-27",
-     "date": "2026-08-27",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "McDonald's Corporation Common Stock (MCD) [ST]",
-     "avis": "2026-08-26",
-     "date": "2026-08-26",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "MCDONALDS CORP"
-  ],
-  "id": "chambre_ptr:20035776:MCD:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-08-26",
-  "official_id": "20035776:MCD:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MCD"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète MCD (3 transactions) — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "LyondellBasell Industries N.V.",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "LyondellBasell Industries NV Ordinary Shares Class A (LYB) [ST]",
-     "avis": "2026-10-14",
-     "date": "2026-10-14",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "LyondellBasell Industries N.V."
-  ],
-  "id": "chambre_ptr:20035776:LYB:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-14",
-  "official_id": "20035776:LYB:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "LYB"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend LYB — conjoint·e"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "LyondellBasell Industries N.V.",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "LyondellBasell Industries NV Ordinary Shares Class A (LYB) [ST]",
-     "avis": "2026-04-29",
-     "date": "2026-04-29",
-     "description": "Independent professionally",
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "LyondellBasell Industries N.V."
-  ],
-  "id": "chambre_ptr:20035776:LYB:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-29",
-  "official_id": "20035776:LYB:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "LYB"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète LYB — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "LOWES COMPANIES INC",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Lowe's Companies, Inc. Common Stock (LOW) [ST]",
-     "avis": "2026-04-29",
-     "date": "2026-04-29",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "LOWES COMPANIES INC"
-  ],
-  "id": "chambre_ptr:20035776:LOW:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-29",
-  "official_id": "20035776:LOW:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "LOW"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète LOW — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "LOCKHEED MARTIN CORP",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Lockheed Martin Corporation Common Stock (LMT) [ST]",
-     "avis": "2026-04-29",
-     "date": "2026-04-29",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "LOCKHEED MARTIN CORP"
-  ],
-  "id": "chambre_ptr:20035776:LMT:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-29",
-  "official_id": "20035776:LMT:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "LMT"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend LMT — conjoint·e"
- },
- {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -54495,57 +54528,6 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Détermination présidentielle : Defense Production Act of 1950, as Amended; Presidential Determination Pursuant to Section 303 on Domestic Petroleum Production, Refining, and Logistics Capacity (Presidential Determination No. 2027-01 of October 22, 2026)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-10-27T16:26:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Executive Office of the President"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-22051",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-10-28",
-   "sorte": "presidentiel",
-   "sous_type": null,
-   "titre_officiel": "Housing Costs; Efforts To Decrease (EO 14438)",
-   "type": "Presidential Document"
-  },
-  "direction": 0,
-  "entities": [
-   "Executive Office of the President"
-  ],
-  "id": "registre_federal:2026-22051",
-  "kind": "presidentiel",
-  "notes": [],
-  "occurred_on": "2026-10-27",
-  "official_id": "2026-22051",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-22051/housing-costs-efforts-to-decrease-eo-14438",
-  "parser_version": "registre-4",
-  "published_on": "2026-10-27",
-  "sha256": "9cab47d936e84887442d97d8d4e0b6e1729e6fea21cab35fd46b5338a467850f",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Document présidentiel : Housing Costs; Efforts To Decrease (EO 14438)"
  },
  {
   "amount_max": null,
