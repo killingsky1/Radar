@@ -2116,6 +2116,54 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-11T11:39:08+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "campagne": "SR-26-07-0",
+   "composant": "AIR BAGS",
+   "consequence": "An air bag that does not deploy as intended increases the risk of injury in a crash.",
+   "constructeur": "Lucid USA, Inc.",
+   "defaut": "Lucid USA, Inc. (Lucid) is recalling certain 2022-2026 Air vehicles. The front passenger air bag may have been manufactured incorrectly, which could prevent it from deploying properly.",
+   "numero": "26V803000",
+   "sorte": "Vehicle",
+   "sujet": "Front Passenger Air Bag May Deploy Improperly",
+   "unites": 27826
+  },
+  "direction": -1,
+  "entities": [
+   "Lucid USA, Inc."
+  ],
+  "id": "nhtsa:26V803000",
+  "kind": "rappel",
+  "notes": [],
+  "occurred_on": "2026-12-08",
+  "official_id": "26V803000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V803000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-12-08",
+  "sha256": "9b2e78ecb56607dfcf38efb154a66ceeaccab2822f5f74fd808fb935be617521",
+  "source": "nhtsa",
+  "tickers": [],
+  "title": "Rappel de Lucid USA, Inc. : 27 826 véhicules — « Front Passenger Air Bag May Deploy Improperly »"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
   "category": "canada",
   "checks": {
    "avis_actif": true,
@@ -54469,42 +54517,6 @@
   "source": "doj_antitrust",
   "tickers": [],
   "title": "Antitrust (ministère de la Justice) : Justice Department Provides Update on Collaboration with State Attorneys General on Review of Local Mergers"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "communique_officiel": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-29T17:24:52+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "titre_officiel": "Antitrust Division Announces Successful Referrals in Two Local Asphalt Merger Investigations to State Attorneys General"
-  },
-  "direction": 0,
-  "entities": [],
-  "id": "doj_antitrust:antitrust-division-announces-successful-referrals-two-local-asphalt-merger-investigations",
-  "kind": "antitrust",
-  "notes": [],
-  "occurred_on": "2026-10-29",
-  "official_id": "antitrust-division-announces-successful-referrals-two-local-asphalt-merger-investigations",
-  "official_url": "https://www.justice.gov/opa/pr/antitrust-division-announces-successful-referrals-two-local-asphalt-merger-investigations",
-  "parser_version": "doj-1",
-  "published_on": "2026-10-29",
-  "sha256": "d198959f8a7e237e21b5d3e61ac3003eb72306620c0277ca232cc2f414dff10e",
-  "source": "doj_antitrust",
-  "tickers": [],
-  "title": "Antitrust (ministère de la Justice) : Antitrust Division Announces Successful Referrals in Two Local Asphalt Merger Investigations to State Attorneys General"
  },
  {
   "amount_max": null,
