@@ -1,5 +1,273 @@
 [
  {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "declarant_concorde": true,
+   "document_pdf": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "poste_publie_sans_201": true,
+   "sans_formulaire_201": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true,
+   "type_reconnu": true
+  },
+  "collected_at": "2026-12-12T11:55:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agence": "Department of Agriculture",
+   "ajoute_le": "2026-12-12",
+   "declarant_concorde": true,
+   "lecture_complete": true,
+   "niveau": "Level II",
+   "nom": "Vaden, Stephen A",
+   "nom_sec": "O REILLY AUTOMOTIVE INC",
+   "pdf_valide": true,
+   "rapport": "B5C3E5E2FDDDBE0385258ECB00334A59",
+   "signe_le": "2026-10-08",
+   "taille": 5305,
+   "titre": "Deputy Secretary",
+   "transactions": [
+    {
+     "avis": "No",
+     "date": "2026-09-14",
+     "description": "O'Reilly Automotive (ORLY)",
+     "montant": "$1,001 - $15,000",
+     "n": "2",
+     "note": null,
+     "symbole": "ORLY",
+     "type": "Purchase"
+    },
+    {
+     "avis": "No",
+     "date": "2026-09-14",
+     "description": "O'Reilly Automotive (ORLY)",
+     "montant": "$1,001 - $15,000",
+     "n": "4",
+     "note": null,
+     "symbole": "ORLY",
+     "type": "Purchase"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Stephen A Vaden",
+   "O REILLY AUTOMOTIVE INC"
+  ],
+  "id": "oge_278t:B5C3E5E2FDDDBE0385258ECB00334A59:ORLY:P",
+  "kind": "achat_cabinet",
+  "notes": [],
+  "occurred_on": "2026-09-14",
+  "official_id": "B5C3E5E2FDDDBE0385258ECB00334A59:ORLY:P",
+  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+  "parser_version": "oge-3",
+  "published_on": "2026-12-12",
+  "sha256": "8dbdf4ff13ac3d0568beb672485ba0a29467952bdcd85768047da5d77f4b3eaa",
+  "source": "oge_278t",
+  "tickers": [
+   "ORLY"
+  ],
+  "title": "Stephen A Vaden (Deputy Secretary, Department of Agriculture, niveau II) achète ORLY (2 transactions)"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "declarant_concorde": true,
+   "document_pdf": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "poste_publie_sans_201": true,
+   "sans_formulaire_201": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true,
+   "type_reconnu": true
+  },
+  "collected_at": "2026-12-12T11:55:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agence": "Department of Agriculture",
+   "ajoute_le": "2026-12-12",
+   "declarant_concorde": true,
+   "lecture_complete": true,
+   "niveau": "Level II",
+   "nom": "Vaden, Stephen A",
+   "nom_sec": "HOME DEPOT, INC.",
+   "pdf_valide": true,
+   "rapport": "B5C3E5E2FDDDBE0385258ECB00334A59",
+   "signe_le": "2026-10-08",
+   "taille": 5305,
+   "titre": "Deputy Secretary",
+   "transactions": [
+    {
+     "avis": "No",
+     "date": "2026-09-14",
+     "description": "The Home Depot, Inc. (HD)",
+     "montant": "$1,001 - $15,000",
+     "n": "1",
+     "note": null,
+     "symbole": "HD",
+     "type": "Sale"
+    },
+    {
+     "avis": "No",
+     "date": "2026-09-14",
+     "description": "The Home Depot, Inc. (HD)",
+     "montant": "$1,001 - $15,000",
+     "n": "3",
+     "note": null,
+     "symbole": "HD",
+     "type": "Sale"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Stephen A Vaden",
+   "HOME DEPOT, INC."
+  ],
+  "id": "oge_278t:B5C3E5E2FDDDBE0385258ECB00334A59:HD:S",
+  "kind": "vente_cabinet",
+  "notes": [],
+  "occurred_on": "2026-09-14",
+  "official_id": "B5C3E5E2FDDDBE0385258ECB00334A59:HD:S",
+  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+  "parser_version": "oge-3",
+  "published_on": "2026-12-12",
+  "sha256": "8dbdf4ff13ac3d0568beb672485ba0a29467952bdcd85768047da5d77f4b3eaa",
+  "source": "oge_278t",
+  "tickers": [
+   "HD"
+  ],
+  "title": "Stephen A Vaden (Deputy Secretary, Department of Agriculture, niveau II) vend HD (2 transactions)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "declarant_concorde": true,
+   "document_pdf": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montants_officiels": true,
+   "poste_publie_sans_201": true,
+   "sans_formulaire_201": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_reconnu": true
+  },
+  "collected_at": "2026-12-12T11:55:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agence": "Department of Agriculture",
+   "ajoute_le": "2026-12-12",
+   "declarant_concorde": true,
+   "lecture_complete": true,
+   "modifie_le": null,
+   "niveau": "Level II",
+   "nom": "Vaden, Stephen A",
+   "pdf_valide": true,
+   "signe_le": "2026-10-08",
+   "taille": 5305,
+   "titre": "Deputy Secretary",
+   "transactions": [
+    {
+     "avis": "No",
+     "date": "2026-09-14",
+     "description": "The Home Depot, Inc. (HD)",
+     "montant": "$1,001 - $15,000",
+     "n": "1",
+     "note": null,
+     "symbole": "HD",
+     "type": "Sale"
+    },
+    {
+     "avis": "No",
+     "date": "2026-09-14",
+     "description": "O'Reilly Automotive (ORLY)",
+     "montant": "$1,001 - $15,000",
+     "n": "2",
+     "note": null,
+     "symbole": "ORLY",
+     "type": "Purchase"
+    },
+    {
+     "avis": "No",
+     "date": "2026-09-14",
+     "description": "The Home Depot, Inc. (HD)",
+     "montant": "$1,001 - $15,000",
+     "n": "3",
+     "note": null,
+     "symbole": "HD",
+     "type": "Sale"
+    },
+    {
+     "avis": "No",
+     "date": "2026-09-14",
+     "description": "O'Reilly Automotive (ORLY)",
+     "montant": "$1,001 - $15,000",
+     "n": "4",
+     "note": null,
+     "symbole": "ORLY",
+     "type": "Purchase"
+    }
+   ]
+  },
+  "direction": 0,
+  "entities": [
+   "Stephen A Vaden",
+   "Department of Agriculture"
+  ],
+  "id": "oge_278t:B5C3E5E2FDDDBE0385258ECB00334A59",
+  "kind": "rapport_278t",
+  "notes": [
+   "4 lignes lues : toutes reliées à une action cotée à la SEC."
+  ],
+  "occurred_on": "2026-12-12",
+  "official_id": "B5C3E5E2FDDDBE0385258ECB00334A59",
+  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+  "parser_version": "oge-3",
+  "published_on": "2026-12-12",
+  "sha256": "8dbdf4ff13ac3d0568beb672485ba0a29467952bdcd85768047da5d77f4b3eaa",
+  "source": "oge_278t",
+  "tickers": [],
+  "title": "Stephen A Vaden (Deputy Secretary, Department of Agriculture, niveau II) : rapport de transactions (278-T), 4 transactions"
+ },
+ {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -46174,217 +46442,6 @@
    "PG"
   ],
   "title": "Harriet Hageman (Chambre, WY00) achète PG (4 transactions) — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "PFIZER INC",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Pfizer, Inc. Common Stock (PFE) [ST]",
-     "avis": "2026-04-29",
-     "date": "2026-04-29",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "PFIZER INC"
-  ],
-  "id": "chambre_ptr:20035776:PFE:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-29",
-  "official_id": "20035776:PFE:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "PFE"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète PFE — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "PEPSICO INC",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Pepsico, Inc. (PEP) [ST]",
-     "avis": "2026-04-29",
-     "date": "2026-04-29",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "PEPSICO INC"
-  ],
-  "id": "chambre_ptr:20035776:PEP:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-29",
-  "official_id": "20035776:PEP:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "PEP"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète PEP — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "Palo Alto Networks Inc",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Palo Alto Networks, Inc. (PANW) [ST]",
-     "avis": "2026-10-14",
-     "date": "2026-10-14",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "Palo Alto Networks Inc"
-  ],
-  "id": "chambre_ptr:20035776:PANW:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-14",
-  "official_id": "20035776:PANW:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "PANW"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend PANW — conjoint·e"
  },
  {
   "amount_max": null,
