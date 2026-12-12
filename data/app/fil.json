@@ -3,6 +3,678 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-12T04:06:05+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-et-linde-reunissent-des-etudiants-pour-concevoir-des-prototypes-dia-dans-le-domaine-des-soins-de-sante.html",
+   "ministere": "Innovation, Sciences et Développement économique Canada",
+   "mis_a_jour": "2026-12-11T18:54:19-05:00",
+   "resume": "L’intelligence artificielle (IA) a le potentiel d’aider les fournisseurs de soins de santé à mieux utiliser leurs ressources et à améliorer les soins aux patients.",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Innovation, Sciences et Développement économique Canada"
+  ],
+  "id": "nouvelles_eco_ca:innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-et-linde-reunissent-des-etudiants-pour-concevoir-des-prototypes-dia-dans-le-domaine-des-soins-de-sante.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-et-linde-reunissent-des-etudiants-pour-concevoir-des-prototypes-dia-dans-le-domaine-des-soins-de-sante.html",
+  "official_url": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-et-linde-reunissent-des-etudiants-pour-concevoir-des-prototypes-dia-dans-le-domaine-des-soins-de-sante.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-11",
+  "sha256": "da0d757e461659bcfbfc635db8840a4571012793a29ce0f7a5e4f3cf440dd3ec",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Le Canada et l’Inde réunissent des étudiants pour concevoir des prototypes d’IA dans le domaine des soins de santé"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_document": true,
+   "non_retire": true,
+   "numero_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_du_meme_document": true
+  },
+  "collected_at": "2026-12-12T04:05:59+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agences": [
+    "Industry and Security Bureau"
+   ],
+   "etape": "inspection_publique",
+   "numero": "2026-25552",
+   "numero_dans_le_texte": true,
+   "parution_prevue": "2026-12-16",
+   "sorte": "exportations",
+   "sous_type": null,
+   "titre_officiel": "Section 232 National Security Investigation of Imports of Batteries and their Derivatives",
+   "type": "Notice"
+  },
+  "direction": 0,
+  "entities": [
+   "Industry and Security Bureau"
+  ],
+  "id": "registre_federal:2026-25552",
+  "kind": "exportations",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "2026-25552",
+  "official_url": "https://www.federalregister.gov/public-inspection/2026-25552/section-232-national-security-investigation-of-imports-of-batteries-and-their-derivatives",
+  "parser_version": "registre-4",
+  "published_on": "2026-12-11",
+  "sha256": "cc2b50cd66a41a06e4113d17eb5e89ee3609910eb4325cf89aaff72432a451a9",
+  "source": "registre_federal",
+  "tickers": [],
+  "title": "Exportations (Commerce, BIS) : Section 232 National Security Investigation of Imports of Batteries and their Derivatives"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_document": true,
+   "non_retire": true,
+   "numero_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_du_meme_document": true
+  },
+  "collected_at": "2026-12-12T04:05:58+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agences": [
+    "Industry and Security Bureau"
+   ],
+   "etape": "inspection_publique",
+   "numero": "2026-25491",
+   "numero_dans_le_texte": true,
+   "parution_prevue": "2026-12-15",
+   "sorte": "exportations",
+   "sous_type": null,
+   "titre_officiel": "Procedures to Apply for Company-Specific Onshoring Agreements to Obtain Tariff Adjustments for Unmanned Aircraft Systems under Proclamation 11055",
+   "type": "Notice"
+  },
+  "direction": 0,
+  "entities": [
+   "Industry and Security Bureau"
+  ],
+  "id": "registre_federal:2026-25491",
+  "kind": "exportations",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "2026-25491",
+  "official_url": "https://www.federalregister.gov/public-inspection/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+  "parser_version": "registre-4",
+  "published_on": "2026-12-11",
+  "sha256": "582b061ee2b13f19d23c40ffb5f59b222105cc04406e65057f101b27c9a4ae0f",
+  "source": "registre_federal",
+  "tickers": [],
+  "title": "Exportations (Commerce, BIS) : Procedures to Apply for Company-Specific Onshoring Agreements to Obtain Tariff Adjustments for Unmanned Aircraft Systems under Proclamation 11055"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "categorie_officielle_reconnue": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_d_une_action_presidentielle": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_officiel_lu": true
+  },
+  "collected_at": "2026-12-12T04:05:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "categories": [
+    "Presidential Actions",
+    "Executive Orders"
+   ],
+   "guid": "",
+   "resume": "Section 1 . All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Thursday, December 24, 2026, the day before Christmas Day. Sec . 2 . The heads of executive departments and agencies may determine that certain offices and installations of their organizations, or parts thereof, must remain open and that certain employees must report for duty on December 24, 2026, for reasons of national security, defense, or other public need. Sec . 3 . December 24, 2026, shall be considered as falling within the scope of Executive Order 11582 ",
+   "sorte": "decret",
+   "titre_officiel": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026"
+  },
+  "direction": 0,
+  "entities": [
+   "The White House"
+  ],
+  "id": "maison_blanche:2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026",
+  "kind": "decret",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026",
+  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+  "parser_version": "maison-blanche-1",
+  "published_on": "2026-12-11",
+  "sha256": "e99b220028c5d2b322ac55994eb2acb504212d021ba4874a31eb404085b084d2",
+  "source": "maison_blanche",
+  "tickers": [],
+  "title": "Décret présidentiel : Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "categorie_officielle_reconnue": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_d_une_action_presidentielle": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_officiel_lu": true
+  },
+  "collected_at": "2026-12-12T04:05:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "categories": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "guid": "",
+   "resume": "By virtue of the authority vested in me as President of the United States of America (the “President”), I hereby grant permission, subject to the conditions set forth herein, to the General Services Administration (the “permittee”), to construct, maintain, and operate the Douglas Commercial Land Port of Entry between Agua Prieta, Mexico, and Douglas, Arizona, as described in the “Application for Presidential Permit Douglas Commercial Port of Entry” dated August 5, 2025 (the “Application”), submitted by the permittee to the Secretary of State in accordance with 33 U.S.C. 535d and associated pro",
+   "sorte": "memorandum",
+   "titre_officiel": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry"
+  },
+  "direction": 0,
+  "entities": [
+   "The White House"
+  ],
+  "id": "maison_blanche:2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
+  "kind": "memorandum",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
+  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+  "parser_version": "maison-blanche-1",
+  "published_on": "2026-12-11",
+  "sha256": "20d2eb3e6183757628b99152c9aa47327272167c602cfece0c3f643af069f13c",
+  "source": "maison_blanche",
+  "tickers": [],
+  "title": "Mémorandum présidentiel : Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "categorie_officielle_reconnue": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_d_une_action_presidentielle": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_officiel_lu": true
+  },
+  "collected_at": "2026-12-12T04:05:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "categories": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "guid": "",
+   "resume": "THE HEADS OF EXECUTIVE DEPARTMENTS AND AGENCIES THE ASSISTANT TO THE PRESIDENT AND CHIEF OF STAFF THE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS THE ASSISTANT TO THE PRESIDENT AND HOMELAND SECURITY ADVISOR THE ASSISTANT TO THE PRESIDENT AND DEPUTY CHIEF OF STAFF FOR POLICY THE ASSISTANT TO THE PRESIDENT FOR SCIENCE AND TECHNOLOGY SUBJECT: Strengthening American Cybersecurity in the Era of Super Intelligence By the authority vested in me as President by the Constitution and the laws of the United States of America, I hereby direct the following: Section 1 . Purpose and Policy . Su",
+   "sorte": "memorandum",
+   "titre_officiel": "National Security Presidential Memorandum/NSPM-19"
+  },
+  "direction": 0,
+  "entities": [
+   "The White House"
+  ],
+  "id": "maison_blanche:2026/12/national-security-presidential-memorandum-nspm-19",
+  "kind": "memorandum",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "2026/12/national-security-presidential-memorandum-nspm-19",
+  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+  "parser_version": "maison-blanche-1",
+  "published_on": "2026-12-11",
+  "sha256": "068ba5dbdb93cf47b2e179727fc054d40e069c064d746a075459a0656c6f7485",
+  "source": "maison_blanche",
+  "tickers": [],
+  "title": "Mémorandum présidentiel : National Security Presidential Memorandum/NSPM-19"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-12T04:05:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "209742",
+   "date_rapport": "2026-12-08",
+   "long": 72744,
+   "marche": "Nasdaq-100 (E-mini)",
+   "net": 27927,
+   "nom_officiel": "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 293296,
+   "short": 44817,
+   "variation": 12166
+  },
+  "direction": 1,
+  "entities": [
+   "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261208209742F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-08",
+  "official_id": "261208209742F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261208209742F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-11",
+  "sha256": "c7cd891f13a6370ebc27fb8b1a56f50725dbf3feae3c501cd82ee36e9d8ee9d8",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Nasdaq-100 (E-mini) : les gros spéculateurs sont acheteurs nets de 27 927 contrats (+12 166 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-12T04:05:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "13874A",
+   "date_rapport": "2026-12-08",
+   "long": 286083,
+   "marche": "S&P 500 (E-mini)",
+   "net": -68495,
+   "nom_officiel": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 2156509,
+   "short": 354578,
+   "variation": -27085
+  },
+  "direction": -1,
+  "entities": [
+   "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:26120813874AF",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-08",
+  "official_id": "26120813874AF",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=26120813874AF",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-11",
+  "sha256": "a3461105891fe2866d6652e90e183f0a403842cfb289f18efa1e55931449c04e",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "S&P 500 (E-mini) : les gros spéculateurs sont vendeurs nets de 68 495 contrats (−27 085 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-12T04:05:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "133741",
+   "date_rapport": "2026-12-08",
+   "long": 12404,
+   "marche": "Bitcoin (CME)",
+   "net": -226,
+   "nom_officiel": "BITCOIN - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 18973,
+   "short": 12630,
+   "variation": -3182
+  },
+  "direction": -1,
+  "entities": [
+   "BITCOIN - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261208133741F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-08",
+  "official_id": "261208133741F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261208133741F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-11",
+  "sha256": "0217666f234d7141fc22818d393c2bb8fdc95e861eded1cb44cd684d17dbbcce",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Bitcoin (CME) : les gros spéculateurs sont vendeurs nets de 226 contrats (−3 182 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-12T04:05:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "090741",
+   "date_rapport": "2026-12-08",
+   "long": 30914,
+   "marche": "Dollar canadien",
+   "net": -105031,
+   "nom_officiel": "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 360559,
+   "short": 135945,
+   "variation": -39936
+  },
+  "direction": -1,
+  "entities": [
+   "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261208090741F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-08",
+  "official_id": "261208090741F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261208090741F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-11",
+  "sha256": "bb65e8b0219558c872664600237f7fb9a33e596a7d6fe92010a032bd641e1752",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Dollar canadien : les gros spéculateurs sont vendeurs nets de 105 031 contrats (−39 936 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-12T04:05:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "088691",
+   "date_rapport": "2026-12-08",
+   "long": 210058,
+   "marche": "Or",
+   "net": 160260,
+   "nom_officiel": "GOLD - COMMODITY EXCHANGE INC.",
+   "open_interest": 352525,
+   "short": 49798,
+   "variation": 9022
+  },
+  "direction": 1,
+  "entities": [
+   "GOLD - COMMODITY EXCHANGE INC."
+  ],
+  "id": "cftc_cot:261208088691F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-08",
+  "official_id": "261208088691F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261208088691F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-11",
+  "sha256": "56aee81010c45be1c6a6c23cbce2aede7aa33f414488fd04fcb9220a87875629",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Or : les gros spéculateurs sont acheteurs nets de 160 260 contrats (+9 022 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-12T04:05:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "085692",
+   "date_rapport": "2026-12-08",
+   "long": 65186,
+   "marche": "Cuivre",
+   "net": 11751,
+   "nom_officiel": "COPPER- #1 - COMMODITY EXCHANGE INC.",
+   "open_interest": 288583,
+   "short": 53435,
+   "variation": 3552
+  },
+  "direction": 1,
+  "entities": [
+   "COPPER- #1 - COMMODITY EXCHANGE INC."
+  ],
+  "id": "cftc_cot:261208085692F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-08",
+  "official_id": "261208085692F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261208085692F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-11",
+  "sha256": "b5d4f933f193c64eb2a5a93f46de3d53c1d86b722339b835e7cc0d4a62637d97",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Cuivre : les gros spéculateurs sont acheteurs nets de 11 751 contrats (+3 552 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-12T04:05:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "067651",
+   "date_rapport": "2026-12-08",
+   "long": 287787,
+   "marche": "Pétrole WTI",
+   "net": 41910,
+   "nom_officiel": "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE",
+   "open_interest": 1859819,
+   "short": 245877,
+   "variation": 320
+  },
+  "direction": 1,
+  "entities": [
+   "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261208067651F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-08",
+  "official_id": "261208067651F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261208067651F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-11",
+  "sha256": "bcb7d81423c851cbac911c246103d26014411fb659a936de0186564cf65a3021",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Pétrole WTI : les gros spéculateurs sont acheteurs nets de 41 910 contrats (+320 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-12T04:05:38+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "043602",
+   "date_rapport": "2026-12-08",
+   "long": 893295,
+   "marche": "Obligations américaines 10 ans",
+   "net": -826190,
+   "nom_officiel": "UST 10Y NOTE - CHICAGO BOARD OF TRADE",
+   "open_interest": 6314309,
+   "short": 1719485,
+   "variation": 53856
+  },
+  "direction": 1,
+  "entities": [
+   "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+  ],
+  "id": "cftc_cot:261208043602F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-08",
+  "official_id": "261208043602F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261208043602F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-11",
+  "sha256": "a6fbb9e3fd7430ab61aca1d57981beb225ef095475ee2c43e32451b35b004518",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Obligations américaines 10 ans : les gros spéculateurs sont vendeurs nets de 826 190 contrats (+53 856 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
   "category": "militaire",
   "checks": {
    "champs_requis": true,
@@ -145,6 +817,233 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Document présidentiel : Government Agencies and Employees: Department of Justice; Providing an Order of Succession (EO 14441)"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-12T04:06:02+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "OH02",
+   "elu": "David J. Taylor",
+   "lecture_complete": true,
+   "nom_sec": "AT&T INC.",
+   "rapport": "20038015",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "AT&T Inc. (T) [ST]",
+     "avis": "2026-12-10",
+     "date": "2026-12-09",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "S"
+    },
+    {
+     "actif": "AT&T Inc. (T) [ST]",
+     "avis": "2026-12-10",
+     "date": "2026-12-09",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "David J. Taylor",
+   "AT&T INC."
+  ],
+  "id": "chambre_ptr:20038015:T:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-12-09",
+  "official_id": "20038015:T:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-10",
+  "sha256": "b9fd203721dc096526e67ff600448423727ac55694bba12242150a54b84538eb",
+  "source": "chambre_ptr",
+  "tickers": [
+   "T"
+  ],
+  "title": "David J. Taylor (Chambre, OH02) vend T (2 transactions)"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-12T04:06:02+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "OH02",
+   "elu": "David J. Taylor",
+   "lecture_complete": true,
+   "nom_sec": "JPMORGAN CHASE & CO",
+   "rapport": "20038015",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
+     "avis": "2026-12-10",
+     "date": "2026-12-09",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
+     "avis": "2026-12-10",
+     "date": "2026-12-09",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "David J. Taylor",
+   "JPMORGAN CHASE & CO"
+  ],
+  "id": "chambre_ptr:20038015:JPM:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-09",
+  "official_id": "20038015:JPM:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-10",
+  "sha256": "b9fd203721dc096526e67ff600448423727ac55694bba12242150a54b84538eb",
+  "source": "chambre_ptr",
+  "tickers": [
+   "JPM"
+  ],
+  "title": "David J. Taylor (Chambre, OH02) achète JPM (2 transactions)"
+ },
+ {
+  "amount_max": 100000.0,
+  "amount_min": 50001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-12T04:06:02+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "MA04",
+   "elu": "Jake Auchincloss",
+   "lecture_complete": true,
+   "nom_sec": "STATE STREET CORP",
+   "rapport": "20036867",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "State Street Corporation Common Stock (STT) [ST]",
+     "avis": "2026-11-17",
+     "date": "2026-11-17",
+     "description": null,
+     "montant": "$50,001 - $100,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Jake Auchincloss",
+   "STATE STREET CORP"
+  ],
+  "id": "chambre_ptr:20036867:STT:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-17",
+  "official_id": "20036867:STT:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-10",
+  "sha256": "b5cd3f0c38cf303299c5991af1c15b90ea611a67a70f9e8961171bcab605a5e8",
+  "source": "chambre_ptr",
+  "tickers": [
+   "STT"
+  ],
+  "title": "Jake Auchincloss (Chambre, MA04) vend STT — conjoint·e"
  },
  {
   "amount_max": null,
@@ -36855,472 +37754,6 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-01T04:18:23+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 1323132.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": null,
-   "cik_emetteur": "0002105038",
-   "cik_sujet_entete": "0002105038",
-   "date_evenement": "2026-11-23",
-   "declarant": "Ascent Partners Fund LLC",
-   "extrait_but": null,
-   "nb_personnes": 9,
-   "nom_emetteur": "Cizzle Brands Corporation",
-   "pourcentage": 9.99,
-   "type": "SCHEDULE 13G",
-   "types_declarants": [
-    "HC",
-    "IN",
-    "OO"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Ascent Partners Fund LLC",
-   "Cizzle Brands Corp"
-  ],
-  "id": "sec_13dg:0001753926-26-002266",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-23",
-  "official_id": "0001753926-26-002266",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/2105038/000175392626002266/0001753926-26-002266-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-30",
-  "sha256": "f5b26e194e838aa2e14ca4a5812f207a77b38a9b7726e04a92f3d91a75276cd0",
-  "source": "sec_13dg",
-  "tickers": [
-   "CZZL"
-  ],
-  "title": "Ascent Partners Fund LLC détient 9,99 % de Cizzle Brands Corp (13G, placement passif)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-01T04:18:23+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 3124786.0,
-   "amendement": "6",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0001873093",
-   "cik_sujet_entete": "0001873093",
-   "date_evenement": "2026-11-30",
-   "declarant": "Choo Chee Kong",
-   "extrait_but": "Mr. Choo Chee Kong has acquired all of the Ordinary Shares beneficially owned by him (1) in exchange for capital contributions to the Issuer or (2) through public purchases on the open market with his personal funds for investment purposes. The Reporting Person serves as Chairman of the Issuer and i",
-   "nb_personnes": 1,
-   "nom_emetteur": "CytoMed Therapeutics Ltd",
-   "pourcentage": 26.18,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "IN"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Choo Chee Kong",
-   "CytoMed Therapeutics Ltd"
-  ],
-  "id": "sec_13dg:0001493152-26-054568",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-30",
-  "official_id": "0001493152-26-054568",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1873093/000149315226054568/0001493152-26-054568-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-30",
-  "sha256": "44c87fcd0398314c0cf81916ab295ce835fa8e91d52cdb4c6af907aaaf88faa4",
-  "source": "sec_13dg",
-  "tickers": [
-   "GDTC"
-  ],
-  "title": "Choo Chee Kong détient 26,18 % de CytoMed Therapeutics Ltd (13D, intentions actives, mise à jour n° 6)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-01T04:18:23+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 12316114.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0002016221",
-   "cik_sujet_entete": "0002016221",
-   "date_evenement": "2026-11-20",
-   "declarant": "Palella Holdings LLC",
-   "extrait_but": "Salvatore Palella is the Chief Executive Officer, a Director and a pre-IPO shareholder of the Issuer. Salvatore Palella acquired and continues to hold the securities with the intent to exercise control over the Issuer. Except as set forth herein, the Reporting Persons do not have any present plans o",
-   "nb_personnes": 2,
-   "nom_emetteur": "Everli Global Holdings Inc.",
-   "pourcentage": 52.01,
-   "type": "SCHEDULE 13D",
-   "types_declarants": [
-    "IN",
-    "OO"
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Palella Holdings LLC",
-   "Everli Global Holdings Inc."
-  ],
-  "id": "sec_13dg:0001213900-26-124667",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-20",
-  "official_id": "0001213900-26-124667",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/2016221/000121390026124667/0001213900-26-124667-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-30",
-  "sha256": "a3ab93fb69feae0420b3a7a8d37a0d3c5faad01cd68fcdfbebf9062a8c9cdcd7",
-  "source": "sec_13dg",
-  "tickers": [
-   "EVRL"
-  ],
-  "title": "Palella Holdings LLC détient 52,01 % de Everli Global Holdings Inc. (13D, intentions actives)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-01T04:18:23+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 166724.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": true,
-   "cik_emetteur": "0000908311",
-   "cik_sujet_entete": "0000908311",
-   "date_evenement": "2026-11-20",
-   "declarant": "McDonald Robert W. IV",
-   "extrait_but": "The Reporting Person purchased the Shares based on the Reporting Person's belief that the Shares, when purchased, were undervalued and represented an attractive investment opportunity.",
-   "nb_personnes": 1,
-   "nom_emetteur": "Creative Media & Community Trust Corp",
-   "pourcentage": 5.1,
-   "type": "SCHEDULE 13D",
-   "types_declarants": [
-    "IN"
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "McDonald Robert W. IV",
-   "Creative Media & Community Trust Corp"
-  ],
-  "id": "sec_13dg:0000921895-26-003268",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-20",
-  "official_id": "0000921895-26-003268",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/908311/000092189526003268/0000921895-26-003268-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-30",
-  "sha256": "b4b3778c5d0b7bead44c056e9d46335be01e8d167edb3a406b9599507b014671",
-  "source": "sec_13dg",
-  "tickers": [
-   "CMCT"
-  ],
-  "title": "McDonald Robert W. IV détient 5,1 % de Creative Media & Community Trust Corp (13D, intentions actives)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-01T04:18:23+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 874439.0,
-   "amendement": "7",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0000352825",
-   "cik_sujet_entete": "0000352825",
-   "date_evenement": "2026-11-28",
-   "declarant": "GAMCO Asset Management Inc.",
-   "extrait_but": "The Reporting Persons file the long form Schedule 13D pursuant to Section 13d-1 of the Securities Exchange Act of 1934 (the \"Act\") even though they may be technically eligible to file the short form Schedule G. Because the Reporting Persons may regularly communicate with the Issuer's management, fil",
-   "nb_personnes": 7,
-   "nom_emetteur": "FOSTER L B CO",
-   "pourcentage": 8.3,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "CO",
-    "HC",
-    "IA",
-    "IN"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "GAMCO Asset Management Inc.",
-   "FOSTER L B CO"
-  ],
-  "id": "sec_13dg:0000807249-26-000098",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-28",
-  "official_id": "0000807249-26-000098",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/352825/000080724926000098/0000807249-26-000098-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-30",
-  "sha256": "a883229bccccc9ae251be649a9df76ce81e92c5a0d0f5ef8a364d49ab4d2148a",
-  "source": "sec_13dg",
-  "tickers": [
-   "FSTR"
-  ],
-  "title": "GAMCO Asset Management Inc. détient 8,3 % de FOSTER L B CO (13D, intentions actives, mise à jour n° 7)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-01T04:18:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 8265.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": null,
-   "cik_emetteur": "0001806524",
-   "cik_sujet_entete": "0001806524",
-   "date_evenement": "2026-11-19",
-   "declarant": "Jacobse Justin",
-   "extrait_but": null,
-   "nb_personnes": 1,
-   "nom_emetteur": "Lion Group Holding Ltd",
-   "pourcentage": 18.0,
-   "type": "SCHEDULE 13G",
-   "types_declarants": [
-    "IN"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Jacobse Justin",
-   "Lion Group Holding Ltd"
-  ],
-  "id": "sec_13dg:0002167617-26-000001",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-19",
-  "official_id": "0002167617-26-000001",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1806524/000216761726000001/0002167617-26-000001-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-30",
-  "sha256": "fc7d81903a793238db96fefb28e7233d325a9233ecd0b8c47569e1a86833e7d8",
-  "source": "sec_13dg",
-  "tickers": [
-   "LGHL"
-  ],
-  "title": "Jacobse Justin détient 18 % de Lion Group Holding Ltd (13G, placement passif)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-01T04:18:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 901829.0,
-   "amendement": "2",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0001965473",
-   "cik_sujet_entete": "0001965473",
-   "date_evenement": "2026-11-25",
-   "declarant": "Lei Zhang",
-   "extrait_but": "Teton Trust was established for succession planning purposes, as previously disclosed. Lei Zhang is its settlor and investment advisor. The Company effected a 35-for-1 consolidation of its Class A and Class B ordinary shares effective July 20, 2026. On November 3, 2026, Lei Zhang acquired 250,000 Cl",
-   "nb_personnes": 6,
-   "nom_emetteur": "Cheche Group Inc.",
-   "pourcentage": 21.2,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "CO",
-    "IN",
-    "OO"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Lei Zhang",
-   "Cheche Group Inc."
-  ],
-  "id": "sec_13dg:0001493152-26-054646",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-25",
-  "official_id": "0001493152-26-054646",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1965473/000149315226054646/0001493152-26-054646-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-30",
-  "sha256": "a9e6f29e59eea0a36f0e054b53b0e41446bba18e1916ecedcb29260dfeea9433",
-  "source": "sec_13dg",
-  "tickers": [
-   "CCG"
-  ],
-  "title": "Lei Zhang détient 21,2 % de Cheche Group Inc. (13D, intentions actives, mise à jour n° 2)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-01T04:18:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 20138753.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": null,
-   "cik_emetteur": "0002078856",
-   "cik_sujet_entete": "0002078856",
-   "date_evenement": "2026-11-20",
-   "declarant": "Matt Huang",
-   "extrait_but": null,
-   "nb_personnes": 7,
-   "nom_emetteur": "Hyperliquid Strategies Inc",
-   "pourcentage": 7.3,
-   "type": "SCHEDULE 13G",
-   "types_declarants": [
-    "IN",
-    "OO",
-    "PN"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Matt Huang",
-   "Hyperliquid Strategies Inc"
-  ],
-  "id": "sec_13dg:0001104659-26-132852",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-20",
-  "official_id": "0001104659-26-132852",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/2078856/000110465926132852/0001104659-26-132852-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-11-30",
-  "sha256": "2fac33e6b0bb4e76efca5aa742b40e89ee26acfa670994732cbbcc88da5c0715",
-  "source": "sec_13dg",
-  "tickers": [
-   "PURR"
-  ],
-  "title": "Matt Huang détient 7,3 % de Hyperliquid Strategies Inc (13G, placement passif)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
   "category": "canada",
   "checks": {
    "champs_requis": true,
@@ -45954,217 +46387,6 @@
   "title": "Harriet Hageman (Chambre, WY00) vend PANW — conjoint·e"
  },
  {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "ORACLE CORP",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Oracle Corporation Common Stock (ORCL) [ST]",
-     "avis": "2026-09-16",
-     "date": "2026-09-16",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "ORACLE CORP"
-  ],
-  "id": "chambre_ptr:20035776:ORCL:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-09-16",
-  "official_id": "20035776:ORCL:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "ORCL"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend ORCL — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "ORACLE CORP",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Oracle Corporation Common Stock (ORCL) [ST]",
-     "avis": "2026-04-29",
-     "date": "2026-04-29",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "ORACLE CORP"
-  ],
-  "id": "chambre_ptr:20035776:ORCL:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2026-04-29",
-  "official_id": "20035776:ORCL:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "ORCL"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète ORCL — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-24T21:06:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "NVIDIA CORP",
-   "rapport": "20035776",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
-     "avis": "2026-10-14",
-     "date": "2026-10-14",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "NVIDIA CORP"
-  ],
-  "id": "chambre_ptr:20035776:NVDA:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-14",
-  "official_id": "20035776:NVDA:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-11-23",
-  "sha256": "d99accf2afb7c5c4a640421bca3a125f6ac92544a0a238b01d6751761475040e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "NVDA"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend NVDA — conjoint·e"
- },
- {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -49739,86 +49961,6 @@
   "source": "concurrence_ca",
   "tickers": [],
   "title": "Bureau de la concurrence : examen de fusion conclu (certificat de décision préalable), HZT Acquisitions Inc / Weidner Investment Services Inc"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-19T11:50:27+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "Ovintiv Canada ULC",
-   "cibles": [
-    "Logan Energy Corp"
-   ],
-   "code": "CDP",
-   "conclusion": "2026-11-09",
-   "debut": "2026-10-27",
-   "details": [
-    [
-     "Acquéreur",
-     "Ovintiv Canada ULC"
-    ],
-    [
-     "Visé(s)",
-     "Logan Energy Corp"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-10-27"
-    ],
-    [
-     "Examen conclu le",
-     "2026-11-09"
-    ],
-    [
-     "Résultat",
-     "certificat de décision préalable"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "2111"
-    ]
-   ],
-   "page_modifiee_le": "2026-11-18",
-   "parties": "Ovintiv Canada ULC / Logan Energy Corp",
-   "resultat": "certificat de décision préalable",
-   "scian": "2111"
-  },
-  "direction": 0,
-  "entities": [
-   "Ovintiv Canada ULC",
-   "Logan Energy Corp"
-  ],
-  "id": "concurrence_ca:2026-10-27:ovintiv-canada-ulc-logan-energy-corp:conclu",
-  "kind": "fusion_examen_conclu",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-09",
-  "official_id": "2026-10-27:ovintiv-canada-ulc-logan-energy-corp:conclu",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-11-18",
-  "sha256": "e84c5baca3e3dac826cc131316d461ae8e11e3c765c22a07303b43fc6a5f8dff",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion conclu (certificat de décision préalable), Ovintiv Canada ULC / Logan Energy Corp"
  },
  {
   "amount_max": 155000000.0,
@@ -54242,341 +54384,6 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Commerce extérieur (USTR) : Performance Review Board Members"
- },
- {
-  "amount_max": 226106338.16,
-  "amount_min": 226106338.16,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "contrat_federal": true,
-   "date_de_signature_lue": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "fournisseur_lu": true,
-   "lien_de_la_fiche_du_contrat": true,
-   "montant_coherent": true,
-   "seuil_de_100_millions": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-30T10:17:37+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Department of Veterans Affairs",
-   "debut": "2026-11-01",
-   "description": "VA CLAIMS AND CUSTOMER SERVICES",
-   "details": [
-    [
-     "Fournisseur",
-     "SIGNATURE CHOICE III, LLC"
-    ],
-    [
-     "Ministère ou agence",
-     "Department of Veterans Affairs"
-    ],
-    [
-     "Sous-agence",
-     "Department of Veterans Affairs"
-    ],
-    [
-     "Sommes engagées",
-     "226,1 M$"
-    ],
-    [
-     "Plafond (toutes options)",
-     "418,2 M$"
-    ],
-    [
-     "Signé le",
-     "2026-10-28"
-    ],
-    [
-     "Type",
-     "commande dans un contrat-cadre"
-    ],
-    [
-     "Description",
-     "VA CLAIMS AND CUSTOMER SERVICES"
-    ],
-    [
-     "Numéro",
-     "36C10G27N0011"
-    ]
-   ],
-   "fournisseur": "SIGNATURE CHOICE III, LLC",
-   "id": "CONT_AWD_36C10G27N0011_3600_36C10G26D0030_3600",
-   "modifie_le": "2026-10-28 06:05:52",
-   "montant": 226106338.16,
-   "numero": "36C10G27N0011",
-   "plafond": 418223061.63,
-   "signe_le": "2026-10-28",
-   "societe_mere": "SIGNATURE CHOICE III, LLC",
-   "sous_agence": "Department of Veterans Affairs",
-   "type": "DELIVERY ORDER",
-   "uei": "SEA1J4KKHTN4"
-  },
-  "direction": 0,
-  "entities": [
-   "SIGNATURE CHOICE III, LLC",
-   "Department of Veterans Affairs"
-  ],
-  "id": "usaspending:CONT_AWD_36C10G27N0011_3600_36C10G26D0030_3600",
-  "kind": "contrat_federal_us",
-  "notes": [
-   "Date de publication : le jour où Radar a vu le contrat pour la 1re fois (USAspending ne date pas la mise en ligne).",
-   "Montant : les sommes engagées (« obligations ») à la lecture ; le plafond, si toutes les options sont levées, est dans les détails."
-  ],
-  "occurred_on": "2026-10-28",
-  "official_id": "CONT_AWD_36C10G27N0011_3600_36C10G26D0030_3600",
-  "official_url": "https://www.usaspending.gov/award/CONT_AWD_36C10G27N0011_3600_36C10G26D0030_3600",
-  "parser_version": "usaspending-1",
-  "published_on": "2026-10-30",
-  "sha256": "e22b67b77586b7a4520b3e834357aaf35dd2e701c9b2086dfc5bd0fbfc8efa25",
-  "source": "usaspending",
-  "tickers": [],
-  "title": "Contrat fédéral américain de 226,1 M$ : SIGNATURE CHOICE III, LLC (Anciens combattants)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_rappel": true,
-   "nombre_plausible": true,
-   "numero_de_rappel_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-10T11:20:34+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "campagne": "KQB, TQA",
-   "composant": "STEERING",
-   "consequence": "A loss of power steering assist can increase the risk of a crash or injury.",
-   "constructeur": "Honda (American Honda Motor Co.)",
-   "defaut": "Honda (American Honda Motor Co.) is recalling certain 2021-2025 Acura TLX, 2022-2024 Acura MDX, and 2023-2025 Pilot vehicles. The software for the electric power steering (EPS) assist may cause the EPS system to enter a failsafe mode, resulting in a loss of power steering assist.",
-   "numero": "26V721000",
-   "sorte": "Vehicle",
-   "sujet": "Loss of Power Steering Assist",
-   "unites": 635808
-  },
-  "direction": -1,
-  "entities": [
-   "Honda (American Honda Motor Co.)"
-  ],
-  "id": "nhtsa:26V721000",
-  "kind": "rappel",
-  "notes": [],
-  "occurred_on": "2026-10-29",
-  "official_id": "26V721000",
-  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V721000",
-  "parser_version": "nhtsa-1",
-  "published_on": "2026-10-29",
-  "sha256": "1149c3ea822015a172c140a6ee30be36ea5bc8473865dd354e752d01f734e071",
-  "source": "nhtsa",
-  "tickers": [],
-  "title": "Rappel de Honda (American Honda Motor Co.) : 635 808 véhicules — « Loss of Power Steering Assist »"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_rappel": true,
-   "nombre_plausible": true,
-   "numero_de_rappel_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-10T11:20:34+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "anciennes_empreintes": [
-    "8abe3b2bc292b4a0d6fc989ec8313a27483b9c4a895d71a55d8aaf9ea7af83da"
-   ],
-   "campagne": "N262579350",
-   "composant": "STEERING",
-   "consequence": "A loose nut that separates from the steering gear assembly while driving can cause a loss of steering control, increasing the risk of a crash.",
-   "constructeur": "General Motors, LLC",
-   "defaut": "General Motors, LLC (GM) is recalling certain 2025-2026 Chevrolet Express and GMC Savana vehicles. The steering gear assembly may have a nut that was not properly tightened.",
-   "numero": "26V718000",
-   "sorte": "Vehicle",
-   "sujet": "Improperly Tightened Steering Gear Assembly Nut",
-   "unites": 12728
-  },
-  "direction": -1,
-  "entities": [
-   "General Motors, LLC"
-  ],
-  "id": "nhtsa:26V718000",
-  "kind": "rappel",
-  "notes": [
-   "Document modifié à la source depuis la 1re lecture."
-  ],
-  "occurred_on": "2026-10-29",
-  "official_id": "26V718000",
-  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V718000",
-  "parser_version": "nhtsa-1",
-  "published_on": "2026-10-29",
-  "sha256": "7144a34d636e4a50b15af6ed6da5c910fe6f3fabdf877f0212e81da605048c3f",
-  "source": "nhtsa",
-  "tickers": [
-   "GM"
-  ],
-  "title": "Rappel de General Motors, LLC : 12 728 véhicules — « Improperly Tightened Steering Gear Assembly Nut »"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_rappel": true,
-   "nombre_plausible": true,
-   "numero_de_rappel_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-04T11:07:49+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "campagne": "N262570900",
-   "composant": "SERVICE BRAKES, HYDRAULIC",
-   "consequence": "A loss of braking ability increases the risk of a crash.",
-   "constructeur": "General Motors, LLC",
-   "defaut": "General Motors, LLC (GM) is recalling certain 2023–2027 Cadillac LYRIQ, 2025–2026 model year Cadillac CELESTIQ, 2024–2027 Chevrolet Blazer EV, and 2026-2027 Cadillac VISTIQ vehicles. The brake system control module (BSCM) contains a software defect that may cause a loss of braking during certain driving conditions.",
-   "numero": "26V717000",
-   "sorte": "Vehicle",
-   "sujet": "Loss of Braking",
-   "unites": 67380
-  },
-  "direction": -1,
-  "entities": [
-   "General Motors, LLC"
-  ],
-  "id": "nhtsa:26V717000",
-  "kind": "rappel",
-  "notes": [],
-  "occurred_on": "2026-10-29",
-  "official_id": "26V717000",
-  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V717000",
-  "parser_version": "nhtsa-1",
-  "published_on": "2026-10-29",
-  "sha256": "d351028a2b4fe4ff0f5183ca17c0761433aa8eeb9997ede44ab835f8cfebcd75",
-  "source": "nhtsa",
-  "tickers": [
-   "GM"
-  ],
-  "title": "Rappel de General Motors, LLC : 67 380 véhicules — « Loss of Braking »"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "date_d_envoi_lue": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_message": true,
-   "numero_csms": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "sujet_surtaxes": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-29T19:14:59+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "codes_9903": [
-    "9903.03.12",
-    "9903.03.13",
-    "9903.03.14",
-    "9903.03.15",
-    "9903.03.16"
-   ],
-   "details": [
-    [
-     "Message",
-     "CSMS # 70314289"
-    ],
-    [
-     "Envoyé",
-     "29 octobre 2026 à 10 h 03 (heure de New York)"
-    ],
-    [
-     "Proclamations citées",
-     "11056, 11046, 11047, 11048, 11064, 11065"
-    ],
-    [
-     "Numéros du tarif cités (chapitre 99)",
-     "9903.03.12, 9903.03.13, 9903.03.14, 9903.03.15, 9903.03.16"
-    ],
-    [
-     "Extrait",
-     "The purpose of this message is to provide guidance on the modifications to the Section 338 Canada duties pursuant to the October 23, 2026, Presidential Proclamation entitled “Further Modifying the Scope of Products of Canada Subject to the Additional Duties Imposed to Offset Canadian Discrimination Against the Commerce of the United States with Respect to Motor Vehicles.” BACKGROUND On August 18, 2026, the President  […]"
-    ]
-   ],
-   "envoye_le": "2026-10-29T10:03:25-04:00",
-   "extrait": "The purpose of this message is to provide guidance on the modifications to the Section 338 Canada duties pursuant to the October 23, 2026, Presidential Proclamation entitled “Further Modifying the Scope of Products of Canada Subject to the Additional Duties Imposed to Offset Canadian Discrimination Against the Commerce of the United States with Respect to Motor Vehicles.” BACKGROUND On August 18, 2026, the President  […]",
-   "guid": "70314289",
-   "numero": "70314289",
-   "proclamations": [
-    "11056",
-    "11046",
-    "11047",
-    "11048",
-    "11064",
-    "11065"
-   ],
-   "titre_officiel": "Further Modifying Section 338 Additional Duties on Certain Goods of Canada"
-  },
-  "direction": 0,
-  "entities": [
-   "U.S. Customs and Border Protection"
-  ],
-  "id": "tarifs:70314289",
-  "kind": "directive_douane",
-  "notes": [
-   "Directive de la douane : elle applique une décision officielle (proclamation, avis au Registre fédéral) sans la remplacer."
-  ],
-  "occurred_on": "2026-10-29",
-  "official_id": "70314289",
-  "official_url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931",
-  "parser_version": "douane-1",
-  "published_on": "2026-10-29",
-  "sha256": "49eaffde9c76924d68ad60063f5bf826b751cafccea197b121da68cda13dabdc",
-  "source": "tarifs",
-  "tickers": [],
-  "title": "Douane américaine : Further Modifying Section 338 Additional Duties on Certain Goods of Canada"
  },
  {
   "amount_max": null,
