@@ -43,6 +43,20 @@
    "sujets": [],
    "total": null
   },
+  "BHRB": {
+   "base": null,
+   "complet": true,
+   "firmes": 0,
+   "lu": "2026-12-15T11:00:31+00:00",
+   "moins_de_5000": 0,
+   "nom": "Burke & Herbert Financial Services Corp.",
+   "pages": 1,
+   "rapports": [],
+   "recherche": "HERBERT",
+   "revenus_firmes": null,
+   "sujets": [],
+   "total": null
+  },
   "BKD": {
    "base": "firmes",
    "complet": true,
@@ -82,6 +96,40 @@
    ],
    "total": 40000.0
   },
+  "BKV": {
+   "base": "firmes",
+   "complet": true,
+   "firmes": 1,
+   "lu": "2026-12-15T11:00:31+00:00",
+   "moins_de_5000": 0,
+   "nom": "BKV Corp",
+   "pages": 1,
+   "rapports": [
+    {
+     "client": "BKV CORPORATION",
+     "montant": 60000.0,
+     "poste": "2026-10-20",
+     "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+     "sans_activite": false,
+     "soi_meme": false,
+     "sujets": [
+      "TAX"
+     ],
+     "type": "Q3",
+     "url": "https://lda.gov/filings/public/filing/f7d7a9ad-a101-4e52-868f-137f0454af96/print/",
+     "uuid": "f7d7a9ad-a101-4e52-868f-137f0454af96"
+    }
+   ],
+   "recherche": "BKV",
+   "revenus_firmes": 60000.0,
+   "sujets": [
+    {
+     "code": "TAX",
+     "nom": "Fiscalité (impôts)"
+    }
+   ],
+   "total": 60000.0
+  },
   "BZAI": {
    "base": null,
    "complet": true,
@@ -95,6 +143,99 @@
    "revenus_firmes": null,
    "sujets": [],
    "total": null
+  },
+  "CLF": {
+   "base": "compagnie",
+   "complet": true,
+   "firmes": 2,
+   "lu": "2026-12-15T11:00:31+00:00",
+   "moins_de_5000": 0,
+   "nom": "CLEVELAND-CLIFFS INC.",
+   "pages": 1,
+   "rapports": [
+    {
+     "client": "CLEVELAND-CLIFFS INC",
+     "montant": 590000.0,
+     "poste": "2026-10-19",
+     "registrant": "CLEVELAND-CLIFFS INC.",
+     "sans_activite": false,
+     "soi_meme": true,
+     "sujets": [
+      "CAW",
+      "ENG",
+      "TAX",
+      "TRA",
+      "TRD"
+     ],
+     "type": "Q3",
+     "url": "https://lda.gov/filings/public/filing/abc86594-ef30-48e7-b14b-d39d32deb71a/print/",
+     "uuid": "abc86594-ef30-48e7-b14b-d39d32deb71a"
+    },
+    {
+     "client": "CLEVELAND-CLIFFS INC.",
+     "montant": 180000.0,
+     "poste": "2026-10-19",
+     "registrant": "CONTINENTAL STRATEGY, LLC",
+     "sans_activite": false,
+     "soi_meme": false,
+     "sujets": [
+      "TRD"
+     ],
+     "type": "Q3",
+     "url": "https://lda.gov/filings/public/filing/96523ea4-8ee3-4780-88ff-7815132f3370/print/",
+     "uuid": "96523ea4-8ee3-4780-88ff-7815132f3370"
+    },
+    {
+     "client": "CLEVELAND-CLIFFS INC.",
+     "montant": 60000.0,
+     "poste": "2026-10-13",
+     "registrant": "THE WESSEL GROUP INCORPORATED",
+     "sans_activite": false,
+     "soi_meme": false,
+     "sujets": [
+      "MAN",
+      "MAR",
+      "TAX",
+      "TRD"
+     ],
+     "type": "Q3",
+     "url": "https://lda.gov/filings/public/filing/1f690f13-43d8-46bb-b9a1-dad772777b1c/print/",
+     "uuid": "1f690f13-43d8-46bb-b9a1-dad772777b1c"
+    }
+   ],
+   "recherche": "CLEVELAND",
+   "revenus_firmes": 240000.0,
+   "sujets": [
+    {
+     "code": "TRD",
+     "nom": "Commerce (intérieur et extérieur)"
+    },
+    {
+     "code": "TAX",
+     "nom": "Fiscalité (impôts)"
+    },
+    {
+     "code": "CAW",
+     "nom": "Qualité de l'air et de l'eau"
+    },
+    {
+     "code": "ENG",
+     "nom": "Énergie et nucléaire"
+    },
+    {
+     "code": "MAN",
+     "nom": "Fabrication"
+    },
+    {
+     "code": "MAR",
+     "nom": "Maritime, navigation et pêches"
+    },
+    {
+     "code": "TRA",
+     "nom": "Transports"
+    }
+   ],
+   "total": 590000.0
   },
   "CLW": {
    "base": "firmes",
@@ -400,11 +541,53 @@
    ],
    "total": 240000.0
   },
+  "LVWR": {
+   "base": null,
+   "complet": true,
+   "firmes": 0,
+   "lu": "2026-12-15T11:00:31+00:00",
+   "moins_de_5000": 0,
+   "nom": "LiveWire Group, Inc.",
+   "pages": 1,
+   "rapports": [],
+   "recherche": "LIVEWIRE",
+   "revenus_firmes": null,
+   "sujets": [],
+   "total": null
+  },
+  "MGN": {
+   "base": null,
+   "complet": true,
+   "firmes": 0,
+   "lu": "2026-12-15T11:00:31+00:00",
+   "moins_de_5000": 0,
+   "nom": "Megan Holdings Ltd.",
+   "pages": 1,
+   "rapports": [],
+   "recherche": "MEGAN",
+   "revenus_firmes": null,
+   "sujets": [],
+   "total": null
+  },
+  "MSS": {
+   "base": null,
+   "complet": true,
+   "firmes": 0,
+   "lu": "2026-12-15T11:00:31+00:00",
+   "moins_de_5000": 0,
+   "nom": "Maison Solutions Inc.",
+   "pages": 1,
+   "rapports": [],
+   "recherche": "MAISON",
+   "revenus_firmes": null,
+   "sujets": [],
+   "total": null
+  },
   "MTDR": {
    "base": null,
    "complet": true,
    "firmes": 0,
-   "lu": "2026-11-07T10:20:19+00:00",
+   "lu": "2026-12-15T11:00:31+00:00",
    "moins_de_5000": 0,
    "nom": "Matador Resources Co",
    "pages": 1,
@@ -456,6 +639,20 @@
    "sujets": [],
    "total": null
   },
+  "TOON": {
+   "base": null,
+   "complet": true,
+   "firmes": 0,
+   "lu": "2026-12-15T11:00:31+00:00",
+   "moins_de_5000": 0,
+   "nom": "Kartoon Studios, Inc.",
+   "pages": 1,
+   "rapports": [],
+   "recherche": "KARTOON",
+   "revenus_firmes": null,
+   "sujets": [],
+   "total": null
+  },
   "TROX": {
    "base": "firmes",
    "complet": true,
@@ -499,6 +696,84 @@
     }
    ],
    "total": 60000.0
+  },
+  "UEC": {
+   "base": "compagnie",
+   "complet": true,
+   "firmes": 2,
+   "lu": "2026-12-15T11:00:31+00:00",
+   "moins_de_5000": 0,
+   "nom": "URANIUM ENERGY CORP",
+   "pages": 1,
+   "rapports": [
+    {
+     "client": "URANIUM ENERGY CORP",
+     "montant": 200000.0,
+     "poste": "2026-10-18",
+     "registrant": "URANIUM ENERGY CORP",
+     "sans_activite": false,
+     "soi_meme": true,
+     "sujets": [
+      "BUD",
+      "DEF",
+      "ENG",
+      "NAT"
+     ],
+     "type": "Q3",
+     "url": "https://lda.gov/filings/public/filing/1fe20b43-ae5f-460a-b0f0-4d323442ef0a/print/",
+     "uuid": "1fe20b43-ae5f-460a-b0f0-4d323442ef0a"
+    },
+    {
+     "client": "URANIUM ENERGY CORPORATION",
+     "montant": 120000.0,
+     "poste": "2026-10-19",
+     "registrant": "BALLARD PARTNERS",
+     "sans_activite": false,
+     "soi_meme": false,
+     "sujets": [
+      "ENG"
+     ],
+     "type": "Q3",
+     "url": "https://lda.gov/filings/public/filing/adee08a0-ec12-48b3-9c3e-e58d7a478061/print/",
+     "uuid": "adee08a0-ec12-48b3-9c3e-e58d7a478061"
+    },
+    {
+     "client": "URANIUM ENERGY CORPORATION",
+     "montant": 30000.0,
+     "poste": "2026-10-20",
+     "registrant": "BLANK ROME GOVERNMENT RELATIONS",
+     "sans_activite": false,
+     "soi_meme": false,
+     "sujets": [
+      "BUD",
+      "ENG"
+     ],
+     "type": "Q3",
+     "url": "https://lda.gov/filings/public/filing/73dd1b5f-4322-47ef-bd1c-651ba940e69d/print/",
+     "uuid": "73dd1b5f-4322-47ef-bd1c-651ba940e69d"
+    }
+   ],
+   "recherche": "URANIUM",
+   "revenus_firmes": 150000.0,
+   "sujets": [
+    {
+     "code": "ENG",
+     "nom": "Énergie et nucléaire"
+    },
+    {
+     "code": "BUD",
+     "nom": "Budget et crédits"
+    },
+    {
+     "code": "DEF",
+     "nom": "Défense"
+    },
+    {
+     "code": "NAT",
+     "nom": "Ressources naturelles"
+    }
+   ],
+   "total": 200000.0
   },
   "UVV": {
    "base": "firmes",

@@ -15570,6 +15570,54 @@
   "badge": "officiel",
   "category": "gouvernement",
   "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-15T11:03:19+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "campagne": "8126L",
+   "composant": "AIR BAGS",
+   "consequence": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants, resulting in serious injury or death.",
+   "constructeur": "Mazda North American Operations",
+   "defaut": "Mazda North American Operations (Mazda) is recalling certain 2003-2008 Mazda 6, 2006-2007 Mazdaspeed6, 2004-2006 MPV, and 2004-2011 RX-8 vehicles equipped with certain Takata front passenger air bag inflators installed as replacement parts under a prior recall. The inflators may rupture due to propellant degradation occurring after long-term exposure to high absolute humidity, high temperatures, and high temperature cycling.",
+   "numero": "26V809000",
+   "sorte": "Vehicle",
+   "sujet": "Front Passenger Air Bag Inflator May Rupture",
+   "unites": 142024
+  },
+  "direction": -1,
+  "entities": [
+   "Mazda North American Operations"
+  ],
+  "id": "nhtsa:26V809000",
+  "kind": "rappel",
+  "notes": [],
+  "occurred_on": "2026-12-10",
+  "official_id": "26V809000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V809000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-12-10",
+  "sha256": "98f99336eb128efa2e2dfb3c7857ca9b6ea19fe49061994df0ba80ffb91c2447",
+  "source": "nhtsa",
+  "tickers": [],
+  "title": "Rappel de Mazda North American Operations : 142 024 véhicules — « Front Passenger Air Bag Inflator May Rupture »"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
    "action_officielle": true,
    "champs_requis": true,
    "date_de_l_adresse_concorde": true,
@@ -41702,6 +41750,116 @@
    "source_officielle": true,
    "symboles_valides": true
   },
+  "collected_at": "2026-12-15T11:03:19+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "anciennes_empreintes": [
+    "6fa34cff74007d92c3d8c95cf9fb218cb401e21f03262e68c7792a718a79c2f6"
+   ],
+   "campagne": "26S84",
+   "composant": "ENGINE AND ENGINE COOLING",
+   "consequence": "A carbon monoxide leak inside the cabin increases the risk of injury or death from carbon monoxide poisoning.",
+   "constructeur": "Ford Motor Company",
+   "defaut": "Ford Motor Company (Ford) is recalling certain 2020–2022 Escape and 2021-2024 Bronco Sport vehicles equipped with 1.5L engines. The catalytic converter may develop cracks and allow carbon monoxide to leak inside the vehicle cabin, especially when the vehicle sits idling.",
+   "numero": "26V782000",
+   "sorte": "Vehicle",
+   "sujet": "Carbon Monoxide May Enter Passenger Cabin",
+   "unites": 704152
+  },
+  "direction": -1,
+  "entities": [
+   "Ford Motor Company"
+  ],
+  "id": "nhtsa:26V782000",
+  "kind": "rappel",
+  "notes": [
+   "Document modifié à la source depuis la 1re lecture."
+  ],
+  "occurred_on": "2026-11-24",
+  "official_id": "26V782000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V782000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-11-24",
+  "sha256": "5f6815d8e4e49365a064cc14e00bd8f5b2e412a11550e79bd30a55205688951f",
+  "source": "nhtsa",
+  "tickers": [
+   "F"
+  ],
+  "title": "Rappel de Ford Motor Company : 704 152 véhicules — « Carbon Monoxide May Enter Passenger Cabin »"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-15T11:03:19+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "anciennes_empreintes": [
+    "766013a531d620b919e3c9c6965332c9f098a2023fb0d8c5a9e86fe339b2d5e0"
+   ],
+   "campagne": "26C53",
+   "composant": "EXTERIOR LIGHTING",
+   "consequence": "An inoperative low beam may reduce the driver's visibility or make the vehicle less visible to other drivers, increasing the risk of a crash.",
+   "constructeur": "Ford Motor Company",
+   "defaut": "Ford Motor Company (Ford) is recalling certain 2026-2027 Explorer vehicles. The left-side low beam headlight may become inoperative. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+   "numero": "26V774000",
+   "sorte": "Vehicle",
+   "sujet": "Low Beam Headlight Failure/FMVSS 108",
+   "unites": 15356
+  },
+  "direction": -1,
+  "entities": [
+   "Ford Motor Company"
+  ],
+  "id": "nhtsa:26V774000",
+  "kind": "rappel",
+  "notes": [
+   "Document modifié à la source depuis la 1re lecture."
+  ],
+  "occurred_on": "2026-11-24",
+  "official_id": "26V774000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V774000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-11-24",
+  "sha256": "e4335c634601f8590600a57254a5e7b323893a22dbaa9b57ecb1698b4ffb44b7",
+  "source": "nhtsa",
+  "tickers": [
+   "F"
+  ],
+  "title": "Rappel de Ford Motor Company : 15 356 véhicules — « Low Beam Headlight Failure/FMVSS 108 »"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
   "collected_at": "2026-12-05T12:08:04+00:00",
   "confirmations": [],
   "currency": "USD",
@@ -41734,106 +41892,6 @@
    "F"
   ],
   "title": "Rappel de Ford Motor Company : 56 384 véhicules — « Connecting Rod May Break and Cause Engine Failure »"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_rappel": true,
-   "nombre_plausible": true,
-   "numero_de_rappel_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T11:07:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "campagne": "26C53",
-   "composant": "EXTERIOR LIGHTING",
-   "consequence": "An inoperative low beam may reduce the driver's visibility or make the vehicle less visible to other drivers, increasing the risk of a crash.",
-   "constructeur": "Ford Motor Company",
-   "defaut": "Ford Motor Company (Ford) is recalling certain 2026-2027 Explorer vehicles. The left-side low beam headlight may become inoperative. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
-   "numero": "26V774000",
-   "sorte": "Vehicle",
-   "sujet": "Low Beam Headlight Failure/FMVSS 108",
-   "unites": 15356
-  },
-  "direction": -1,
-  "entities": [
-   "Ford Motor Company"
-  ],
-  "id": "nhtsa:26V774000",
-  "kind": "rappel",
-  "notes": [],
-  "occurred_on": "2026-11-24",
-  "official_id": "26V774000",
-  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V774000",
-  "parser_version": "nhtsa-1",
-  "published_on": "2026-11-24",
-  "sha256": "766013a531d620b919e3c9c6965332c9f098a2023fb0d8c5a9e86fe339b2d5e0",
-  "source": "nhtsa",
-  "tickers": [
-   "F"
-  ],
-  "title": "Rappel de Ford Motor Company : 15 356 véhicules — « Low Beam Headlight Failure/FMVSS 108 »"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_rappel": true,
-   "nombre_plausible": true,
-   "numero_de_rappel_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T12:02:57+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "campagne": "26S84",
-   "composant": "ENGINE AND ENGINE COOLING",
-   "consequence": "A carbon monoxide leak inside the cabin increases the risk of injury or death from carbon monoxide poisoning.",
-   "constructeur": "Ford Motor Company",
-   "defaut": "Ford Motor Company (Ford) is recalling certain 2020–2022 Escape and 2021-2024 Bronco Sport vehicles equipped with 1.5L engines. The catalytic converter may develop cracks and allow carbon monoxide to leak inside the vehicle cabin, especially when the vehicle sits idling.",
-   "numero": "26V782000",
-   "sorte": "Vehicle",
-   "sujet": "Carbon Monoxide May Enter Passenger Cabin",
-   "unites": 704152
-  },
-  "direction": -1,
-  "entities": [
-   "Ford Motor Company"
-  ],
-  "id": "nhtsa:26V782000",
-  "kind": "rappel",
-  "notes": [],
-  "occurred_on": "2026-11-24",
-  "official_id": "26V782000",
-  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V782000",
-  "parser_version": "nhtsa-1",
-  "published_on": "2026-11-24",
-  "sha256": "6fa34cff74007d92c3d8c95cf9fb218cb401e21f03262e68c7792a718a79c2f6",
-  "source": "nhtsa",
-  "tickers": [
-   "F"
-  ],
-  "title": "Rappel de Ford Motor Company : 704 152 véhicules — « Carbon Monoxide May Enter Passenger Cabin »"
  },
  {
   "amount_max": null,
@@ -53798,100 +53856,6 @@
    "F"
   ],
   "title": "Rappel de Ford Motor Company : 33 578 véhicules — « Map Lights May Remain Illuminated/FMVSS 101 »"
- },
- {
-  "amount_max": 113748477.0,
-  "amount_min": 113748477.0,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "contrat_federal": true,
-   "date_de_signature_lue": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "fournisseur_lu": true,
-   "lien_de_la_fiche_du_contrat": true,
-   "montant_coherent": true,
-   "seuil_de_100_millions": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-31T09:58:36+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Department of Homeland Security",
-   "debut": "2026-10-29",
-   "description": "DESIGN BUILD RECAPITALIZE BASE KODIAK WATERLINES",
-   "details": [
-    [
-     "Fournisseur",
-     "GILBANE FEDERAL"
-    ],
-    [
-     "Ministère ou agence",
-     "Department of Homeland Security"
-    ],
-    [
-     "Sous-agence",
-     "U.S. Coast Guard"
-    ],
-    [
-     "Sommes engagées",
-     "113,7 M$"
-    ],
-    [
-     "Signé le",
-     "2026-10-29"
-    ],
-    [
-     "Type",
-     "commande dans un contrat-cadre"
-    ],
-    [
-     "Description",
-     "DESIGN BUILD RECAPITALIZE BASE KODIAK WATERLINES"
-    ],
-    [
-     "Numéro",
-     "70ZS0327FKODI0002"
-    ]
-   ],
-   "fournisseur": "GILBANE FEDERAL",
-   "id": "CONT_AWD_70ZS0327FKODI0002_7008_70Z04723DPCNI0007_7008",
-   "modifie_le": "2026-10-29 18:40:53",
-   "montant": 113748477.0,
-   "numero": "70ZS0327FKODI0002",
-   "plafond": 113748477.0,
-   "signe_le": "2026-10-29",
-   "societe_mere": "GILBANE FEDERAL",
-   "sous_agence": "U.S. Coast Guard",
-   "type": "DELIVERY ORDER",
-   "uei": "WHB7C12ADS35"
-  },
-  "direction": 0,
-  "entities": [
-   "GILBANE FEDERAL",
-   "Department of Homeland Security"
-  ],
-  "id": "usaspending:CONT_AWD_70ZS0327FKODI0002_7008_70Z04723DPCNI0007_7008",
-  "kind": "contrat_federal_us",
-  "notes": [
-   "Date de publication : le jour où Radar a vu le contrat pour la 1re fois (USAspending ne date pas la mise en ligne).",
-   "Montant : les sommes engagées (« obligations ») à la lecture ; le plafond, si toutes les options sont levées, est dans les détails."
-  ],
-  "occurred_on": "2026-10-29",
-  "official_id": "CONT_AWD_70ZS0327FKODI0002_7008_70Z04723DPCNI0007_7008",
-  "official_url": "https://www.usaspending.gov/award/CONT_AWD_70ZS0327FKODI0002_7008_70Z04723DPCNI0007_7008",
-  "parser_version": "usaspending-1",
-  "published_on": "2026-10-31",
-  "sha256": "7d97653f0b3027d08a26ebde03223f90bc5847b6b583ab57347351814d76b852",
-  "source": "usaspending",
-  "tickers": [],
-  "title": "Contrat fédéral américain de 113,7 M$ : GILBANE FEDERAL (Sécurité intérieure)"
  },
  {
   "amount_max": null,
