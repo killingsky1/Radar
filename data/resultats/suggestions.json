@@ -4336,7 +4336,7 @@
    ],
    "symbole": "ARR",
    "taille": "petite",
-   "vue": "2026-12-12"
+   "vue": "2026-12-15"
   },
   {
    "entree": "2026-11-21T03:15:08+00:00",
@@ -5563,6 +5563,84 @@
     }
    ],
    "symbole": "LFMD",
+   "taille": "petite",
+   "vue": "2026-12-15"
+  },
+  {
+   "entree": "2026-12-15T12:59:08+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "Braemar Hotels & Resorts Inc.",
+   "note10": 9.8,
+   "note10_sans_bonus": 9.8,
+   "note10_sans_taille": 8.2,
+   "sens": "ecartee",
+   "signaux": [
+    {
+     "facteurs": [
+      "PDG, directeur financier ou président du conseil",
+      "Groupe d'achats",
+      "Petite compagnie"
+     ],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    }
+   ],
+   "symbole": "BHR",
+   "taille": "petite",
+   "vue": "2026-12-15"
+  },
+  {
+   "entree": "2026-12-15T12:59:08+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "Perspective Therapeutics, Inc.",
+   "note10": 8.1,
+   "note10_sans_bonus": 8.1,
+   "note10_sans_taille": 7.0,
+   "sens": "ecartee",
+   "signaux": [
+    {
+     "facteurs": [
+      "PDG, directeur financier ou président du conseil",
+      "Groupe d'achats",
+      "Petite compagnie"
+     ],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    }
+   ],
+   "symbole": "CATX",
+   "taille": "petite",
+   "vue": "2026-12-15"
+  },
+  {
+   "entree": "2026-12-15T12:59:08+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "WW INTERNATIONAL, INC.",
+   "note10": 7.9,
+   "note10_sans_bonus": 7.9,
+   "note10_sans_taille": 7.0,
+   "sens": "ecartee",
+   "signaux": [
+    {
+     "facteurs": [
+      "PDG, directeur financier ou président du conseil",
+      "Groupe d'achats",
+      "Petite compagnie"
+     ],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    }
+   ],
+   "symbole": "WW",
    "taille": "petite",
    "vue": "2026-12-15"
   }

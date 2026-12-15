@@ -151,18 +151,14 @@
      62447886,
      "2026-11-16"
     ],
-    "prix": [
-     "20261016",
-     0.54
-    ],
+    "raison": "pas de prix de la SEC ni de prix de formulaire 4 utilisable depuis 60 jours",
     "seuils": {
      "mois": "202610",
      "p30": 1918.79,
      "p70": 12224.06
     },
     "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 33.7
+    "taille": null
    }
   },
   {
@@ -213,8 +209,8 @@
      "2026-11-02"
     ],
     "prix": [
-     "20261113",
-     0.47
+     "20261130",
+     1.67
     ],
     "seuils": {
      "mois": "202610",
@@ -223,7 +219,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 96.5
+    "valeur_m": 343.0
    }
   },
   {
@@ -290,8 +286,8 @@
      "2026-11-09"
     ],
     "prix": [
-     "20261113",
-     0.16
+     "20261127",
+     0.11
     ],
     "seuils": {
      "mois": "202610",
@@ -300,7 +296,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 16.8
+    "valeur_m": 11.5
    }
   },
   {
@@ -355,8 +351,8 @@
      "2026-08-13"
     ],
     "prix": [
-     "20261112",
-     0.19
+     "20261130",
+     0.16
     ],
     "seuils": {
      "mois": "202610",
@@ -365,7 +361,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 27.5
+    "valeur_m": 23.2
    }
   },
   {
@@ -411,8 +407,8 @@
      "2026-11-27"
     ],
     "prix": [
-     "20261020",
-     9.99
+     "20261130",
+     10.03
     ],
     "seuils": {
      "mois": "202610",
@@ -421,7 +417,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 312.4
+    "valeur_m": 313.6
    }
   },
   {
@@ -480,8 +476,8 @@
      "2026-12-04"
     ],
     "prix": [
-     "20261113",
-     1.03
+     "20261130",
+     0.94
     ],
     "seuils": {
      "mois": "202610",
@@ -490,7 +486,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 110.2
+    "valeur_m": 100.6
    }
   },
   {
@@ -557,8 +553,8 @@
      "2026-09-09"
     ],
     "prix": [
-     "20261113",
-     0.93
+     "20261130",
+     0.29
     ],
     "seuils": {
      "mois": "202610",
@@ -567,7 +563,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 7.8
+    "valeur_m": 2.4
    }
   },
   {
@@ -613,8 +609,8 @@
      "2026-11-06"
     ],
     "prix": [
-     "20261109",
-     2.24
+     "20261123",
+     1.53
     ],
     "seuils": {
      "mois": "202610",
@@ -623,7 +619,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 17.8
+    "valeur_m": 12.2
    }
   },
   {
@@ -686,8 +682,8 @@
      "2026-08-04"
     ],
     "prix": [
-     "20261112",
-     0.55
+     "20261125",
+     0.27
     ],
     "seuils": {
      "mois": "202610",
@@ -696,7 +692,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 15.5
+    "valeur_m": 7.6
    }
   },
   {
@@ -763,8 +759,8 @@
      "2026-11-10"
     ],
     "prix": [
-     "20261112",
-     16.78
+     "20261130",
+     15.31
     ],
     "seuils": {
      "mois": "202610",
@@ -773,7 +769,7 @@
     },
     "source_actions": "companyconcept",
     "taille": "petite",
-    "valeur_m": 698.6
+    "valeur_m": 637.4
    }
   }
  ],
@@ -886,8 +882,8 @@
      "2026-11-13"
     ],
     "prix": [
-     "20261113",
-     0.75
+     "20261130",
+     1.06
     ],
     "seuils": {
      "mois": "202610",
@@ -896,7 +892,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 39.2
+    "valeur_m": 55.4
    }
   },
   {
@@ -1001,6 +997,157 @@
     "moins": 1.0,
     "plus": 1.0
    },
+   "contexte": [
+    {
+     "id": "sec_rachats:0001104659-26-131666",
+     "pourquoi": "Annonce de rachat d'actions : un plafond autorisé, pas un achat fait. L'étude d'Ikenberry, Lakonishok et Vermaelen (annonces de 1980 à 1990) trouve +12,1 % sur 4 ans par rapport à des actions comparables, mais surtout pour les actions bon marché (+45,3 %) et rien pour les actions chères."
+    },
+    {
+     "id": "sec_8k:0001574085-26-000191",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_8k:0001104659-26-125156",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_8k:0001574085-26-000162",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_13dg:0001398344-26-019197",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    }
+   ],
+   "depot_recent": "2026-12-01",
+   "depuis": "2026-12-15T12:59:08+00:00",
+   "derniere_info": "2026-12-03",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 14,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001104659-26-133485:P",
+       "points": 5.7,
+       "regle": "achat_dirigeant",
+       "temps": 0.724
+      },
+      {
+       "age": 14,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001104659-26-133376:P",
+       "points": 5.7,
+       "regle": "achat_dirigeant",
+       "temps": 0.724
+      },
+      {
+       "age": 12,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001104659-26-134466:P",
+       "points": 3.98,
+       "regle": "achat_dirigeant",
+       "temps": 0.758
+      },
+      {
+       "age": 14,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001104659-26-133377:P",
+       "points": 3.8,
+       "regle": "achat_dirigeant",
+       "temps": 0.724
+      }
+     ],
+     "points": 5.7,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "Braemar Hotels & Resorts Inc.",
+   "note10": 9.8,
+   "note10_sans_bonus": 9.8,
+   "note10_sans_taille": 8.2,
+   "plus": 5.7,
+   "recent": false,
+   "score": 5.7,
+   "symbole": "BHR",
+   "taille": {
+    "actions": [
+     68679318,
+     "2026-11-03"
+    ],
+    "prix": [
+     "20261124",
+     1.42
+    ],
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 97.5
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
    "contexte": [],
    "depot_recent": "2026-11-25",
    "depuis": "2026-11-26T04:11:12+00:00",
@@ -1071,8 +1218,8 @@
      "2026-11-12"
     ],
     "prix": [
-     "20261022",
-     3.68
+     "20261125",
+     1.6119
     ],
     "seuils": {
      "mois": "202610",
@@ -1080,8 +1227,9 @@
      "p70": 12224.06
     },
     "source_actions": "frames",
+    "source_prix": "formulaire 4",
     "taille": "petite",
-    "valeur_m": 41.5
+    "valeur_m": 18.2
    }
   },
   {
@@ -1136,8 +1284,8 @@
      "2026-11-11"
     ],
     "prix": [
-     "20261211",
-     0.91
+     "20261118",
+     1.03
     ],
     "seuils": {
      "mois": "202610",
@@ -1145,9 +1293,8 @@
      "p70": 12224.06
     },
     "source_actions": "frames",
-    "source_prix": "formulaire 4",
     "taille": "petite",
-    "valeur_m": 6.1
+    "valeur_m": 6.9
    }
   },
   {
@@ -1305,8 +1452,8 @@
      "2026-11-02"
     ],
     "prix": [
-     "20261112",
-     0.48
+     "20261127",
+     0.81
     ],
     "seuils": {
      "mois": "202610",
@@ -1315,7 +1462,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 24.1
+    "valeur_m": 40.7
    }
   },
   {
@@ -1408,8 +1555,8 @@
      "2026-11-10"
     ],
     "prix": [
-     "20261112",
-     3.41
+     "20261130",
+     2.12
     ],
     "seuils": {
      "mois": "202610",
@@ -1418,110 +1565,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 56.1
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [],
-   "depot_recent": "2026-12-11",
-   "depuis": "2026-12-01T07:13:42+00:00",
-   "derniere_info": "2026-12-11",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 4,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0002141866-26-000010:P",
-       "points": 4.1,
-       "regle": "achat_dirigeant",
-       "temps": 0.912
-      },
-      {
-       "age": 25,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001782810-26-000013:P",
-       "points": 2.53,
-       "regle": "achat_dirigeant",
-       "temps": 0.561
-      },
-      {
-       "age": 27,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001782810-26-000011:P",
-       "points": 2.41,
-       "regle": "achat_dirigeant",
-       "temps": 0.536
-      }
-     ],
-     "points": 4.1,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "TEAM INC",
-   "note10": 8.4,
-   "note10_sans_bonus": 8.4,
-   "note10_sans_taille": 7.3,
-   "plus": 4.1,
-   "recent": true,
-   "score": 4.1,
-   "symbole": "TISI",
-   "taille": {
-    "actions": [
-     4609901,
-     "2026-11-10"
-    ],
-    "prix": [
-     "20261109",
-     21.39
-    ],
-    "seuils": {
-     "mois": "202610",
-     "p30": 1918.79,
-     "p70": 12224.06
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 98.6
+    "valeur_m": 34.9
    }
   },
   {
@@ -1635,8 +1679,8 @@
      "2026-11-09"
     ],
     "prix": [
-     "20261113",
-     3.02
+     "20261130",
+     2.0
     ],
     "seuils": {
      "mois": "202610",
@@ -1645,7 +1689,104 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 33.0
+    "valeur_m": 21.9
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [
+    {
+     "id": "sec_13dg:0001193125-26-458595",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    },
+    {
+     "id": "sec_13dg:0000093751-26-000703",
+     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
+    }
+   ],
+   "depot_recent": "2026-11-12",
+   "depuis": "2026-12-15T12:59:08+00:00",
+   "derniere_info": "2026-11-13",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 33,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001193125-26-457093:P",
+       "points": 3.67,
+       "regle": "achat_dirigeant",
+       "temps": 0.467
+      },
+      {
+       "age": 32,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001193125-26-459395:P",
+       "points": 2.51,
+       "regle": "achat_dirigeant",
+       "temps": 0.477
+      }
+     ],
+     "points": 3.67,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "Perspective Therapeutics, Inc.",
+   "note10": 8.1,
+   "note10_sans_bonus": 8.1,
+   "note10_sans_taille": 7.0,
+   "plus": 3.67,
+   "recent": false,
+   "score": 3.67,
+   "symbole": "CATX",
+   "taille": {
+    "actions": [
+     120758815,
+     "2026-11-04"
+    ],
+    "prix": [
+     "20261120",
+     0.78
+    ],
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 94.2
    }
   },
   {
@@ -1881,8 +2022,8 @@
      "2026-11-04"
     ],
     "prix": [
-     "20261112",
-     1.61
+     "20261130",
+     1.75
     ],
     "seuils": {
      "mois": "202610",
@@ -1891,7 +2032,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 56.8
+    "valeur_m": 61.7
    }
   },
   {
@@ -2025,9 +2166,10 @@
      179442235,
      "2026-10-31"
     ],
+    "note": "Prix de l'ancien code du titre (CUSIP 816307300), vu jusqu'au 16 novembre 2026 : le nouveau code, vu dès le 18 novembre 2026, est arrivé après les actions déclarées au 31 octobre 2026 (regroupement ou fractionnement d'actions possible).",
     "prix": [
-     "20261102",
-     0.36
+     "20261116",
+     0.44
     ],
     "seuils": {
      "mois": "202610",
@@ -2036,7 +2178,95 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 64.6
+    "valeur_m": 79.0
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [],
+   "depot_recent": "2026-11-10",
+   "depuis": "2026-12-15T12:59:08+00:00",
+   "derniere_info": "2026-11-10",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 35,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001193125-26-455833:P",
+       "points": 3.51,
+       "regle": "achat_dirigeant",
+       "temps": 0.445
+      },
+      {
+       "age": 35,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001193125-26-455831:P",
+       "points": 2.34,
+       "regle": "achat_dirigeant",
+       "temps": 0.445
+      }
+     ],
+     "points": 3.51,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "WW INTERNATIONAL, INC.",
+   "note10": 7.9,
+   "note10_sans_bonus": 7.9,
+   "note10_sans_taille": 7.0,
+   "plus": 3.51,
+   "recent": false,
+   "score": 3.51,
+   "symbole": "WW",
+   "taille": {
+    "actions": [
+     9998760,
+     "2026-10-29"
+    ],
+    "prix": [
+     "20261124",
+     7.76
+    ],
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 77.6
    }
   },
   {
@@ -2096,8 +2326,8 @@
      "2026-11-23"
     ],
     "prix": [
-     "20261112",
-     0.24
+     "20261130",
+     2.97
     ],
     "seuils": {
      "mois": "202610",
@@ -2106,7 +2336,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 1.3
+    "valeur_m": 16.1
    }
   },
   {
@@ -2161,8 +2391,8 @@
      "2026-11-10"
     ],
     "prix": [
-     "20261113",
-     3.49
+     "20261130",
+     3.22
     ],
     "seuils": {
      "mois": "202610",
@@ -2171,7 +2401,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 13.2
+    "valeur_m": 12.1
    }
   },
   {
@@ -2243,8 +2473,8 @@
      "2026-11-12"
     ],
     "prix": [
-     "20261113",
-     3.85
+     "20261130",
+     3.0
     ],
     "seuils": {
      "mois": "202610",
@@ -2253,7 +2483,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 57.1
+    "valeur_m": 44.5
    }
   },
   {
@@ -2346,8 +2576,8 @@
      "2026-11-13"
     ],
     "prix": [
-     "20261113",
-     0.95
+     "20261123",
+     1.09
     ],
     "seuils": {
      "mois": "202610",
@@ -2356,7 +2586,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 22.7
+    "valeur_m": 26.0
    }
   },
   {
@@ -2411,8 +2641,8 @@
      "2026-11-12"
     ],
     "prix": [
-     "20261113",
-     2.19
+     "20261117",
+     1.9
     ],
     "seuils": {
      "mois": "202610",
@@ -2421,7 +2651,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 36.3
+    "valeur_m": 31.5
    }
   },
   {
@@ -2497,8 +2727,8 @@
      "2026-11-13"
     ],
     "prix": [
-     "20261112",
-     0.4
+     "20261127",
+     0.27
     ],
     "seuils": {
      "mois": "202610",
@@ -2507,7 +2737,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 8.0
+    "valeur_m": 5.4
    }
   },
   {
@@ -2562,8 +2792,8 @@
      "2026-11-02"
     ],
     "prix": [
-     "20261112",
-     1.59
+     "20261130",
+     1.07
     ],
     "seuils": {
      "mois": "202610",
@@ -2572,7 +2802,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 34.8
+    "valeur_m": 23.4
    }
   },
   {
@@ -2652,139 +2882,6 @@
     "taille": "petite",
     "valeur_m": 13.7
    }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [
-    {
-     "id": "sec_13dg:0001104659-26-128970",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    }
-   ],
-   "depot_recent": "2026-12-14",
-   "depuis": "2026-12-15T08:30:58+00:00",
-   "derniere_info": "2026-12-14",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 1,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001214659-26-015425:P",
-       "points": 2.93,
-       "regle": "achat_dirigeant",
-       "temps": 0.977
-      }
-     ],
-     "points": 2.93,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "ACCURAY INC",
-   "note10": 7.4,
-   "note10_sans_bonus": 7.4,
-   "note10_sans_taille": 6.6,
-   "plus": 2.93,
-   "recent": true,
-   "score": 2.93,
-   "symbole": "ARAY",
-   "taille": {
-    "actions": [
-     120161818,
-     "2026-10-31"
-    ],
-    "note": "Prix de l'ancien code du titre (CUSIP 004397105), vu jusqu'au 9 novembre 2026 : le nouveau code, vu dès le 10 novembre 2026, est arrivé après les actions déclarées au 31 octobre 2026 (regroupement ou fractionnement d'actions possible).",
-    "prix": [
-     "20261109",
-     0.11
-    ],
-    "seuils": {
-     "mois": "202610",
-     "p30": 1918.79,
-     "p70": 12224.06
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 13.2
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [
-    {
-     "id": "sec_8k:0001493152-26-051397",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    }
-   ],
-   "depot_recent": "2026-12-14",
-   "depuis": "2026-12-15T08:30:58+00:00",
-   "derniere_info": "2026-12-14",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 1,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0000912282-26-001658:P",
-       "points": 2.93,
-       "regle": "achat_dirigeant",
-       "temps": 0.977
-      }
-     ],
-     "points": 2.93,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "LifeMD, Inc.",
-   "note10": 7.4,
-   "note10_sans_bonus": 7.4,
-   "note10_sans_taille": 6.6,
-   "plus": 2.93,
-   "recent": true,
-   "score": 2.93,
-   "symbole": "LFMD",
-   "taille": {
-    "actions": [
-     48333837,
-     "2026-11-11"
-    ],
-    "prix": [
-     "20261113",
-     1.66
-    ],
-    "seuils": {
-     "mois": "202610",
-     "p30": 1918.79,
-     "p70": 12224.06
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 80.2
-   }
   }
  ],
  "evenements": {
@@ -2844,6 +2941,63 @@
     "COSM"
    ],
    "title": "Wells Fargo & Company détient 5,1 % de Cosmos Health Inc. (13G, placement passif)"
+  },
+  "sec_13dg:0000093751-26-000703": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-11T11:11:38+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 2026991.0,
+    "amendement": null,
+    "bourse": "NYSE",
+    "but_sous_evalue": null,
+    "cik_emetteur": "0000728387",
+    "cik_sujet_entete": "0000728387",
+    "date_evenement": "2026-09-30",
+    "declarant": "STATE STREET CORPORATION",
+    "extrait_but": null,
+    "nb_personnes": 1,
+    "nom_emetteur": "PERSPECTIVE THERAPEUTICS INC",
+    "pourcentage": 1.8,
+    "type": "SCHEDULE 13G",
+    "types_declarants": [
+     "HC"
+    ]
+   },
+   "direction": 0,
+   "entities": [
+    "STATE STREET CORPORATION",
+    "Perspective Therapeutics, Inc."
+   ],
+   "id": "sec_13dg:0000093751-26-000703",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-09-30",
+   "official_id": "0000093751-26-000703",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/728387/000009375126000703/0000093751-26-000703-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-10",
+   "sha256": "fadf7b8e423e047aed26e4794aadca6f494dfa1b97e05c2dd3d7c409011e3a8b",
+   "source": "sec_13dg",
+   "tickers": [
+    "CATX"
+   ],
+   "title": "STATE STREET CORPORATION détient 1,8 % de Perspective Therapeutics, Inc. (13G, placement passif)"
   },
   "sec_13dg:0000093751-26-000736": {
    "amount_max": null,
@@ -3669,64 +3823,6 @@
    ],
    "title": "Knutsen NYK Offshore Tankers AS détient 36,9 % de KNOT Offshore Partners LP (13D, intentions actives, mise à jour n° 7)"
   },
-  "sec_13dg:0001104659-26-128970": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-18T03:48:38+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 1547950.0,
-    "amendement": "4",
-    "bourse": "Nasdaq",
-    "but_sous_evalue": false,
-    "cik_emetteur": "0001138723",
-    "cik_sujet_entete": "0001138723",
-    "date_evenement": "2026-11-13",
-    "declarant": "The TCW Group, Inc., on behalf of the TCW Business Unit",
-    "extrait_but": "The ninth and tenth paragraphs of Item 4 of Amendment No. 3 are amended and restated as follows: Pursuant to the Purchase Agreement, as amended by Amendment No. 1 to the Securities Purchase Agreement, dated November 13, 2026 (the \"SPA Amendment\"), by and among the Issuer, TCW Asset Management Compan",
-    "nb_personnes": 1,
-    "nom_emetteur": "ACCURAY INC",
-    "pourcentage": 34.0,
-    "type": "SCHEDULE 13D/A",
-    "types_declarants": [
-     "CO",
-     "HC"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "The TCW Group, Inc., on behalf of the TCW Business Unit",
-    "ACCURAY INC"
-   ],
-   "id": "sec_13dg:0001104659-26-128970",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-11-13",
-   "official_id": "0001104659-26-128970",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1138723/000110465926128970/0001104659-26-128970-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-17",
-   "sha256": "a29ade382f2cf45f4690b6e05684a9bceffbe6379b7eb5441f7d65cf3f112f53",
-   "source": "sec_13dg",
-   "tickers": [
-    "ARAY"
-   ],
-   "title": "The TCW Group, Inc., on behalf of the TCW Business Unit détient 34 % de ACCURAY INC (13D, intentions actives, mise à jour n° 4)"
-  },
   "sec_13dg:0001104659-26-130660": {
    "amount_max": null,
    "amount_min": null,
@@ -3840,6 +3936,64 @@
     "DTI"
    ],
    "title": "PRIVATE MANAGEMENT GROUP INC détient 8,2 % de Drilling Tools International Corp (13G, placement passif)"
+  },
+  "sec_13dg:0001193125-26-458595": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-13T11:14:57+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 4739011.0,
+    "amendement": "4",
+    "bourse": "NYSE",
+    "but_sous_evalue": null,
+    "cik_emetteur": "0000728387",
+    "cik_sujet_entete": "0000728387",
+    "date_evenement": "2026-11-10",
+    "declarant": "Lantheus Holdings, Inc.",
+    "extrait_but": null,
+    "nb_personnes": 3,
+    "nom_emetteur": "Perspective Therapeutics, Inc.",
+    "pourcentage": 3.9,
+    "type": "SCHEDULE 13D/A",
+    "types_declarants": [
+     "CO",
+     "OO"
+    ]
+   },
+   "direction": -1,
+   "entities": [
+    "Lantheus Holdings, Inc.",
+    "Perspective Therapeutics, Inc."
+   ],
+   "id": "sec_13dg:0001193125-26-458595",
+   "kind": "sous_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-11-10",
+   "official_id": "0001193125-26-458595",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526458595/0001193125-26-458595-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-12",
+   "sha256": "d82e732b553f45a286757cd45c4d27dac9573c9b0ed3c28bba2029b349573b3c",
+   "source": "sec_13dg",
+   "tickers": [
+    "CATX"
+   ],
+   "title": "Lantheus Holdings, Inc. passe sous 5 % de Perspective Therapeutics, Inc. : il en détient maintenant 3,9 % (13D, intentions actives, mise à jour n° 4)"
   },
   "sec_13dg:0001193125-26-463732": {
    "amount_max": null,
@@ -6355,57 +6509,6 @@
    ],
    "title": "American Resources Corp : états financiers passés à ne plus croire"
   },
-  "sec_8k:0001493152-26-051397": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-11-13T11:14:41+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0000948320",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "LifeMD, Inc."
-   ],
-   "id": "sec_8k:0001493152-26-051397",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-11-09",
-   "official_id": "0001493152-26-051397",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/948320/000149315226051397/0001493152-26-051397-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-12",
-   "sha256": "83103d6b05c011358cbb901d48e0ab3d1c6ec93d3dd9c45b331a7d64f4d61695",
-   "source": "sec_8k",
-   "tickers": [
-    "LFMD"
-   ],
-   "title": "LifeMD, Inc. : contrat important signé"
-  },
   "sec_8k:0001493152-26-054465": {
    "amount_max": null,
    "amount_min": null,
@@ -8264,84 +8367,6 @@
     "OXBR"
    ],
    "title": "TIMOTHY WRENDON (CFO & Secretary) achète 79 250 actions de OXBRIDGE RE HOLDINGS Ltd"
-  },
-  "sec_form4:0000912282-26-001658:P": {
-   "amount_max": 100470.13,
-   "amount_min": 100470.13,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-12-15T08:36:30+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 69443.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0000948320",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 1.4468,
-    "proprietaires_cik": [
-     "1413987"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "LFMD",
-    "symboles_sec": [
-     "LFMD",
-     "LFMDP"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 69443.0,
-      "apres": 519443.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-12-11",
-      "hors_bourse": null,
-      "prix": 1.4468,
-      "titre_valeur": "Common Shares"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "FEBBO WILLIAM J",
-    "LifeMD, Inc."
-   ],
-   "id": "sec_form4:0000912282-26-001658:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-12-11",
-   "official_id": "0000912282-26-001658:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/948320/000091228226001658/0000912282-26-001658-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-12-14",
-   "sha256": "57455fe7742f903056af0e12d5a94a91b94433ef2c6fcd17a5e1bee0acda1159",
-   "source": "sec_form4",
-   "tickers": [
-    "LFMD"
-   ],
-   "title": "FEBBO WILLIAM J (administrateur) achète 69 443 actions de LifeMD, Inc."
   },
   "sec_form4:0000941542-26-000004:P": {
    "amount_max": 149779.23,
@@ -11406,6 +11431,325 @@
    ],
    "title": "Johnson David Richard (Chief Financial Officer) achète 30 350 actions de Drilling Tools International Corp"
   },
+  "sec_form4:0001193125-26-455831:P": {
+   "amount_max": 55125.0,
+   "amount_min": 55125.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-11T11:05:52+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 5000.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0000105319",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 11.025,
+    "proprietaires_cik": [
+     "1489980"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "WW",
+    "symboles_sec": [
+     "WW"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 5000.0,
+      "apres": 5000.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-10",
+      "hors_bourse": null,
+      "prix": 11.025,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Gavales Lisa A",
+    "WW INTERNATIONAL, INC."
+   ],
+   "id": "sec_form4:0001193125-26-455831:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-10",
+   "official_id": "0001193125-26-455831:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/105319/000119312526455831/0001193125-26-455831-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-10",
+   "sha256": "33f30f963dbdb1486d77bdea852038ac7d7624b27e5e84f055fc9b3fbef525fb",
+   "source": "sec_form4",
+   "tickers": [
+    "WW"
+   ],
+   "title": "Gavales Lisa A (administrateur) achète 5 000 actions de WW INTERNATIONAL, INC."
+  },
+  "sec_form4:0001193125-26-455833:P": {
+   "amount_max": 137625.0,
+   "amount_min": 137625.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-11T11:05:52+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 12500.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0000105319",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 11.01,
+    "proprietaires_cik": [
+     "1602724"
+    ],
+    "roles": [
+     "President and CEO"
+    ],
+    "symbole_declare": "WW",
+    "symboles_sec": [
+     "WW"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 12500.0,
+      "apres": 12500.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-10",
+      "hors_bourse": null,
+      "prix": 11.01,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "BYE STEPHEN J",
+    "WW INTERNATIONAL, INC."
+   ],
+   "id": "sec_form4:0001193125-26-455833:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-10",
+   "official_id": "0001193125-26-455833:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/105319/000119312526455833/0001193125-26-455833-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-10",
+   "sha256": "1c0d185405c2d9d7c9f275e1c7a18a84c98cc012fd3626c7dc4e9d65bb81842b",
+   "source": "sec_form4",
+   "tickers": [
+    "WW"
+   ],
+   "title": "BYE STEPHEN J (President and CEO) achète 12 500 actions de WW INTERNATIONAL, INC."
+  },
+  "sec_form4:0001193125-26-457093:P": {
+   "amount_max": 37943.1,
+   "amount_min": 37943.1,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-13T11:09:27+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 47000.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0000728387",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 0.8073,
+    "proprietaires_cik": [
+     "1535289"
+    ],
+    "roles": [
+     "Chief Executive Officer"
+    ],
+    "symbole_declare": "CATX",
+    "symboles_sec": [
+     "CATX"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 47000.0,
+      "apres": 106383.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-11",
+      "hors_bourse": null,
+      "prix": 0.8073,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Spoor Johan M.",
+    "Perspective Therapeutics, Inc."
+   ],
+   "id": "sec_form4:0001193125-26-457093:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-11",
+   "official_id": "0001193125-26-457093:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526457093/0001193125-26-457093-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-12",
+   "sha256": "fb6fdfcc8814fe633587199ecded719ecfceb84e95ff3aee8a5a6580c779d53b",
+   "source": "sec_form4",
+   "tickers": [
+    "CATX"
+   ],
+   "title": "Spoor Johan M. (Chief Executive Officer) achète 47 000 actions de Perspective Therapeutics, Inc."
+  },
+  "sec_form4:0001193125-26-459395:P": {
+   "amount_max": 34544.5,
+   "amount_min": 34544.5,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-14T10:39:25+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 41000.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0000728387",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 0.8425,
+    "proprietaires_cik": [
+     "1965071"
+    ],
+    "roles": [
+     "Chief Medical Officer"
+    ],
+    "symbole_declare": "CATX",
+    "symboles_sec": [
+     "CATX"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 6000.0,
+      "apres": 143542.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-11",
+      "hors_bourse": null,
+      "prix": 0.83,
+      "titre_valeur": "Common Stock"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 35000.0,
+      "apres": 178542.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-12",
+      "hors_bourse": null,
+      "prix": 0.8447,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Puhlmann Markus",
+    "Perspective Therapeutics, Inc."
+   ],
+   "id": "sec_form4:0001193125-26-459395:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-11",
+   "official_id": "0001193125-26-459395:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526459395/0001193125-26-459395-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-13",
+   "sha256": "fb8e20eed481cb589781eb0985aa1503d03fd1f22c2924abbe94eaf78de93a5d",
+   "source": "sec_form4",
+   "tickers": [
+    "CATX"
+   ],
+   "title": "Puhlmann Markus (Chief Medical Officer) achète 41 000 actions de Perspective Therapeutics, Inc."
+  },
   "sec_form4:0001193125-26-460560:P": {
    "amount_max": 66335.26,
    "amount_min": 66335.26,
@@ -13291,83 +13635,6 @@
    ],
    "title": "TAGLICH MICHAEL N (administrateur) achète 10 000 actions de AIR INDUSTRIES GROUP"
   },
-  "sec_form4:0001214659-26-015425:P": {
-   "amount_max": 100575.0,
-   "amount_min": 100575.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-12-15T08:35:50+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 25000.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001138723",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 4.023,
-    "proprietaires_cik": [
-     "1186680"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "ARAY",
-    "symboles_sec": [
-     "ARAY"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 25000.0,
-      "apres": 43106.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-12-10",
-      "hors_bourse": null,
-      "prix": 4.023,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "WHITTERS JOSEPH E",
-    "ACCURAY INC"
-   ],
-   "id": "sec_form4:0001214659-26-015425:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-12-10",
-   "official_id": "0001214659-26-015425:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1138723/000121465926015425/0001214659-26-015425-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-12-14",
-   "sha256": "89138d0a7c86ed2f47440998af37cd78b19daab203cd07db4b7b2d6233e5a156",
-   "source": "sec_form4",
-   "tickers": [
-    "ARAY"
-   ],
-   "title": "WHITTERS JOSEPH E (administrateur) achète 25 000 actions de ACCURAY INC"
-  },
   "sec_form4:0001284591-26-000002:P": {
    "amount_max": 1500009.14,
    "amount_min": 1500009.14,
@@ -14937,6 +15204,84 @@
     "AMS"
    ],
    "title": "Stachowiak Raymond C (Executive Chairman) achète 56 782 actions de AMERICAN SHARED HOSPITAL SERVICES"
+  },
+  "sec_form4:0001469064-26-000010:P": {
+   "amount_max": 52248.5,
+   "amount_min": 52248.5,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-20T03:20:00+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 5000.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001428205",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 10.4497,
+    "proprietaires_cik": [
+     "1469064"
+    ],
+    "roles": [
+     "CEO"
+    ],
+    "symbole_declare": "ARR",
+    "symboles_sec": [
+     "ARR",
+     "ARR-PC"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 5000.0,
+      "apres": 88386.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-19",
+      "hors_bourse": null,
+      "prix": 10.4497,
+      "titre_valeur": "Common Stock, par value $0.001 per share"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "ULM SCOTT",
+    "Armour Residential REIT, Inc."
+   ],
+   "id": "sec_form4:0001469064-26-000010:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-19",
+   "official_id": "0001469064-26-000010:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1428205/000146906426000010/0001469064-26-000010-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-19",
+   "sha256": "64066e52f822a531969652ace1deb2f2f308e34a0a909b0fb6d9e44a7b6da58a",
+   "source": "sec_form4",
+   "tickers": [
+    "ARR"
+   ],
+   "title": "ULM SCOTT (CEO) achète 5 000 actions de Armour Residential REIT, Inc."
   },
   "sec_form4:0001477932-26-007386:P": {
    "amount_max": 165000.06,
@@ -17480,6 +17825,84 @@
    ],
    "title": "BALBIRNIE BRIAN R (Director, CEO) achète 12 500 actions de ACCESS Newswire Inc."
   },
+  "sec_form4:0001698344-26-000010:P": {
+   "amount_max": 27247.25,
+   "amount_min": 27247.25,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-21T03:15:50+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 2500.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001428205",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 10.8989,
+    "proprietaires_cik": [
+     "1698344"
+    ],
+    "roles": [
+     "CFO"
+    ],
+    "symbole_declare": "ARR",
+    "symboles_sec": [
+     "ARR",
+     "ARR-PC"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 2500.0,
+      "apres": 36772.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-20",
+      "hors_bourse": null,
+      "prix": 10.8989,
+      "titre_valeur": "Common Stock, par value $0.001 per share"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Harper Gordon",
+    "Armour Residential REIT, Inc."
+   ],
+   "id": "sec_form4:0001698344-26-000010:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-20",
+   "official_id": "0001698344-26-000010:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1428205/000169834426000010/0001698344-26-000010-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-20",
+   "sha256": "dff1bdb91faba6b1cf442a89baad3b64d0ba854555899eaaa339dfbc7a3faa7b",
+   "source": "sec_form4",
+   "tickers": [
+    "ARR"
+   ],
+   "title": "Harper Gordon (CFO) achète 2 500 actions de Armour Residential REIT, Inc."
+  },
   "sec_form4:0001700266-26-000004:P": {
    "amount_max": 47000.0,
    "amount_min": 47000.0,
@@ -17710,160 +18133,6 @@
     "KMT"
    ],
    "title": "Chowbey Sanjay (President and CEO) achète 3 000 actions de KENNAMETAL INC"
-  },
-  "sec_form4:0001782810-26-000011:P": {
-   "amount_max": 96096.0,
-   "amount_min": 96096.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-19T03:32:58+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 4200.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0000318833",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 22.88,
-    "proprietaires_cik": [
-     "1782810"
-    ],
-    "roles": [
-     "Chief Executive Officer"
-    ],
-    "symbole_declare": "TISI",
-    "symboles_sec": [
-     "TISI"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 4200.0,
-      "apres": 55887.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-16",
-      "hors_bourse": null,
-      "prix": 22.88,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Hill Gary L.",
-    "TEAM INC"
-   ],
-   "id": "sec_form4:0001782810-26-000011:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-16",
-   "official_id": "0001782810-26-000011:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/318833/000178281026000011/0001782810-26-000011-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-18",
-   "sha256": "ed72106ffb5617a0ab1cd78fe6d54fec917ee82d863c16f1cbd3e21f87722fe8",
-   "source": "sec_form4",
-   "tickers": [
-    "TISI"
-   ],
-   "title": "Hill Gary L. (Chief Executive Officer) achète 4 200 actions de TEAM INC"
-  },
-  "sec_form4:0001782810-26-000013:P": {
-   "amount_max": 150000.0,
-   "amount_min": 150000.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-21T03:16:37+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 6000.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0000318833",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 25.0,
-    "proprietaires_cik": [
-     "1782810"
-    ],
-    "roles": [
-     "Chief Executive Officer"
-    ],
-    "symbole_declare": "TISI",
-    "symboles_sec": [
-     "TISI"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 6000.0,
-      "apres": 61887.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-19",
-      "hors_bourse": null,
-      "prix": 25.0,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Hill Gary L.",
-    "TEAM INC"
-   ],
-   "id": "sec_form4:0001782810-26-000013:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-19",
-   "official_id": "0001782810-26-000013:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/318833/000178281026000013/0001782810-26-000013-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-20",
-   "sha256": "bfbc6a8a76ddf0ea57b2eadbe4796bc9be2c6adaa466446ebb29a6ade2659c11",
-   "source": "sec_form4",
-   "tickers": [
-    "TISI"
-   ],
-   "title": "Hill Gary L. (Chief Executive Officer) achète 6 000 actions de TEAM INC"
   },
   "sec_form4:0001794783-26-000090:P": {
    "amount_max": 40299.5,
@@ -19697,94 +19966,6 @@
    ],
    "title": "Savoie Paul Timothy (administrateur) achète 16 000 actions de Workhorse Group Inc."
   },
-  "sec_form4:0002141866-26-000010:P": {
-   "amount_max": 275311.6,
-   "amount_min": 275311.6,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-12-15T08:35:27+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 10585.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0000318833",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 26.0096,
-    "proprietaires_cik": [
-     "2141866"
-    ],
-    "roles": [
-     "Chief Financial Officer"
-    ],
-    "symbole_declare": "TISI",
-    "symboles_sec": [
-     "TISI"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 9438.0,
-      "apres": 60238.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-12-09",
-      "hors_bourse": null,
-      "prix": 25.95,
-      "titre_valeur": "Common Stock"
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 1147.0,
-      "apres": 61385.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-12-10",
-      "hors_bourse": null,
-      "prix": 26.5,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Roeder Clinton William",
-    "TEAM INC"
-   ],
-   "id": "sec_form4:0002141866-26-000010:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-12-09",
-   "official_id": "0002141866-26-000010:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/318833/000214186626000010/0002141866-26-000010-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-12-11",
-   "sha256": "f78e1373f7089ec0bf48f4ecdb9e1949b630ddec818046ba704ac51b8a40b71f",
-   "source": "sec_form4",
-   "tickers": [
-    "TISI"
-   ],
-   "title": "Roeder Clinton William (Chief Financial Officer) achète 10 585 actions de TEAM INC"
-  },
   "sec_poursuites:34-107167": {
    "amount_max": null,
    "amount_min": null,
@@ -19934,7 +20115,7 @@
    "title": "Braemar Hotels & Resorts Inc. : nouveau programme de rachat d'actions, jusqu'à 20 M$"
   }
  },
- "genere_a": "2026-12-15T11:00:31+00:00",
+ "genere_a": "2026-12-15T12:59:08+00:00",
  "hausse": [
   {
    "bonus": {
@@ -20154,8 +20335,8 @@
      "2026-11-02"
     ],
     "prix": [
-     "20261113",
-     26.58
+     "20261118",
+     25.8
     ],
     "seuils": {
      "mois": "202610",
@@ -20164,7 +20345,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 352.1
+    "valeur_m": 341.8
    }
   },
   {
@@ -20304,8 +20485,8 @@
      "2026-11-02"
     ],
     "prix": [
-     "20261110",
-     13.97
+     "20261130",
+     10.85
     ],
     "seuils": {
      "mois": "202610",
@@ -20314,7 +20495,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 986.6
+    "valeur_m": 766.2
    }
   },
   {
@@ -20401,8 +20582,8 @@
      "2026-11-13"
     ],
     "prix": [
-     "20261113",
-     0.67
+     "20261127",
+     0.57
     ],
     "seuils": {
      "mois": "202610",
@@ -20411,7 +20592,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 256.5
+    "valeur_m": 218.2
    }
   },
   {
@@ -20516,157 +20697,6 @@
    },
    "contexte": [
     {
-     "id": "sec_rachats:0001104659-26-131666",
-     "pourquoi": "Annonce de rachat d'actions : un plafond autorisé, pas un achat fait. L'étude d'Ikenberry, Lakonishok et Vermaelen (annonces de 1980 à 1990) trouve +12,1 % sur 4 ans par rapport à des actions comparables, mais surtout pour les actions bon marché (+45,3 %) et rien pour les actions chères."
-    },
-    {
-     "id": "sec_8k:0001574085-26-000191",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_8k:0001104659-26-125156",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_8k:0001574085-26-000162",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_13dg:0001398344-26-019197",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    }
-   ],
-   "depot_recent": "2026-12-01",
-   "depuis": "2026-12-02T08:46:21+00:00",
-   "derniere_info": "2026-12-03",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 14,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001104659-26-133485:P",
-       "points": 5.7,
-       "regle": "achat_dirigeant",
-       "temps": 0.724
-      },
-      {
-       "age": 14,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001104659-26-133376:P",
-       "points": 5.7,
-       "regle": "achat_dirigeant",
-       "temps": 0.724
-      },
-      {
-       "age": 12,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001104659-26-134466:P",
-       "points": 3.98,
-       "regle": "achat_dirigeant",
-       "temps": 0.758
-      },
-      {
-       "age": 14,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001104659-26-133377:P",
-       "points": 3.8,
-       "regle": "achat_dirigeant",
-       "temps": 0.724
-      }
-     ],
-     "points": 5.7,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "Braemar Hotels & Resorts Inc.",
-   "note10": 9.8,
-   "note10_sans_bonus": 9.8,
-   "note10_sans_taille": 8.2,
-   "plus": 5.7,
-   "recent": false,
-   "score": 5.7,
-   "symbole": "BHR",
-   "taille": {
-    "actions": [
-     68679318,
-     "2026-11-03"
-    ],
-    "prix": [
-     "20261112",
-     1.65
-    ],
-    "seuils": {
-     "mois": "202610",
-     "p30": 1918.79,
-     "p70": 12224.06
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 113.3
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [
-    {
      "id": "sec_13dg:0000093751-26-000736",
      "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
     },
@@ -20744,8 +20774,8 @@
      "2026-11-02"
     ],
     "prix": [
-     "20261112",
-     37.95
+     "20261125",
+     32.25
     ],
     "seuils": {
      "mois": "202610",
@@ -20754,7 +20784,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 946.0
+    "valeur_m": 803.9
    }
   },
   {
@@ -20984,8 +21014,8 @@
      "2026-10-16"
     ],
     "prix": [
-     "20261113",
-     75.29
+     "20261123",
+     74.58
     ],
     "seuils": {
      "mois": "202610",
@@ -20994,7 +21024,7 @@
     },
     "source_actions": "frames",
     "taille": "moyenne",
-    "valeur_m": 3165.9
+    "valeur_m": 3136.0
    }
   },
   {
@@ -21072,8 +21102,8 @@
      "2026-11-11"
     ],
     "prix": [
-     "20261113",
-     2.3
+     "20261130",
+     2.11
     ],
     "seuils": {
      "mois": "202610",
@@ -21082,7 +21112,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 1015.0
+    "valeur_m": 931.1
    }
   },
   {
@@ -21413,8 +21443,8 @@
      "2026-11-03"
     ],
     "prix": [
-     "20261113",
-     52.81
+     "20261127",
+     47.94
     ],
     "seuils": {
      "mois": "202610",
@@ -21423,7 +21453,7 @@
     },
     "source_actions": "frames",
     "taille": "moyenne",
-    "valeur_m": 6535.1
+    "valeur_m": 5932.5
    }
   },
   {
@@ -21539,8 +21569,8 @@
      "2026-10-20"
     ],
     "prix": [
-     "20261103",
-     3.46
+     "20261130",
+     2.35
     ],
     "seuils": {
      "mois": "202610",
@@ -21549,7 +21579,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 552.6
+    "valeur_m": 375.3
    }
   },
   {
@@ -21638,8 +21668,8 @@
      "2026-12-08"
     ],
     "prix": [
-     "20261113",
-     6.8
+     "20261130",
+     5.98
     ],
     "seuils": {
      "mois": "202610",
@@ -21648,7 +21678,7 @@
     },
     "source_actions": "frames",
     "taille": "moyenne",
-    "valeur_m": 3370.4
+    "valeur_m": 2964.0
    }
   },
   {
@@ -22095,8 +22125,8 @@
      "2026-11-06"
     ],
     "prix": [
-     "20261113",
-     5.83
+     "20261125",
+     5.16
     ],
     "seuils": {
      "mois": "202610",
@@ -22105,7 +22135,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 1294.1
+    "valeur_m": 1145.4
    }
   },
   {
@@ -22229,8 +22259,8 @@
      "2026-10-30"
     ],
     "prix": [
-     "20261112",
-     24.59
+     "20261127",
+     22.57
     ],
     "seuils": {
      "mois": "202610",
@@ -22239,7 +22269,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 1894.3
+    "valeur_m": 1738.7
    }
   },
   {
@@ -22402,8 +22432,8 @@
      "2026-11-11"
     ],
     "prix": [
-     "20261113",
-     5.67
+     "20261130",
+     4.32
     ],
     "seuils": {
      "mois": "202610",
@@ -22412,7 +22442,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 411.1
+    "valeur_m": 313.2
    }
   },
   {
@@ -22487,8 +22517,8 @@
      "2026-10-30"
     ],
     "prix": [
-     "20261112",
-     19.24
+     "20261120",
+     17.88
     ],
     "seuils": {
      "mois": "202610",
@@ -22497,7 +22527,7 @@
     },
     "source_actions": "frames",
     "taille": "moyenne",
-    "valeur_m": 2077.8
+    "valeur_m": 1930.9
    }
   },
   {
@@ -22601,8 +22631,8 @@
      "2026-10-20"
     ],
     "prix": [
-     "20261113",
-     13.07
+     "20261130",
+     11.73
     ],
     "seuils": {
      "mois": "202610",
@@ -22611,7 +22641,99 @@
     },
     "source_actions": "frames",
     "taille": "moyenne",
-    "valeur_m": 7457.5
+    "valeur_m": 6693.0
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [],
+   "depot_recent": "2026-11-20",
+   "depuis": "2026-12-15T12:59:08+00:00",
+   "derniere_info": "2026-11-20",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 25,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001698344-26-000010:P",
+       "points": 4.42,
+       "regle": "achat_dirigeant",
+       "temps": 0.561
+      },
+      {
+       "age": 26,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001469064-26-000010:P",
+       "points": 4.32,
+       "regle": "achat_dirigeant",
+       "temps": 0.548
+      }
+     ],
+     "points": 4.42,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "Armour Residential REIT, Inc.",
+   "note10": 8.7,
+   "note10_sans_bonus": 8.7,
+   "note10_sans_taille": 7.5,
+   "plus": 4.42,
+   "recent": false,
+   "score": 4.42,
+   "symbole": "ARR",
+   "taille": {
+    "actions": [
+     148415420,
+     "2026-10-20"
+    ],
+    "prix": [
+     "20261130",
+     11.87
+    ],
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 1761.7
    }
   }
  ],
