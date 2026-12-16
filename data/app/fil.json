@@ -1,5 +1,110 @@
 [
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_document": true,
+   "non_retire": true,
+   "numero_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_du_meme_document": true
+  },
+  "collected_at": "2026-12-16T14:31:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agences": [
+    "Foreign Assets Control Office"
+   ],
+   "etape": "inspection_publique",
+   "numero": "2026-25667",
+   "numero_dans_le_texte": true,
+   "parution_prevue": "2026-12-17",
+   "sorte": "sanctions",
+   "sous_type": null,
+   "titre_officiel": "Sanctions Action",
+   "type": "Notice"
+  },
+  "direction": 0,
+  "entities": [
+   "Foreign Assets Control Office"
+  ],
+  "id": "registre_federal:2026-25667",
+  "kind": "sanctions",
+  "notes": [],
+  "occurred_on": "2026-12-16",
+  "official_id": "2026-25667",
+  "official_url": "https://www.federalregister.gov/public-inspection/2026-25667/sanctions-action",
+  "parser_version": "registre-4",
+  "published_on": "2026-12-16",
+  "sha256": "199eb294d1a7ede8b7c355bcaf32b1c1ee4ad9e2401fe4021570bdb2d0a3908a",
+  "source": "registre_federal",
+  "tickers": [],
+  "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "action_officielle": true,
+   "champs_requis": true,
+   "date_de_l_adresse_concorde": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "liste_sdn_lue": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "titre_et_liste_concordent": true
+  },
+  "collected_at": "2026-12-16T14:31:25+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "ajouts": {
+    "aéronefs": 1,
+    "entités": 6,
+    "personnes": 17
+   },
+   "communiques": [
+    "CHART - Bahamian Drug Trafficking and Corruption Network - December 2026",
+    "CHART - South American Cocaine Transit Routes through the Caribbean into the United States - December 2026"
+   ],
+   "retraits": 61,
+   "titre_officiel": "Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals"
+  },
+  "direction": 0,
+  "entities": [],
+  "id": "sanctions_us:20261216",
+  "kind": "sanctions",
+  "notes": [
+   "Communiqué du Trésor : CHART - Bahamian Drug Trafficking and Corruption Network - December 2026",
+   "Communiqué du Trésor : CHART - South American Cocaine Transit Routes through the Caribbean into the United States - December 2026",
+   "Ajoutés à la liste des sanctions (SDN) : 17 personnes, 6 entités, 1 aéronefs.",
+   "Retirés de la liste : 61 fiches."
+  ],
+  "occurred_on": "2026-12-16",
+  "official_id": "20261216",
+  "official_url": "https://ofac.treasury.gov/recent-actions/20261216",
+  "parser_version": "ofac-1",
+  "published_on": "2026-12-16",
+  "sha256": "ead60e7f1e3daadb84c31343b3d81c6d13a5324065e592c4e82cd3bf3a296e0c",
+  "source": "sanctions_us",
+  "tickers": [],
+  "title": "Sanctions américaines (OFAC) : Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals"
+ },
+ {
   "amount_max": 1300000000.0,
   "amount_min": 1300000000.0,
   "badge": "officiel",
@@ -53390,57 +53495,6 @@
   "title": "Document présidentiel : Weapons of Mass Destruction; Continuation of National Emergency With Respect to Proliferation (Notice of November 3, 2026)"
  },
  {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-11-04T18:36:02+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Executive Office of the President"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-22685",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-11-05",
-   "sorte": "presidentiel",
-   "sous_type": null,
-   "titre_officiel": "Iran; Continuation of National Emergency (Notice of November 3, 2026)",
-   "type": "Presidential Document"
-  },
-  "direction": 0,
-  "entities": [
-   "Executive Office of the President"
-  ],
-  "id": "registre_federal:2026-22685",
-  "kind": "presidentiel",
-  "notes": [],
-  "occurred_on": "2026-11-04",
-  "official_id": "2026-22685",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-22685/iran-continuation-of-national-emergency-notice-of-november-3-2026",
-  "parser_version": "registre-4",
-  "published_on": "2026-11-04",
-  "sha256": "b86b06efe106d4cce0f4d6019d1d591a7e9b6fe5282573ae756b3929a67ca76e",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Document présidentiel : Iran; Continuation of National Emergency (Notice of November 3, 2026)"
- },
- {
   "amount_max": 109623316.0,
   "amount_min": 109623316.0,
   "badge": "officiel",
@@ -54136,54 +54190,6 @@
   "source": "usaspending",
   "tickers": [],
   "title": "Contrat fédéral américain de 203,7 M$ : AM GENERAL LLC (Défense)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_rappel": true,
-   "nombre_plausible": true,
-   "numero_de_rappel_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-10T11:20:34+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "campagne": "0194",
-   "composant": "ENGINE AND ENGINE COOLING",
-   "consequence": "The motorcycle can experience unintended forward motion, increasing the risk of an injury.",
-   "constructeur": "Harley-Davidson Motor Company",
-   "defaut": "Harley-Davidson Motor Company (Harley-Davidson) is recalling certain 2026 FLHXLSE, FLTRXSTSE, FLHXSTSE, FLHXSE, FLHXL, FLTRXP, FLTRX, FLTRXL, and FLHX motorcycles. The engine control module (ECM) may communicate the incorrect gear position of neutral when the transmission is actually in gear.",
-   "numero": "26V730000",
-   "sorte": "Vehicle",
-   "sujet": "Neutral Gear Displays When Transmission is Actually in Gear",
-   "unites": 21643
-  },
-  "direction": -1,
-  "entities": [
-   "Harley-Davidson Motor Company"
-  ],
-  "id": "nhtsa:26V730000",
-  "kind": "rappel",
-  "notes": [],
-  "occurred_on": "2026-11-03",
-  "official_id": "26V730000",
-  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V730000",
-  "parser_version": "nhtsa-1",
-  "published_on": "2026-11-03",
-  "sha256": "37c3ced7645339e155e5e3c5f795e404d73468bb83a55a64a5bc3170565baf2c",
-  "source": "nhtsa",
-  "tickers": [],
-  "title": "Rappel de Harley-Davidson Motor Company : 21 643 véhicules — « Neutral Gear Displays When Transmission is Actually in Gear »"
  },
  {
   "amount_max": 1081885600.99,
