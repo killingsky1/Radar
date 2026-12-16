@@ -696,7 +696,7 @@
    }
   }
  ],
- "compagnies_notees": 1193,
+ "compagnies_notees": 1211,
  "ecartees": [
   {
    "bonus": {
@@ -2862,6 +2862,75 @@
   }
  ],
  "evenements": {
+  "chambre_ptr:20038026:AZTA:P": {
+   "amount_max": 15000.0,
+   "amount_min": 1001.0,
+   "badge": "officiel",
+   "category": "politiciens",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "dates_transactions_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "lecture_complete": true,
+    "montant_coherent": true,
+    "montants_officiels": true,
+    "nom_coherent_avec_symbole": true,
+    "recoupements_index_document": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_cote_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-16T20:15:37+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "chambre": "chambre",
+    "circonscription": "CA31",
+    "elu": "Gilbert Cisneros",
+    "lecture_complete": true,
+    "nom_sec": "Azenta, Inc.",
+    "rapport": "20038026",
+    "recoupements": {
+     "circonscription": true,
+     "nom": true,
+     "numero": true
+    },
+    "transactions": [
+     {
+      "actif": "Azenta, Inc. - Common Stock (AZTA) [ST]",
+      "avis": "2026-12-11",
+      "date": "2026-12-01",
+      "description": null,
+      "montant": "$1,001 - $15,000",
+      "partielle": false,
+      "proprietaire": "",
+      "type_officiel": "P"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Gilbert Cisneros",
+    "Azenta, Inc."
+   ],
+   "id": "chambre_ptr:20038026:AZTA:P",
+   "kind": "achat_elu",
+   "notes": [],
+   "occurred_on": "2026-12-01",
+   "official_id": "20038026:AZTA:P",
+   "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "parser_version": "elus-1",
+   "published_on": "2026-12-15",
+   "sha256": "f2c50a4d3e8f6100f5cd75f0d282fbec7fc3f514dd1f67b814db6d78444201b2",
+   "source": "chambre_ptr",
+   "tickers": [
+    "AZTA"
+   ],
+   "title": "Gilbert Cisneros (Chambre, CA31) achète AZTA"
+  },
   "sec_13dg:0000072971-26-000328": {
    "amount_max": null,
    "amount_min": null,
@@ -6264,6 +6333,57 @@
    ],
    "title": "Braemar Hotels & Resorts Inc. : changement de contrôle"
   },
+  "sec_8k:0001628280-26-065292": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-10-08T10:43:04+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0000933974",
+    "items": [
+     {
+      "direction": -1,
+      "item": "2.06",
+      "libelle": "dépréciation importante d'actifs",
+      "officiel": "Material Impairments"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Azenta, Inc."
+   ],
+   "id": "sec_8k:0001628280-26-065292",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-10-05",
+   "official_id": "0001628280-26-065292",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/933974/000162828026065292/0001628280-26-065292-index.htm",
+   "parser_version": "sec-7",
+   "published_on": "2026-10-07",
+   "sha256": "df0b1c25fff813ce8932b0660f600c7c909cb22220df19547ab9d5ce1be7ffda",
+   "source": "sec_8k",
+   "tickers": [
+    "AZTA"
+   ],
+   "title": "Azenta, Inc. : dépréciation importante d'actifs"
+  },
   "sec_8k:0001628280-26-068250": {
    "amount_max": null,
    "amount_min": null,
@@ -6314,6 +6434,57 @@
     "WKHS"
    ],
    "title": "Workhorse Group Inc. : contrat important signé"
+  },
+  "sec_8k:0001628280-26-068443": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-10-31T09:46:59+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0000933974",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": 0,
+   "entities": [
+    "Azenta, Inc."
+   ],
+   "id": "sec_8k:0001628280-26-068443",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-10-28",
+   "official_id": "0001628280-26-068443",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/933974/000162828026068443/0001628280-26-068443-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-10-30",
+   "sha256": "c7205ee53f171d9f49cf1407094eb426493a1e12cb78e5b47c59b3378e7b0e6a",
+   "source": "sec_8k",
+   "tickers": [
+    "AZTA"
+   ],
+   "title": "Azenta, Inc. : contrat important signé"
   },
   "sec_8k:0001628280-26-068462": {
    "amount_max": null,
@@ -8016,83 +8187,6 @@
     "WKHS"
    ],
    "title": "MAGNESS GARY D (actionnaire de 10 %) achète 130 080 actions de Workhorse Group Inc."
-  },
-  "sec_form4:0001047461-26-000003:P": {
-   "amount_max": 45700.0,
-   "amount_min": 45700.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-25T04:55:39+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 2000.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0000055242",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 22.85,
-    "proprietaires_cik": [
-     "1047461"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "KMT",
-    "symboles_sec": [
-     "KMT"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 2000.0,
-      "apres": 38256.843,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-23",
-      "hors_bourse": null,
-      "prix": 22.85,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "ALVARADO JOSEPH",
-    "KENNAMETAL INC"
-   ],
-   "id": "sec_form4:0001047461-26-000003:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-23",
-   "official_id": "0001047461-26-000003:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/55242/000104746126000003/0001047461-26-000003-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-24",
-   "sha256": "aa1dc125e2248cd22eeb7b37259717620a7b1e89a85954cecc945191c6cb10e5",
-   "source": "sec_form4",
-   "tickers": [
-    "KMT"
-   ],
-   "title": "ALVARADO JOSEPH (administrateur) achète 2 000 actions de KENNAMETAL INC"
   },
   "sec_form4:0001094891-26-000320:P": {
    "amount_max": 349969.31,
@@ -16903,6 +16997,85 @@
    ],
    "title": "Whitlock Matthew Fitzsimmons (Chief Investment Officer) achète 1 000 actions de Chiron Real Estate Inc."
   },
+  "sec_form4:0001628280-26-078850:P": {
+   "amount_max": 27000.0,
+   "amount_min": 27000.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-15T08:37:48+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 1000.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0000933974",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 27.0,
+    "proprietaires_cik": [
+     "2045844"
+    ],
+    "roles": [
+     "EVP, CFO and Treasurer"
+    ],
+    "symbole_declare": "AZTA",
+    "symboles_sec": [
+     "AZTA"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 1000.0,
+      "apres": 124698.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2025-05-09",
+      "hors_bourse": null,
+      "prix": 27.0,
+      "titre_valeur": "Common"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Lin Lawrence Y.",
+    "Azenta, Inc."
+   ],
+   "id": "sec_form4:0001628280-26-078850:P",
+   "kind": "achat_initie",
+   "notes": [
+    "Déclaré en retard : 416 jours ouvrables après la transaction (limite légale : 2)."
+   ],
+   "occurred_on": "2025-05-09",
+   "official_id": "0001628280-26-078850:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/933974/000162828026078850/0001628280-26-078850-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-14",
+   "sha256": "80def36bd7fc909b3a5483f4c43b633db5bf34e60a19d75904afeec74503cfa9",
+   "source": "sec_form4",
+   "tickers": [
+    "AZTA"
+   ],
+   "title": "Lin Lawrence Y. (EVP, CFO and Treasurer) achète 1 000 actions de Azenta, Inc."
+  },
   "sec_form4:0001628280-26-079425:P": {
    "amount_max": 49000.0,
    "amount_min": 49000.0,
@@ -17057,83 +17230,6 @@
    ],
    "title": "BALBIRNIE BRIAN R (Director, CEO) achète 12 500 actions de ACCESS Newswire Inc."
   },
-  "sec_form4:0001700266-26-000004:P": {
-   "amount_max": 47000.0,
-   "amount_min": 47000.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-10T04:13:59+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 2000.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0000055242",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 23.5,
-    "proprietaires_cik": [
-     "1700266"
-    ],
-    "roles": [
-     "Vice President and CFO"
-    ],
-    "symbole_declare": "KMT",
-    "symboles_sec": [
-     "KMT"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 2000.0,
-      "apres": 98522.78,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-06",
-      "hors_bourse": null,
-      "prix": 23.5,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Watson Patrick S",
-    "KENNAMETAL INC"
-   ],
-   "id": "sec_form4:0001700266-26-000004:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-06",
-   "official_id": "0001700266-26-000004:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/55242/000170026626000004/0001700266-26-000004-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-09",
-   "sha256": "eb5f7395c907d76ea85c9e156087af6c2a37ca9c674ac8aa19d66cc14eaf6562",
-   "source": "sec_form4",
-   "tickers": [
-    "KMT"
-   ],
-   "title": "Watson Patrick S (Vice President and CFO) achète 2 000 actions de KENNAMETAL INC"
-  },
   "sec_form4:0001711202-26-000002:P": {
    "amount_max": 95250.0,
    "amount_min": 95250.0,
@@ -17221,160 +17317,6 @@
     "CAPL"
    ],
    "title": "Kim Mickey (administrateur) achète 6 000 actions de CrossAmerica Partners LP"
-  },
-  "sec_form4:0001782435-26-000005:P": {
-   "amount_max": 165368.0,
-   "amount_min": 165368.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-07T10:21:48+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 7000.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0000055242",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 23.624,
-    "proprietaires_cik": [
-     "1782435"
-    ],
-    "roles": [
-     "President and CEO"
-    ],
-    "symbole_declare": "KMT",
-    "symboles_sec": [
-     "KMT"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 7000.0,
-      "apres": 280957.373,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-05",
-      "hors_bourse": null,
-      "prix": 23.624,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Chowbey Sanjay",
-    "KENNAMETAL INC"
-   ],
-   "id": "sec_form4:0001782435-26-000005:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-05",
-   "official_id": "0001782435-26-000005:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/55242/000178243526000005/0001782435-26-000005-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-06",
-   "sha256": "2768744094c522d2119626e8756bc486b08565f4832b0609b73d9547aca79950",
-   "source": "sec_form4",
-   "tickers": [
-    "KMT"
-   ],
-   "title": "Chowbey Sanjay (President and CEO) achète 7 000 actions de KENNAMETAL INC"
-  },
-  "sec_form4:0001782435-26-000006:P": {
-   "amount_max": 64440.0,
-   "amount_min": 64440.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-24T06:07:13+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 3000.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0000055242",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 21.48,
-    "proprietaires_cik": [
-     "1782435"
-    ],
-    "roles": [
-     "President and CEO"
-    ],
-    "symbole_declare": "KMT",
-    "symboles_sec": [
-     "KMT"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 3000.0,
-      "apres": 283957.373,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-20",
-      "hors_bourse": null,
-      "prix": 21.48,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Chowbey Sanjay",
-    "KENNAMETAL INC"
-   ],
-   "id": "sec_form4:0001782435-26-000006:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-20",
-   "official_id": "0001782435-26-000006:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/55242/000178243526000006/0001782435-26-000006-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-23",
-   "sha256": "3e0549c8a84b7a69223c43860200677eefffca8c9b89cd30381f81194033e505",
-   "source": "sec_form4",
-   "tickers": [
-    "KMT"
-   ],
-   "title": "Chowbey Sanjay (President and CEO) achète 3 000 actions de KENNAMETAL INC"
   },
   "sec_form4:0001794783-26-000090:P": {
    "amount_max": 40299.5,
@@ -19610,7 +19552,7 @@
    "title": "Braemar Hotels & Resorts Inc. : nouveau programme de rachat d'actions, jusqu'à 20 M$"
   }
  },
- "genere_a": "2026-12-16T14:31:17+00:00",
+ "genere_a": "2026-12-16T20:15:19+00:00",
  "hausse": [
   {
    "bonus": {
@@ -21503,6 +21445,93 @@
   {
    "bonus": {
     "moins": 1.0,
+    "plus": 1.25
+   },
+   "contexte": [
+    {
+     "id": "sec_8k:0001628280-26-068443",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_8k:0001628280-26-065292",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    }
+   ],
+   "depot_recent": "2026-12-15",
+   "depuis": "2026-12-16T20:15:19+00:00",
+   "derniere_info": "2026-12-15",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 2,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "PDG, directeur financier ou président du conseil",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001628280-26-078850:P",
+       "points": 2.86,
+       "regle": "achat_dirigeant",
+       "temps": 0.955
+      }
+     ],
+     "points": 2.86,
+     "sens": 1
+    },
+    {
+     "famille": "elus",
+     "infos": [
+      {
+       "age": 1,
+       "base": 1.0,
+       "compte": true,
+       "facteurs": [],
+       "id": "chambre_ptr:20038026:AZTA:P",
+       "points": 0.98,
+       "regle": "achat_elu",
+       "temps": 0.977
+      }
+     ],
+     "points": 0.98,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "Azenta, Inc.",
+   "note10": 9.0,
+   "note10_sans_bonus": 8.2,
+   "note10_sans_taille": 9.0,
+   "plus": 4.8,
+   "recent": true,
+   "score": 4.8,
+   "symbole": "AZTA",
+   "taille": {
+    "actions": [
+     41941520,
+     "2026-11-16"
+    ],
+    "prix": [
+     "20261127",
+     46.78
+    ],
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "source_actions": "frames",
+    "taille": "moyenne",
+    "valeur_m": 1962.0
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
     "plus": 1.0
    },
    "contexte": [],
@@ -22054,140 +22083,6 @@
     "source_actions": "frames",
     "taille": "petite",
     "valeur_m": 1145.4
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [],
-   "depot_recent": "2026-11-23",
-   "depuis": "2026-11-25T04:55:28+00:00",
-   "derniere_info": "2026-11-24",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 23,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001782435-26-000006:P",
-       "points": 4.63,
-       "regle": "achat_dirigeant",
-       "temps": 0.588
-      },
-      {
-       "age": 37,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001700266-26-000004:P",
-       "points": 3.35,
-       "regle": "achat_dirigeant",
-       "temps": 0.425
-      },
-      {
-       "age": 22,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001047461-26-000003:P",
-       "points": 3.16,
-       "regle": "achat_dirigeant",
-       "temps": 0.602
-      },
-      {
-       "age": 40,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001782435-26-000005:P",
-       "points": 3.13,
-       "regle": "achat_dirigeant",
-       "temps": 0.397
-      }
-     ],
-     "points": 4.63,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "KENNAMETAL INC",
-   "note10": 8.9,
-   "note10_sans_bonus": 8.9,
-   "note10_sans_taille": 7.6,
-   "plus": 4.63,
-   "recent": false,
-   "score": 4.63,
-   "symbole": "KMT",
-   "taille": {
-    "actions": [
-     77036573,
-     "2026-10-30"
-    ],
-    "prix": [
-     "20261127",
-     22.57
-    ],
-    "seuils": {
-     "mois": "202610",
-     "p30": 1918.79,
-     "p70": 12224.06
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 1738.7
    }
   }
  ],

@@ -5818,6 +5818,36 @@
    "symbole": "TYGO",
    "taille": "petite",
    "vue": "2026-12-16"
+  },
+  {
+   "entree": "2026-12-16T20:15:19+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "Azenta, Inc.",
+   "note10": 9.0,
+   "note10_sans_bonus": 8.2,
+   "note10_sans_taille": 9.0,
+   "sens": "hausse",
+   "signaux": [
+    {
+     "facteurs": [
+      "PDG, directeur financier ou président du conseil"
+     ],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    },
+    {
+     "facteurs": [],
+     "famille": "elus",
+     "regle": "achat_elu",
+     "sens": 1
+    }
+   ],
+   "symbole": "AZTA",
+   "taille": "moyenne",
+   "vue": "2026-12-16"
   }
  ]
 }
