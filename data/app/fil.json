@@ -1,5 +1,56 @@
 [
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_document": true,
+   "non_retire": true,
+   "numero_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_du_meme_document": true
+  },
+  "collected_at": "2026-12-17T17:11:55+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agences": [
+    "Foreign Assets Control Office"
+   ],
+   "etape": "inspection_publique",
+   "numero": "2026-25813",
+   "numero_dans_le_texte": true,
+   "parution_prevue": "2026-12-18",
+   "sorte": "sanctions",
+   "sous_type": null,
+   "titre_officiel": "Sanctions Action",
+   "type": "Notice"
+  },
+  "direction": 0,
+  "entities": [
+   "Foreign Assets Control Office"
+  ],
+  "id": "registre_federal:2026-25813",
+  "kind": "sanctions",
+  "notes": [],
+  "occurred_on": "2026-12-17",
+  "official_id": "2026-25813",
+  "official_url": "https://www.federalregister.gov/public-inspection/2026-25813/sanctions-action",
+  "parser_version": "registre-4",
+  "published_on": "2026-12-17",
+  "sha256": "e209de3adeb919f90a0f0c7626c5521eacbde599a72cc840f7cf5fcf48fde852",
+  "source": "registre_federal",
+  "tickers": [],
+  "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
+ },
+ {
   "amount_max": 123300504.0,
   "amount_min": 123300504.0,
   "badge": "officiel",
@@ -31300,6 +31351,102 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-17T17:11:44+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "campagne": "C2D",
+   "composant": "ELECTRONIC STABILITY CONTROL (ESC)",
+   "consequence": "A loss of electronic stability control increases the risk of a crash.",
+   "constructeur": "Chrysler (FCA US, LLC)",
+   "defaut": "Chrysler (FCA US, LLC) is recalling certain 2025 Ram 1500 vehicles. The electronic brake booster spindle arm may break, which can cause a loss of electronic stability control. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 126, \"Electronic Stability Control Systems.\"",
+   "numero": "26V807000",
+   "sorte": "Vehicle",
+   "sujet": "Loss of Electronic Stability Control/FMVSS 126",
+   "unites": 24919
+  },
+  "direction": -1,
+  "entities": [
+   "Chrysler (FCA US, LLC)"
+  ],
+  "id": "nhtsa:26V807000",
+  "kind": "rappel",
+  "notes": [],
+  "occurred_on": "2026-12-10",
+  "official_id": "26V807000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V807000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-12-10",
+  "sha256": "b7331e59dc30718c34b5a84e9b9a6ca2877ae891e08398bb41a90bec286327c1",
+  "source": "nhtsa",
+  "tickers": [],
+  "title": "Rappel de Chrysler (FCA US, LLC) : 24 919 véhicules — « Loss of Electronic Stability Control/FMVSS 126 »"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-17T17:11:44+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "campagne": "C5D, C6D, C7D",
+   "composant": "AIR BAGS",
+   "consequence": "An air bag inflator rupture may result in fragments of vehicle cabin materials and debris striking occupants, resulting in injury.",
+   "constructeur": "Chrysler (FCA US, LLC)",
+   "defaut": "Chrysler (FCA US, LLC) is recalling certain 2018-2020 Ram 1500 Pickup, Ram 2500 Pickup, Ram 3500 Pickup, and Ram 3500 Cab Chassis vehicles. The right and left side curtain air bag inflators may rupture due to a manufacturing defect.",
+   "numero": "26V805000",
+   "sorte": "Vehicle",
+   "sujet": "Side Curtain Air Bag Inflators May Rupture",
+   "unites": 62874
+  },
+  "direction": -1,
+  "entities": [
+   "Chrysler (FCA US, LLC)"
+  ],
+  "id": "nhtsa:26V805000",
+  "kind": "rappel",
+  "notes": [],
+  "occurred_on": "2026-12-10",
+  "official_id": "26V805000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V805000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-12-10",
+  "sha256": "8015e2e86220a64d73f60e923e20d08e3c8b5a757236571718298736bb6371b7",
+  "source": "nhtsa",
+  "tickers": [],
+  "title": "Rappel de Chrysler (FCA US, LLC) : 62 874 véhicules — « Side Curtain Air Bag Inflators May Rupture »"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
   "category": "canada",
   "checks": {
    "champs_requis": true,
@@ -52004,6 +52151,59 @@
   "badge": "officiel",
   "category": "gouvernement",
   "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-17T17:11:44+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "anciennes_empreintes": [
+    "9b66edc12dab770e01354683325d55de129bc00a77eaa1460fdc70439c36e4ce"
+   ],
+   "campagne": null,
+   "composant": "EQUIPMENT ADAPTIVE/MOBILITY",
+   "consequence": "An incorrectly labeled controller may lead to unintentionally selecting the wrong operation, increasing the risk of injury.",
+   "constructeur": "Braun Corporation",
+   "defaut": "Braun Corporation (Braun) is recalling certain wheelchair lifts with model number NUVL855RM24, NL500M24, NUSP34S31X48RWO, NULC63S30X51MMC, NUVL855R, and NUVL603C. The handheld pendant may have incorrectly labeled controls. As such, these lifts fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 403, \"Platform Lift Systems.\"",
+   "numero": "26E083000",
+   "sorte": "Equipment",
+   "sujet": "Wheelchair Lift May Have Incorrectly Labeled Controller/FMVSS 403",
+   "unites": 10016
+  },
+  "direction": -1,
+  "entities": [
+   "Braun Corporation"
+  ],
+  "id": "nhtsa:26E083000",
+  "kind": "rappel",
+  "notes": [
+   "Document modifié à la source depuis la 1re lecture."
+  ],
+  "occurred_on": "2026-11-17",
+  "official_id": "26E083000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26E083000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-11-17",
+  "sha256": "7e4ca1aa2240828f8c39e624a67c34726d06a060300c06f3ca37571d6e97e12c",
+  "source": "nhtsa",
+  "tickers": [],
+  "title": "Rappel de Braun Corporation : 10 016 équipements — « Wheelchair Lift May Have Incorrectly Labeled Controller/FMVSS 403 »"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
    "approbation_originale": true,
    "champs_requis": true,
    "dates_coherentes": true,
@@ -52121,54 +52321,6 @@
   "source": "fda",
   "tickers": [],
   "title": "FDA : nouveau médicament approuvé, NELKARMI (neladalkib), de Nuvalent, Inc."
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_rappel": true,
-   "nombre_plausible": true,
-   "numero_de_rappel_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-26T12:46:32+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "campagne": null,
-   "composant": "EQUIPMENT ADAPTIVE/MOBILITY",
-   "consequence": "An incorrectly labeled controller may lead to unintentionally selecting the wrong operation, increasing the risk of injury.",
-   "constructeur": "Braun Corporation",
-   "defaut": "Braun Corporation (Braun) is recalling certain wheelchair lifts with model number NUVL855RM24, NL500M24, NUSP34S31X48RWO, NULC63S30X51MMC, NUVL855R, and NUVL603C. The handheld pendant may have incorrectly labeled controls. As such, these lifts fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 403, \"Platform Lift Systems.\"",
-   "numero": "26E083000",
-   "sorte": "Equipment",
-   "sujet": "Wheelchair Lift May Have Incorrectly Labeled Controller",
-   "unites": 10016
-  },
-  "direction": -1,
-  "entities": [
-   "Braun Corporation"
-  ],
-  "id": "nhtsa:26E083000",
-  "kind": "rappel",
-  "notes": [],
-  "occurred_on": "2026-11-17",
-  "official_id": "26E083000",
-  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26E083000",
-  "parser_version": "nhtsa-1",
-  "published_on": "2026-11-17",
-  "sha256": "9b66edc12dab770e01354683325d55de129bc00a77eaa1460fdc70439c36e4ce",
-  "source": "nhtsa",
-  "tickers": [],
-  "title": "Rappel de Braun Corporation : 10 016 équipements — « Wheelchair Lift May Have Incorrectly Labeled Controller »"
  },
  {
   "amount_max": null,
@@ -54353,166 +54505,6 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Document présidentiel : Special Observances: Anti-Communism Week (Proc. 11078)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "action_officielle": true,
-   "champs_requis": true,
-   "date_de_l_adresse_concorde": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "liste_sdn_lue": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "titre_et_liste_concordent": true
-  },
-  "collected_at": "2026-11-05T18:41:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "ajouts": {
-    "entités": 47,
-    "navires": 2,
-    "personnes": 7
-   },
-   "communiques": [
-    "Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them",
-    "Further Sanctions on the Cuban Regime's Foreign Military Support and Illicit Revenue Networks"
-   ],
-   "retraits": 0,
-   "titre_officiel": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination"
-  },
-  "direction": 0,
-  "entities": [],
-  "id": "sanctions_us:20261105",
-  "kind": "sanctions",
-  "notes": [
-   "Communiqué du Trésor : Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them",
-   "Communiqué du Trésor : Further Sanctions on the Cuban Regime's Foreign Military Support and Illicit Revenue Networks",
-   "Ajoutés à la liste des sanctions (SDN) : 7 personnes, 47 entités, 2 navires."
-  ],
-  "occurred_on": "2026-11-05",
-  "official_id": "20261105",
-  "official_url": "https://ofac.treasury.gov/recent-actions/20261105",
-  "parser_version": "ofac-1",
-  "published_on": "2026-11-05",
-  "sha256": "7ed1cc48f2b0d1ef0caf41927e28697c6a0bb26c11d3b96974b9a6f496f8c181",
-  "source": "sanctions_us",
-  "tickers": [],
-  "title": "Sanctions américaines (OFAC) : Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "action_officielle": true,
-   "champs_requis": true,
-   "date_de_l_adresse_concorde": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "liste_sdn_lue": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "titre_et_liste_concordent": true
-  },
-  "collected_at": "2026-12-03T16:06:48+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "ajouts": {
-    "entités": 10,
-    "personnes": 5
-   },
-   "anciennes_empreintes": [
-    "789418db68d164d59e9ce8632a5ae7aacee5936bb1e2ba3604dd88dc0e0a1606"
-   ],
-   "communiques": [
-    "Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
-    "U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime",
-    "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems"
-   ],
-   "retraits": 0,
-   "titre_officiel": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question"
-  },
-  "direction": 0,
-  "entities": [],
-  "id": "sanctions_us:20261104",
-  "kind": "sanctions",
-  "notes": [
-   "Communiqué du Trésor : Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
-   "Communiqué du Trésor : U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime",
-   "Ajoutés à la liste des sanctions (SDN) : 5 personnes, 10 entités.",
-   "Document modifié à la source depuis la 1re lecture."
-  ],
-  "occurred_on": "2026-11-04",
-  "official_id": "20261104",
-  "official_url": "https://ofac.treasury.gov/recent-actions/20261104",
-  "parser_version": "ofac-1",
-  "published_on": "2026-11-04",
-  "sha256": "7c9a75bc3816db63f72d7619d1545066fec558c8eabadc9f48d2c8cbc5f0dae0",
-  "source": "sanctions_us",
-  "tickers": [],
-  "title": "Sanctions américaines (OFAC) : Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_rappel": true,
-   "nombre_plausible": true,
-   "numero_de_rappel_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-13T11:16:51+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "campagne": null,
-   "composant": "ELECTRICAL SYSTEM",
-   "consequence": "A short circuit increases the risk of a fire.",
-   "constructeur": "BMW of North America, LLC",
-   "defaut": "BMW of North America, LLC (BMW) is recalling certain 2012-2016 3 Series, 5 Series, Z4, 2012-2015 X1, 2013-2017 X3, 2015-2016 4 Series Gran Coupe, 2 Series Convertible, 2014-2016 328xi Gran Turismo, 2 Series Coupe, 4 Series Convertible, 3 Series Coupe, 3 Series Sportswagon, 2015-2018 X4, and 2016-2018 X5 xDrive40e vehicles. An improperly sealed electrical connector on the water pump may be exposed to water and short circuit.",
-   "numero": "26V733000",
-   "sorte": "Vehicle",
-   "sujet": "Park Outside: Water Pump Connector May Short Circuit",
-   "unites": 720796
-  },
-  "direction": -1,
-  "entities": [
-   "BMW of North America, LLC"
-  ],
-  "id": "nhtsa:26V733000",
-  "kind": "rappel",
-  "notes": [
-   "Risque d'incendie même stationné : garer dehors, loin des bâtiments."
-  ],
-  "occurred_on": "2026-11-04",
-  "official_id": "26V733000",
-  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V733000",
-  "parser_version": "nhtsa-1",
-  "published_on": "2026-11-04",
-  "sha256": "87490e1b989b43c8db5ed960f74de25640ebcefb327af64804b4fd68da5c3be1",
-  "source": "nhtsa",
-  "tickers": [],
-  "title": "Rappel de BMW of North America, LLC : 720 796 véhicules — « Park Outside: Water Pump Connector May Short Circuit »"
  },
  {
   "amount_max": 109623316.0,
