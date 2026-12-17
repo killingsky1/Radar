@@ -1,5 +1,198 @@
 [
  {
+  "amount_max": 6563246.4,
+  "amount_min": 6563246.4,
+  "badge": "a_verifier",
+  "category": "compagnies",
+  "checks": {
+   "actions_et_valeur_positives": false,
+   "actions_sous_le_total_en_circulation": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "montant_coherent": true,
+   "montant_plausible": true,
+   "prix_implicite_plausible": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-17T10:01:51+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "actions": 147555.0,
+   "bourse": "NYSE",
+   "cik_emetteur": "0001857853",
+   "date_avis": "2026-12-16",
+   "lignes": [
+    {
+     "actions": 147555.0,
+     "bourse": "NYSE",
+     "classe": "Common Stock, par value $0.0001 per share",
+     "date_prevue": "2026-12-16",
+     "en_circulation": 2804287.0,
+     "valeur": 6563246.4
+    },
+    {
+     "actions": 0.0,
+     "bourse": "NYSE",
+     "classe": "Common Stock, par value $0.0001 per share",
+     "date_prevue": "2026-12-16",
+     "en_circulation": 2804287.0,
+     "valeur": 0.0
+    },
+    {
+     "actions": 0.0,
+     "bourse": "NYSE",
+     "classe": "Common Stock, par value $0.0001 per share",
+     "date_prevue": "2026-12-16",
+     "en_circulation": 2804287.0,
+     "valeur": 0.0
+    },
+    {
+     "actions": 0.0,
+     "bourse": "NYSE",
+     "classe": "Common Stock, par value $0.0001 per share",
+     "date_prevue": "2026-12-16",
+     "en_circulation": 2804287.0,
+     "valeur": 0.0
+    },
+    {
+     "actions": 0.0,
+     "bourse": "NYSE",
+     "classe": "Common Stock, par value $0.0001 per share",
+     "date_prevue": "2026-12-16",
+     "en_circulation": 2804287.0,
+     "valeur": 0.0
+    },
+    {
+     "actions": 0.0,
+     "bourse": "NYSE",
+     "classe": "Common Stock, par value $0.0001 per share",
+     "date_prevue": "2026-12-16",
+     "en_circulation": 2804287.0,
+     "valeur": 0.0
+    },
+    {
+     "actions": 0.0,
+     "bourse": "NYSE",
+     "classe": "Common Stock, par value $0.0001 per share",
+     "date_prevue": "2026-12-16",
+     "en_circulation": 2804287.0,
+     "valeur": 0.0
+    }
+   ],
+   "nom_emetteur": "Traeger, Inc.",
+   "plan_10b5_1": [],
+   "relations": [
+    "10% Stockholder"
+   ],
+   "vendeur": "2594868 Ontario Ltd"
+  },
+  "direction": -1,
+  "entities": [
+   "2594868 Ontario Ltd",
+   "Traeger, Inc."
+  ],
+  "id": "sec_form144:0001872224-26-000004",
+  "kind": "intention_vente",
+  "notes": [
+   "Vente décidée librement (pas dans un plan automatique).",
+   "Date de vente prévue : 16 décembre 2026."
+  ],
+  "occurred_on": "2026-12-16",
+  "official_id": "0001872224-26-000004",
+  "official_url": "https://www.sec.gov/Archives/edgar/data/1857853/000187222426000004/0001872224-26-000004-index.htm",
+  "parser_version": "sec-8",
+  "published_on": "2026-12-16",
+  "sha256": "bb7778f7eaa32e62766a00609451c9b442b8a71593b405adb5c1f3deb94f0c96",
+  "source": "sec_form144",
+  "tickers": [
+   "COOK"
+  ],
+  "title": "2594868 Ontario Ltd (actionnaire de 10 %) prévoit vendre 147 555 actions de Traeger, Inc."
+ },
+ {
+  "amount_max": 319239416.0,
+  "amount_min": 319239416.0,
+  "badge": "a_verifier",
+  "category": "compagnies",
+  "checks": {
+   "champs_requis": true,
+   "code_achat_ou_vente_reel": true,
+   "dates_coherentes": true,
+   "dates_transaction_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "montant_coherent": true,
+   "montant_plausible": true,
+   "montant_recalcule": true,
+   "prix_et_actions_positifs": true,
+   "prix_plausible": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_conforme_sec": false,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-17T09:59:08+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "actions": 940000.0,
+   "automatique": null,
+   "bourse": "NYSE",
+   "cik_emetteur": "0000012208",
+   "hors_bourse": null,
+   "plan_10b5_1": false,
+   "prix_moyen": 339.6164,
+   "proprietaires_cik": [
+    "940805"
+   ],
+   "roles": [
+    "Chairman & CEO"
+   ],
+   "symbole_declare": "BIO BIO.B",
+   "symboles_sec": [
+    "BIO",
+    "BIO-B"
+   ],
+   "transactions": [
+    {
+     "acquis_cede": "D",
+     "actions": 940000.0,
+     "apres": 841356.0,
+     "automatique": null,
+     "code": "S",
+     "date": "2026-12-14",
+     "hors_bourse": null,
+     "prix": 339.6164,
+     "titre_valeur": "Bio-Rad A Common Stock"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "SCHWARTZ NORMAN D",
+   "BIO-RAD LABORATORIES, INC."
+  ],
+  "id": "sec_form4:0000940805-26-000008:S",
+  "kind": "vente_initie",
+  "notes": [],
+  "occurred_on": "2026-12-14",
+  "official_id": "0000940805-26-000008:S",
+  "official_url": "https://www.sec.gov/Archives/edgar/data/12208/000094080526000008/0000940805-26-000008-index.htm",
+  "parser_version": "sec-8",
+  "published_on": "2026-12-16",
+  "sha256": "a0569d9353aa13d552e25c4207d8abc0399d43107f8c8a683207ec217becf0b2",
+  "source": "sec_form4",
+  "tickers": [
+   "BIO"
+  ],
+  "title": "SCHWARTZ NORMAN D (Chairman & CEO) vend 940 000 actions de BIO-RAD LABORATORIES, INC."
+ },
+ {
   "amount_max": 15000.0,
   "amount_min": 1001.0,
   "badge": "a_verifier",
@@ -8175,153 +8368,5 @@
    "BRK-B"
   ],
   "title": "Pete Sessions (Chambre, TX17) vend BRK-B"
- },
- {
-  "amount_max": 300000.0,
-  "amount_min": 115002.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "AMAZON COM INC",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
-     "avis": "2026-10-05",
-     "date": "2026-10-02",
-     "description": null,
-     "montant": "$100,001 - $250,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    },
-    {
-     "actif": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
-     "avis": "2026-10-27",
-     "date": "2026-10-27",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "AMAZON COM INC"
-  ],
-  "id": "chambre_ptr:20035563:AMZN:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-02",
-  "official_id": "20035563:AMZN:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "AMZN"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend AMZN (2 transactions) — conjoint·e, l'élu·e"
- },
- {
-  "amount_max": 100000.0,
-  "amount_min": 50001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "ABBOTT LABORATORIES",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Abbott Laboratories Common Stock (ABT) [ST]",
-     "avis": "2026-10-05",
-     "date": "2026-10-02",
-     "description": null,
-     "montant": "$50,001 - $100,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "ABBOTT LABORATORIES"
-  ],
-  "id": "chambre_ptr:20035563:ABT:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-02",
-  "official_id": "20035563:ABT:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "ABT"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend ABT — conjoint·e"
  }
 ]

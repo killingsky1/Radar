@@ -15,20 +15,6 @@
    "sujets": [],
    "total": null
   },
-  "BHRB": {
-   "base": null,
-   "complet": true,
-   "firmes": 0,
-   "lu": "2026-12-15T11:00:31+00:00",
-   "moins_de_5000": 0,
-   "nom": "Burke & Herbert Financial Services Corp.",
-   "pages": 1,
-   "rapports": [],
-   "recherche": "HERBERT",
-   "revenus_firmes": null,
-   "sujets": [],
-   "total": null
-  },
   "BKD": {
    "base": "firmes",
    "complet": true,
@@ -205,20 +191,6 @@
    "sujets": [],
    "total": null
   },
-  "GNL": {
-   "base": null,
-   "complet": true,
-   "firmes": 0,
-   "lu": "2026-12-11T11:36:26+00:00",
-   "moins_de_5000": 0,
-   "nom": "Global Net Lease, Inc.",
-   "pages": 1,
-   "rapports": [],
-   "recherche": "LEASE",
-   "revenus_firmes": null,
-   "sujets": [],
-   "total": null
-  },
   "GPRE": {
    "base": null,
    "complet": true,
@@ -246,54 +218,6 @@
    "revenus_firmes": null,
    "sujets": [],
    "total": null
-  },
-  "HOS": {
-   "base": "firmes",
-   "complet": true,
-   "firmes": 2,
-   "lu": "2026-12-11T11:36:26+00:00",
-   "moins_de_5000": 0,
-   "nom": "HORNBECK OFFSHORE SERVICES, INC.",
-   "pages": 1,
-   "rapports": [
-    {
-     "client": "HORNBECK OFFSHORE SERVICES, INC.",
-     "montant": 75000.0,
-     "poste": "2026-10-20",
-     "registrant": "CONTINENTAL STRATEGY, LLC",
-     "sans_activite": false,
-     "soi_meme": false,
-     "sujets": [
-      "MAR"
-     ],
-     "type": "Q3",
-     "url": "https://lda.gov/filings/public/filing/bdb2ef99-ef50-4c81-bbd6-88b9b53c47e7/print/",
-     "uuid": "bdb2ef99-ef50-4c81-bbd6-88b9b53c47e7"
-    },
-    {
-     "client": "HORNBECK OFFSHORE SERVICES INC",
-     "montant": 40000.0,
-     "poste": "2026-10-19",
-     "registrant": "JONES WALKER, LLP",
-     "sans_activite": false,
-     "soi_meme": false,
-     "sujets": [
-      "MAR"
-     ],
-     "type": "Q3",
-     "url": "https://lda.gov/filings/public/filing/02e10e2c-9ee5-4e79-a33d-a5ced4b15791/print/",
-     "uuid": "02e10e2c-9ee5-4e79-a33d-a5ced4b15791"
-    }
-   ],
-   "recherche": "HORNBECK",
-   "revenus_firmes": 115000.0,
-   "sujets": [
-    {
-     "code": "MAR",
-     "nom": "Maritime, navigation et pêches"
-    }
-   ],
-   "total": 115000.0
   },
   "INV": {
    "base": null,
@@ -544,84 +468,6 @@
     }
    ],
    "total": 60000.0
-  },
-  "UEC": {
-   "base": "compagnie",
-   "complet": true,
-   "firmes": 2,
-   "lu": "2026-12-15T11:00:31+00:00",
-   "moins_de_5000": 0,
-   "nom": "URANIUM ENERGY CORP",
-   "pages": 1,
-   "rapports": [
-    {
-     "client": "URANIUM ENERGY CORP",
-     "montant": 200000.0,
-     "poste": "2026-10-18",
-     "registrant": "URANIUM ENERGY CORP",
-     "sans_activite": false,
-     "soi_meme": true,
-     "sujets": [
-      "BUD",
-      "DEF",
-      "ENG",
-      "NAT"
-     ],
-     "type": "Q3",
-     "url": "https://lda.gov/filings/public/filing/1fe20b43-ae5f-460a-b0f0-4d323442ef0a/print/",
-     "uuid": "1fe20b43-ae5f-460a-b0f0-4d323442ef0a"
-    },
-    {
-     "client": "URANIUM ENERGY CORPORATION",
-     "montant": 120000.0,
-     "poste": "2026-10-19",
-     "registrant": "BALLARD PARTNERS",
-     "sans_activite": false,
-     "soi_meme": false,
-     "sujets": [
-      "ENG"
-     ],
-     "type": "Q3",
-     "url": "https://lda.gov/filings/public/filing/adee08a0-ec12-48b3-9c3e-e58d7a478061/print/",
-     "uuid": "adee08a0-ec12-48b3-9c3e-e58d7a478061"
-    },
-    {
-     "client": "URANIUM ENERGY CORPORATION",
-     "montant": 30000.0,
-     "poste": "2026-10-20",
-     "registrant": "BLANK ROME GOVERNMENT RELATIONS",
-     "sans_activite": false,
-     "soi_meme": false,
-     "sujets": [
-      "BUD",
-      "ENG"
-     ],
-     "type": "Q3",
-     "url": "https://lda.gov/filings/public/filing/73dd1b5f-4322-47ef-bd1c-651ba940e69d/print/",
-     "uuid": "73dd1b5f-4322-47ef-bd1c-651ba940e69d"
-    }
-   ],
-   "recherche": "URANIUM",
-   "revenus_firmes": 150000.0,
-   "sujets": [
-    {
-     "code": "ENG",
-     "nom": "Énergie et nucléaire"
-    },
-    {
-     "code": "BUD",
-     "nom": "Budget et crédits"
-    },
-    {
-     "code": "DEF",
-     "nom": "Défense"
-    },
-    {
-     "code": "NAT",
-     "nom": "Ressources naturelles"
-    }
-   ],
-   "total": 200000.0
   },
   "UVV": {
    "base": "firmes",
