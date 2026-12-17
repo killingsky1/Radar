@@ -9,6 +9,160 @@
    "dates_coherentes": true,
    "domaine_officiel": true,
    "empreinte": true,
+   "indicateur_de_la_liste_officielle": true,
+   "lien_du_quotidien": true,
+   "resume_lu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-17T20:45:33+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "details": [
+    [
+     "Indicateur",
+     "Indices des prix des produits industriels et des matières brutes"
+    ],
+    [
+     "Période",
+     "novembre 2026"
+    ]
+   ],
+   "indicateur": "Indices des prix des produits industriels et des matières brutes",
+   "lien": "https://www.statcan.gc.ca/daily-quotidien/261217/dq261217b-fra.htm",
+   "liste_officielle": "https://www150.statcan.gc.ca/n1/dai-quo/cal1-fra.htm",
+   "mis_a_jour": "2026-12-17T08:30:00-05:00",
+   "periode": "novembre 2026",
+   "resume": "En novembre, l'Indice des prix des produits industriels a reculé de 2,9 % d'un mois à l'autre et a augmenté de 8,6 % d'une année à l'autre. Parallèlement, l'Indice des prix des matières brutes a diminué de 7,2 % d'un mois à l'autre et il a crû de 14,6 % d'une année à l'autre."
+  },
+  "direction": 0,
+  "entities": [
+   "Statistique Canada"
+  ],
+  "id": "statcan:261217/dq261217b",
+  "kind": "indicateur_principal",
+  "notes": [],
+  "occurred_on": "2026-12-17",
+  "official_id": "261217/dq261217b",
+  "official_url": "https://www.statcan.gc.ca/daily-quotidien/261217/dq261217b-fra.htm",
+  "parser_version": "statcan-1",
+  "published_on": "2026-12-17",
+  "sha256": "22e04cead69934251a03c9055513dcb217456e2233d610158632c0e7df1485fb",
+  "source": "statcan",
+  "tickers": [],
+  "title": "Statistique Canada : Indices des prix des produits industriels et des matières brutes, novembre 2026"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "indicateur_de_la_liste_officielle": true,
+   "lien_du_quotidien": true,
+   "resume_lu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-17T20:45:33+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "details": [
+    [
+     "Indicateur",
+     "Opérations internationales du Canada en valeurs mobilières"
+    ],
+    [
+     "Période",
+     "octobre 2026"
+    ]
+   ],
+   "indicateur": "Opérations internationales du Canada en valeurs mobilières",
+   "lien": "https://www.statcan.gc.ca/daily-quotidien/261217/dq261217a-fra.htm",
+   "liste_officielle": "https://www150.statcan.gc.ca/n1/dai-quo/cal1-fra.htm",
+   "mis_a_jour": "2026-12-17T08:30:00-05:00",
+   "periode": "octobre 2026",
+   "resume": "Les investisseurs étrangers ont acquis pour 28,8 milliards de dollars de titres canadiens en octobre 2026, principalement sous la forme d'obligations de l'administration publique fédérale et d'actions de sociétés. Parallèlement, les investisseurs canadiens ont réduit leur exposition aux titres étrangers de 16,9 milliards de dollars, principalement en raison d'un désinvestissement important en actions américaines."
+  },
+  "direction": 0,
+  "entities": [
+   "Statistique Canada"
+  ],
+  "id": "statcan:261217/dq261217a",
+  "kind": "indicateur_principal",
+  "notes": [],
+  "occurred_on": "2026-12-17",
+  "official_id": "261217/dq261217a",
+  "official_url": "https://www.statcan.gc.ca/daily-quotidien/261217/dq261217a-fra.htm",
+  "parser_version": "statcan-1",
+  "published_on": "2026-12-17",
+  "sha256": "061e3bdbb5072e62b072b0b69b9b7da27484085504f14dbd989872859b097477",
+  "source": "statcan",
+  "tickers": [],
+  "title": "Statistique Canada : Opérations internationales du Canada en valeurs mobilières, octobre 2026"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "action_officielle": true,
+   "champs_requis": true,
+   "date_de_l_adresse_concorde": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "liste_sdn_lue": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "titre_et_liste_concordent": true
+  },
+  "collected_at": "2026-12-17T20:45:14+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "ajouts": {},
+   "communiques": [],
+   "retraits": 1,
+   "titre_officiel": "Venezuela-related Designation Removal"
+  },
+  "direction": 0,
+  "entities": [],
+  "id": "sanctions_us:20261217",
+  "kind": "sanctions",
+  "notes": [
+   "Retirés de la liste : 1 fiche."
+  ],
+  "occurred_on": "2026-12-17",
+  "official_id": "20261217",
+  "official_url": "https://ofac.treasury.gov/recent-actions/20261217",
+  "parser_version": "ofac-1",
+  "published_on": "2026-12-17",
+  "sha256": "f4304d57d88b01c428dba8387604771766a322b9a4fd846b81968f75ebac22d2",
+  "source": "sanctions_us",
+  "tickers": [],
+  "title": "Sanctions américaines (OFAC) : Venezuela-related Designation Removal"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
    "lien_identique_au_fil": true,
    "lien_ministere_coherent": true,
    "ministere_reconnu": true,
@@ -579,6 +733,154 @@
   "source": "usaspending",
   "tickers": [],
   "title": "Contrat fédéral américain de 364,9 M$ : CONSIGLI CONSTRUCTION CO., INC. (Défense)"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-17T20:45:26+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "NY06",
+   "elu": "Grace Meng",
+   "lecture_complete": true,
+   "nom_sec": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+   "rapport": "20021826",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "L3Harris Technologies, Inc. Common Stock (LHX) [ST]",
+     "avis": "2026-11-16",
+     "date": "2026-11-16",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Grace Meng",
+   "L3HARRIS TECHNOLOGIES, INC. /DE/"
+  ],
+  "id": "chambre_ptr:20021826:LHX:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-16",
+  "official_id": "20021826:LHX:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-16",
+  "sha256": "b474212b3bf142686b059af16acf5c511185b3258a6c7295ac998431af146770",
+  "source": "chambre_ptr",
+  "tickers": [
+   "LHX"
+  ],
+  "title": "Grace Meng (Chambre, NY06) vend LHX — conjoint·e"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-17T20:45:26+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "NY06",
+   "elu": "Grace Meng",
+   "lecture_complete": true,
+   "nom_sec": "Alphabet Inc.",
+   "rapport": "20021826",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Alphabet Inc. - Class A Common Stock (GOOGL) [ST]",
+     "avis": "2026-11-20",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Alphabet Inc. - Class A Common Stock (GOOGL) [ST]",
+     "avis": "2026-11-20",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "JT",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Grace Meng",
+   "Alphabet Inc."
+  ],
+  "id": "chambre_ptr:20021826:GOOGL:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-20",
+  "official_id": "20021826:GOOGL:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-16",
+  "sha256": "b474212b3bf142686b059af16acf5c511185b3258a6c7295ac998431af146770",
+  "source": "chambre_ptr",
+  "tickers": [
+   "GOOGL"
+  ],
+  "title": "Grace Meng (Chambre, NY06) achète GOOGL (2 transactions) — compte conjoint, enfant à charge"
  },
  {
   "amount_max": 50000000.0,
@@ -47094,144 +47396,6 @@
   "title": "William R. Keating (Chambre, MA09) vend LOW"
  },
  {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "LINDE PLC",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Linde plc - Ordinary Shares (LIN) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "LINDE PLC"
-  ],
-  "id": "chambre_ptr:20035340:LIN:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:LIN:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "LIN"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend LIN"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "KLA CORP",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "KLA Corporation - Common Stock (KLAC) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "KLA CORP"
-  ],
-  "id": "chambre_ptr:20035340:KLAC:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:KLAC:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "KLAC"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend KLAC"
- },
- {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -48336,172 +48500,6 @@
   "source": "concurrence_ca",
   "tickers": [],
   "title": "Bureau de la concurrence : examen de fusion conclu (lettre de non-intervention), Outwest Energy Inc. / Paramount Resources Ltd."
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "Sitka Ontario Solar LP",
-   "cibles": [
-    "Solarize Holdings LP",
-    "Potentia Solar Holdings II LP",
-    "PSI Solar Finance (FIT4) LP"
-   ],
-   "code": "CDP",
-   "conclusion": "2026-11-25",
-   "debut": "2026-11-12",
-   "details": [
-    [
-     "Acquéreur",
-     "Sitka Ontario Solar LP"
-    ],
-    [
-     "Visé(s)",
-     "Solarize Holdings LP, Potentia Solar Holdings II LP, PSI Solar Finance (FIT4) LP"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-12"
-    ],
-    [
-     "Examen conclu le",
-     "2026-11-25"
-    ],
-    [
-     "Résultat",
-     "certificat de décision préalable"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "2211"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "Sitka Ontario Solar LP / Solarize Holdings LP, Potentia Solar Holdings II LP et PSI Solar Finance (FIT4) LP",
-   "resultat": "certificat de décision préalable",
-   "scian": "2211"
-  },
-  "direction": 0,
-  "entities": [
-   "Sitka Ontario Solar LP",
-   "Solarize Holdings LP",
-   "Potentia Solar Holdings II LP",
-   "PSI Solar Finance (FIT4) LP"
-  ],
-  "id": "concurrence_ca:2026-11-12:sitka-ontario-solar-lp-solarize-holdings-lp-potentia-solar-holdings-ii-lp-et-psi:conclu",
-  "kind": "fusion_examen_conclu",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-25",
-  "official_id": "2026-11-12:sitka-ontario-solar-lp-solarize-holdings-lp-potentia-solar-holdings-ii-lp-et-psi:conclu",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "1e582dda458309c615cedbec9f5e8247138a9bd1fb754a4209d571f17cc2fd91",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion conclu (certificat de décision préalable), Sitka Ontario Solar LP / Solarize Holdings LP, Potentia Solar Holdings II LP et PSI Solar Finance (FIT4) LP"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "CH Robinson Worldwide Inc",
-   "cibles": [
-    "RXO Inc"
-   ],
-   "code": "LNI",
-   "conclusion": "2026-11-25",
-   "debut": "2026-10-28",
-   "details": [
-    [
-     "Acquéreur",
-     "CH Robinson Worldwide Inc"
-    ],
-    [
-     "Visé(s)",
-     "RXO Inc"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-10-28"
-    ],
-    [
-     "Examen conclu le",
-     "2026-11-25"
-    ],
-    [
-     "Résultat",
-     "lettre de non-intervention"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "4885"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "CH Robinson Worldwide Inc / RXO Inc",
-   "resultat": "lettre de non-intervention",
-   "scian": "4885"
-  },
-  "direction": 0,
-  "entities": [
-   "CH Robinson Worldwide Inc",
-   "RXO Inc"
-  ],
-  "id": "concurrence_ca:2026-10-28:ch-robinson-worldwide-inc-rxo-inc:conclu",
-  "kind": "fusion_examen_conclu",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-25",
-  "official_id": "2026-10-28:ch-robinson-worldwide-inc-rxo-inc:conclu",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "fa9ebd27bb8bb10adde03611c607434dbc8f932379ab86afc8c3827df45a5e30",
-  "source": "concurrence_ca",
-  "tickers": [
-   "RXO"
-  ],
-  "title": "Bureau de la concurrence : examen de fusion conclu (lettre de non-intervention), CH Robinson Worldwide Inc / RXO Inc"
  },
  {
   "amount_max": null,
@@ -54419,57 +54417,6 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Document présidentiel : Special Observances: Space; U.S. Declaration of Freedom (Proc. 11079)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-11-05T18:41:15+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Executive Office of the President"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-22787",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-11-06",
-   "sorte": "presidentiel",
-   "sous_type": null,
-   "titre_officiel": "Special Observances: Anti-Communism Week (Proc. 11078)",
-   "type": "Presidential Document"
-  },
-  "direction": 0,
-  "entities": [
-   "Executive Office of the President"
-  ],
-  "id": "registre_federal:2026-22787",
-  "kind": "presidentiel",
-  "notes": [],
-  "occurred_on": "2026-11-05",
-  "official_id": "2026-22787",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-22787/special-observances-anti-communism-week-proc-11078",
-  "parser_version": "registre-4",
-  "published_on": "2026-11-05",
-  "sha256": "db6118d0db6eee40b06ddb88a4f5adf4ef53b1f491a99d14cfc2578dabcef4f6",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Document présidentiel : Special Observances: Anti-Communism Week (Proc. 11078)"
  },
  {
   "amount_max": 109623316.0,
