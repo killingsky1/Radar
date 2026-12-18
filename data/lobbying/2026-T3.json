@@ -640,6 +640,85 @@
   "sujets": [],
   "total": null
  },
+ "CE": {
+  "base": "compagnie",
+  "complet": true,
+  "firmes": 1,
+  "lu": "2026-12-18T09:44:36+00:00",
+  "moins_de_5000": 0,
+  "nom": "Celanese Corp",
+  "pages": 1,
+  "rapports": [
+   {
+    "client": "CELANESE CORPORATION",
+    "montant": 330000.0,
+    "poste": "2026-10-20",
+    "registrant": "CELANESE CORPORATION",
+    "sans_activite": false,
+    "soi_meme": true,
+    "sujets": [
+     "ENV",
+     "FOO",
+     "SCI",
+     "TAX",
+     "TRA",
+     "TRD"
+    ],
+    "type": "Q3",
+    "url": "https://lda.gov/filings/public/filing/1f1801f8-f858-4161-be1f-e982975eda4e/print/",
+    "uuid": "1f1801f8-f858-4161-be1f-e982975eda4e"
+   },
+   {
+    "client": "CELANESE CORPORATION",
+    "montant": 80000.0,
+    "poste": "2026-10-20",
+    "registrant": "HOLLAND & KNIGHT LLP",
+    "sans_activite": false,
+    "soi_meme": false,
+    "sujets": [
+     "CHM",
+     "TAX",
+     "TRD"
+    ],
+    "type": "Q3",
+    "url": "https://lda.gov/filings/public/filing/913d39b5-6d1e-449b-a51f-10384f0b0867/print/",
+    "uuid": "913d39b5-6d1e-449b-a51f-10384f0b0867"
+   }
+  ],
+  "recherche": "CELANESE",
+  "revenus_firmes": 80000.0,
+  "sujets": [
+   {
+    "code": "TAX",
+    "nom": "Fiscalité (impôts)"
+   },
+   {
+    "code": "TRD",
+    "nom": "Commerce (intérieur et extérieur)"
+   },
+   {
+    "code": "CHM",
+    "nom": "Produits chimiques"
+   },
+   {
+    "code": "ENV",
+    "nom": "Environnement (dont Superfund)"
+   },
+   {
+    "code": "FOO",
+    "nom": "Industrie alimentaire (salubrité, étiquetage…)"
+   },
+   {
+    "code": "SCI",
+    "nom": "Science et technologie"
+   },
+   {
+    "code": "TRA",
+    "nom": "Transports"
+   }
+  ],
+  "total": 330000.0
+ },
  "CLF": {
   "base": "compagnie",
   "complet": true,
@@ -1173,6 +1252,20 @@
   "sujets": [],
   "total": null
  },
+ "FISI": {
+  "base": null,
+  "complet": true,
+  "firmes": 0,
+  "lu": "2026-12-18T09:44:36+00:00",
+  "moins_de_5000": 0,
+  "nom": "FINANCIAL INSTITUTIONS INC",
+  "pages": 1,
+  "rapports": [],
+  "recherche": "INSTITUTIONS",
+  "revenus_firmes": null,
+  "sujets": [],
+  "total": null
+ },
  "FLOC": {
   "base": null,
   "complet": true,
@@ -1580,6 +1673,20 @@
   "pages": 1,
   "rapports": [],
   "recherche": "INNVENTURE",
+  "revenus_firmes": null,
+  "sujets": [],
+  "total": null
+ },
+ "IVA": {
+  "base": null,
+  "complet": true,
+  "firmes": 0,
+  "lu": "2026-12-18T09:44:36+00:00",
+  "moins_de_5000": 0,
+  "nom": "Inventiva S.A.",
+  "pages": 1,
+  "rapports": [],
+  "recherche": "INVENTIVA",
   "revenus_firmes": null,
   "sujets": [],
   "total": null
@@ -2135,6 +2242,20 @@
   "sujets": [],
   "total": null
  },
+ "OXM": {
+  "base": null,
+  "complet": true,
+  "firmes": 0,
+  "lu": "2026-12-18T09:44:36+00:00",
+  "moins_de_5000": 0,
+  "nom": "OXFORD INDUSTRIES INC",
+  "pages": 1,
+  "rapports": [],
+  "recherche": "OXFORD",
+  "revenus_firmes": null,
+  "sujets": [],
+  "total": null
+ },
  "PAM": {
   "base": null,
   "complet": true,
@@ -2636,6 +2757,40 @@
   "revenus_firmes": null,
   "sujets": [],
   "total": null
+ },
+ "TFIN": {
+  "base": "firmes",
+  "complet": true,
+  "firmes": 1,
+  "lu": "2026-12-18T09:44:36+00:00",
+  "moins_de_5000": 0,
+  "nom": "Triumph Financial, Inc.",
+  "pages": 1,
+  "rapports": [
+   {
+    "client": "TRIUMPH FINANCIAL, INC.",
+    "montant": 60000.0,
+    "poste": "2026-10-12",
+    "registrant": "K&L GATES, LLP",
+    "sans_activite": false,
+    "soi_meme": false,
+    "sujets": [
+     "TRA"
+    ],
+    "type": "Q3",
+    "url": "https://lda.gov/filings/public/filing/d3dd41a7-fb8c-418c-8905-e686a079a209/print/",
+    "uuid": "d3dd41a7-fb8c-418c-8905-e686a079a209"
+   }
+  ],
+  "recherche": "TRIUMPH",
+  "revenus_firmes": 60000.0,
+  "sujets": [
+   {
+    "code": "TRA",
+    "nom": "Transports"
+   }
+  ],
+  "total": 60000.0
  },
  "TH": {
   "base": "firmes",

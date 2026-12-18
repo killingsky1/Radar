@@ -82,6 +82,85 @@
    "sujets": [],
    "total": null
   },
+  "CE": {
+   "base": "compagnie",
+   "complet": true,
+   "firmes": 1,
+   "lu": "2026-12-18T09:44:36+00:00",
+   "moins_de_5000": 0,
+   "nom": "Celanese Corp",
+   "pages": 1,
+   "rapports": [
+    {
+     "client": "CELANESE CORPORATION",
+     "montant": 330000.0,
+     "poste": "2026-10-20",
+     "registrant": "CELANESE CORPORATION",
+     "sans_activite": false,
+     "soi_meme": true,
+     "sujets": [
+      "ENV",
+      "FOO",
+      "SCI",
+      "TAX",
+      "TRA",
+      "TRD"
+     ],
+     "type": "Q3",
+     "url": "https://lda.gov/filings/public/filing/1f1801f8-f858-4161-be1f-e982975eda4e/print/",
+     "uuid": "1f1801f8-f858-4161-be1f-e982975eda4e"
+    },
+    {
+     "client": "CELANESE CORPORATION",
+     "montant": 80000.0,
+     "poste": "2026-10-20",
+     "registrant": "HOLLAND & KNIGHT LLP",
+     "sans_activite": false,
+     "soi_meme": false,
+     "sujets": [
+      "CHM",
+      "TAX",
+      "TRD"
+     ],
+     "type": "Q3",
+     "url": "https://lda.gov/filings/public/filing/913d39b5-6d1e-449b-a51f-10384f0b0867/print/",
+     "uuid": "913d39b5-6d1e-449b-a51f-10384f0b0867"
+    }
+   ],
+   "recherche": "CELANESE",
+   "revenus_firmes": 80000.0,
+   "sujets": [
+    {
+     "code": "TAX",
+     "nom": "Fiscalité (impôts)"
+    },
+    {
+     "code": "TRD",
+     "nom": "Commerce (intérieur et extérieur)"
+    },
+    {
+     "code": "CHM",
+     "nom": "Produits chimiques"
+    },
+    {
+     "code": "ENV",
+     "nom": "Environnement (dont Superfund)"
+    },
+    {
+     "code": "FOO",
+     "nom": "Industrie alimentaire (salubrité, étiquetage…)"
+    },
+    {
+     "code": "SCI",
+     "nom": "Science et technologie"
+    },
+    {
+     "code": "TRA",
+     "nom": "Transports"
+    }
+   ],
+   "total": 330000.0
+  },
   "CLW": {
    "base": "firmes",
    "complet": true,
@@ -163,20 +242,6 @@
    "sujets": [],
    "total": null
   },
-  "CVGI": {
-   "base": null,
-   "complet": true,
-   "firmes": 0,
-   "lu": "2026-12-16T06:49:30+00:00",
-   "moins_de_5000": 0,
-   "nom": "Commercial Vehicle Group, Inc.",
-   "pages": 2,
-   "rapports": [],
-   "recherche": "COMMERCIAL",
-   "revenus_firmes": null,
-   "sujets": [],
-   "total": null
-  },
   "EXYN": {
    "base": null,
    "complet": true,
@@ -191,6 +256,20 @@
    "sujets": [],
    "total": null
   },
+  "FISI": {
+   "base": null,
+   "complet": true,
+   "firmes": 0,
+   "lu": "2026-12-18T09:44:36+00:00",
+   "moins_de_5000": 0,
+   "nom": "FINANCIAL INSTITUTIONS INC",
+   "pages": 1,
+   "rapports": [],
+   "recherche": "INSTITUTIONS",
+   "revenus_firmes": null,
+   "sujets": [],
+   "total": null
+  },
   "GPRE": {
    "base": null,
    "complet": true,
@@ -201,20 +280,6 @@
    "pages": 1,
    "rapports": [],
    "recherche": "PLAINS",
-   "revenus_firmes": null,
-   "sujets": [],
-   "total": null
-  },
-  "HBCP": {
-   "base": null,
-   "complet": false,
-   "firmes": 0,
-   "lu": "2026-12-16T06:49:30+00:00",
-   "moins_de_5000": 0,
-   "nom": "HOME BANCORP, INC.",
-   "pages": 4,
-   "rapports": [],
-   "recherche": "HOME",
    "revenus_firmes": null,
    "sujets": [],
    "total": null
@@ -260,72 +325,6 @@
    "revenus_firmes": null,
    "sujets": [],
    "total": null
-  },
-  "LRN": {
-   "base": "firmes",
-   "complet": true,
-   "firmes": 3,
-   "lu": "2026-12-11T11:36:26+00:00",
-   "moins_de_5000": 0,
-   "nom": "Stride, Inc.",
-   "pages": 1,
-   "rapports": [
-    {
-     "client": "STRIDE, INC",
-     "montant": 80000.0,
-     "poste": "2026-10-19",
-     "registrant": "DB3, LLC (FKA THE DASCHLE GROUP)",
-     "sans_activite": false,
-     "soi_meme": false,
-     "sujets": [
-      "EDU"
-     ],
-     "type": "Q3",
-     "url": "https://lda.gov/filings/public/filing/07d3d0be-7c0a-4c9a-a082-3664b9569b34/print/",
-     "uuid": "07d3d0be-7c0a-4c9a-a082-3664b9569b34"
-    },
-    {
-     "client": "STRIDE, INC.",
-     "montant": 80000.0,
-     "poste": "2026-10-20",
-     "registrant": "GREENBERG TRAURIG, LLP",
-     "sans_activite": false,
-     "soi_meme": false,
-     "sujets": [
-      "DEF"
-     ],
-     "type": "Q3",
-     "url": "https://lda.gov/filings/public/filing/c27d26e5-40b1-4f04-90e8-01ef93cd5d0b/print/",
-     "uuid": "c27d26e5-40b1-4f04-90e8-01ef93cd5d0b"
-    },
-    {
-     "client": "STRIDE INC",
-     "montant": 80000.0,
-     "poste": "2026-10-20",
-     "registrant": "THEGROUP DC, LLC",
-     "sans_activite": false,
-     "soi_meme": false,
-     "sujets": [
-      "EDU"
-     ],
-     "type": "Q3",
-     "url": "https://lda.gov/filings/public/filing/16661035-6df6-4be5-80ee-62008f0bb3e9/print/",
-     "uuid": "16661035-6df6-4be5-80ee-62008f0bb3e9"
-    }
-   ],
-   "recherche": "STRIDE",
-   "revenus_firmes": 240000.0,
-   "sujets": [
-    {
-     "code": "EDU",
-     "nom": "Éducation"
-    },
-    {
-     "code": "DEF",
-     "nom": "Défense"
-    }
-   ],
-   "total": 240000.0
   },
   "LVWR": {
    "base": null,
@@ -397,16 +396,16 @@
    "sujets": [],
    "total": null
   },
-  "TMC": {
+  "OXM": {
    "base": null,
    "complet": true,
    "firmes": 0,
-   "lu": "2026-12-15T08:30:58+00:00",
+   "lu": "2026-12-18T09:44:36+00:00",
    "moins_de_5000": 0,
-   "nom": "TMC the metals Co Inc.",
-   "pages": 2,
+   "nom": "OXFORD INDUSTRIES INC",
+   "pages": 1,
    "rapports": [],
-   "recherche": "METALS",
+   "recherche": "OXFORD",
    "revenus_firmes": null,
    "sujets": [],
    "total": null
@@ -424,50 +423,6 @@
    "revenus_firmes": null,
    "sujets": [],
    "total": null
-  },
-  "TROX": {
-   "base": "firmes",
-   "complet": true,
-   "firmes": 1,
-   "lu": "2026-12-11T11:36:26+00:00",
-   "moins_de_5000": 0,
-   "nom": "Tronox Holdings plc",
-   "pages": 1,
-   "rapports": [
-    {
-     "client": "TRONOX HOLDINGS PLC.",
-     "montant": 60000.0,
-     "poste": "2026-10-27",
-     "registrant": "SQUIRE PATTON BOGGS",
-     "sans_activite": false,
-     "soi_meme": false,
-     "sujets": [
-      "DEF",
-      "FOR",
-      "NAT"
-     ],
-     "type": "3A",
-     "url": "https://lda.gov/filings/public/filing/cbd1b507-5b37-4d58-9969-7bc9b4dd0182/print/",
-     "uuid": "cbd1b507-5b37-4d58-9969-7bc9b4dd0182"
-    }
-   ],
-   "recherche": "TRONOX",
-   "revenus_firmes": 60000.0,
-   "sujets": [
-    {
-     "code": "DEF",
-     "nom": "Défense"
-    },
-    {
-     "code": "FOR",
-     "nom": "Relations étrangères"
-    },
-    {
-     "code": "NAT",
-     "nom": "Ressources naturelles"
-    }
-   ],
-   "total": 60000.0
   },
   "UVV": {
    "base": "firmes",
