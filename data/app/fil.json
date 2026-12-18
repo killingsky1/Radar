@@ -3,6 +3,87 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
+  "category": "militaire",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-18T01:31:28+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/12/le-gouvernement-du-canada-fera-lacquisition-et-lessai-de-840-drones-de-fabrication-canadienne-destines-aux-forces-armees-canadiennes.html",
+   "ministere": "Défense nationale",
+   "mis_a_jour": "2026-12-17T18:22:31-05:00",
+   "resume": "Aujourd’hui, l’honorable David J. McGuinty, ministre de la Défense nationale, a annoncé que le gouvernement du Canada a attribué des contrats d’une valeur de 7,6 millions de dollars à l’entreprise frédérictonnaise Aerial Vehicle Safety Solutions Inc. (AVSS) pour la fourniture de 840 drones à vue à la première personne (FPV) fabriqués au Canada.",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Défense nationale"
+  ],
+  "id": "nouvelles_defense_ca:ministere-defense-nationale/nouvelles/2026/12/le-gouvernement-du-canada-fera-lacquisition-et-lessai-de-840-drones-de-fabrication-canadienne-destines-aux-forces-armees-canadiennes.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-17",
+  "official_id": "ministere-defense-nationale/nouvelles/2026/12/le-gouvernement-du-canada-fera-lacquisition-et-lessai-de-840-drones-de-fabrication-canadienne-destines-aux-forces-armees-canadiennes.html",
+  "official_url": "https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/12/le-gouvernement-du-canada-fera-lacquisition-et-lessai-de-840-drones-de-fabrication-canadienne-destines-aux-forces-armees-canadiennes.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-17",
+  "sha256": "eb6d7ca56f704fcb7b8af57cab44d92e74abaff6675a1a97ad6a81b5e7b70a05",
+  "source": "nouvelles_defense_ca",
+  "tickers": [],
+  "title": "Le gouvernement du Canada fera l’acquisition et l’essai de 840 drones de fabrication canadienne destinés aux Forces armées canadiennes"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "communique_officiel": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-18T01:31:13+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "titre_officiel": "Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires"
+  },
+  "direction": 0,
+  "entities": [],
+  "id": "doj_antitrust:justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+  "kind": "antitrust",
+  "notes": [],
+  "occurred_on": "2026-12-17",
+  "official_id": "justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+  "official_url": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+  "parser_version": "doj-1",
+  "published_on": "2026-12-17",
+  "sha256": "11451c86bbc581f96f2c54ff518d1054991b63ac1e97cd44014bb9d3be80839b",
+  "source": "doj_antitrust",
+  "tickers": [],
+  "title": "Antitrust (ministère de la Justice) : Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
   "category": "canada",
   "checks": {
    "champs_requis": true,
@@ -54366,57 +54447,6 @@
   "source": "nouvelles_defense_ca",
   "tickers": [],
   "title": "Des navires de la Marine royale canadienne rentrent au Canada après une mission de l’OTAN de lutte contre les mines en Europe"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-11-05T18:41:16+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Executive Office of the President"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-22789",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-11-06",
-   "sorte": "presidentiel",
-   "sous_type": null,
-   "titre_officiel": "Special Observances: Space; U.S. Declaration of Freedom (Proc. 11079)",
-   "type": "Presidential Document"
-  },
-  "direction": 0,
-  "entities": [
-   "Executive Office of the President"
-  ],
-  "id": "registre_federal:2026-22789",
-  "kind": "presidentiel",
-  "notes": [],
-  "occurred_on": "2026-11-05",
-  "official_id": "2026-22789",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-22789/special-observances-space-us-declaration-of-freedom-proc-11079",
-  "parser_version": "registre-4",
-  "published_on": "2026-11-05",
-  "sha256": "654f8dc6dccf0e770bd9f1ed1d254983d307b8dd78ffb1cbcf66e650c192226c",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Document présidentiel : Special Observances: Space; U.S. Declaration of Freedom (Proc. 11079)"
  },
  {
   "amount_max": 109623316.0,
