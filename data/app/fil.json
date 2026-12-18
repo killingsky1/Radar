@@ -3,6 +3,601 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "indicateur_de_la_liste_officielle": true,
+   "lien_du_quotidien": true,
+   "resume_lu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-18T20:47:14+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "details": [
+    [
+     "Indicateur",
+     "Investissement en construction de bâtiments"
+    ],
+    [
+     "Période",
+     "octobre 2026"
+    ]
+   ],
+   "indicateur": "Investissement en construction de bâtiments",
+   "lien": "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218b-fra.htm",
+   "liste_officielle": "https://www150.statcan.gc.ca/n1/dai-quo/cal1-fra.htm",
+   "mis_a_jour": "2026-12-18T08:30:00-05:00",
+   "periode": "octobre 2026",
+   "resume": "La valeur totale de l'investissement en construction de bâtiments a diminué de 325,2 millions de dollars (-1,4 %) en octobre pour s'établir à 23,0 milliards de dollars."
+  },
+  "direction": 0,
+  "entities": [
+   "Statistique Canada"
+  ],
+  "id": "statcan:261218/dq261218b",
+  "kind": "indicateur_principal",
+  "notes": [],
+  "occurred_on": "2026-12-18",
+  "official_id": "261218/dq261218b",
+  "official_url": "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218b-fra.htm",
+  "parser_version": "statcan-1",
+  "published_on": "2026-12-18",
+  "sha256": "54cacc08fabb56f5a77454fb38ad67e19426695aeee95f8c0cee9b0c4ce249e8",
+  "source": "statcan",
+  "tickers": [],
+  "title": "Statistique Canada : Investissement en construction de bâtiments, octobre 2026"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "indicateur_de_la_liste_officielle": true,
+   "lien_du_quotidien": true,
+   "resume_lu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-18T20:47:14+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "details": [
+    [
+     "Indicateur",
+     "Commerce de détail"
+    ],
+    [
+     "Période",
+     "octobre 2026"
+    ]
+   ],
+   "indicateur": "Commerce de détail",
+   "lien": "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218a-fra.htm",
+   "liste_officielle": "https://www150.statcan.gc.ca/n1/dai-quo/cal1-fra.htm",
+   "mis_a_jour": "2026-12-18T08:30:00-05:00",
+   "periode": "octobre 2026",
+   "resume": "Les ventes au détail ont diminué de 1,0 % en octobre pour s'établir à 74,4 milliards de dollars. Les ventes ont reculé dans 7 des 9 sous-secteurs, et ce sont les concessionnaires de véhicules et de pièces automobiles qui ont enregistré la baisse la plus marquée."
+  },
+  "direction": 0,
+  "entities": [
+   "Statistique Canada"
+  ],
+  "id": "statcan:261218/dq261218a",
+  "kind": "indicateur_principal",
+  "notes": [],
+  "occurred_on": "2026-12-18",
+  "official_id": "261218/dq261218a",
+  "official_url": "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218a-fra.htm",
+  "parser_version": "statcan-1",
+  "published_on": "2026-12-18",
+  "sha256": "30f2c3c23f543fdb074526872bd6466c05a475d887979e1a88c6cf4065cae9b0",
+  "source": "statcan",
+  "tickers": [],
+  "title": "Statistique Canada : Commerce de détail, octobre 2026"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "militaire",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-18T20:47:09+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/12/le-bapteme-du-futur-ncsm-preserver-fait-progresser-le-renouvellement-de-la-flotte-navale-du-canada.html",
+   "ministere": "Défense nationale",
+   "mis_a_jour": "2026-12-18T15:09:13-05:00",
+   "resume": "Le Canada renouvelle sa flotte navale pour répondre aux exigences d’un environnement de sécurité de plus en plus complexe.",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Défense nationale"
+  ],
+  "id": "nouvelles_defense_ca:ministere-defense-nationale/nouvelles/2026/12/le-bapteme-du-futur-ncsm-preserver-fait-progresser-le-renouvellement-de-la-flotte-navale-du-canada.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-18",
+  "official_id": "ministere-defense-nationale/nouvelles/2026/12/le-bapteme-du-futur-ncsm-preserver-fait-progresser-le-renouvellement-de-la-flotte-navale-du-canada.html",
+  "official_url": "https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/12/le-bapteme-du-futur-ncsm-preserver-fait-progresser-le-renouvellement-de-la-flotte-navale-du-canada.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-18",
+  "sha256": "1cc40e1faa120466002aa6808cd03bdcd18c1978bcbf723a2ad9ea65bb80f5a5",
+  "source": "nouvelles_defense_ca",
+  "tickers": [],
+  "title": "Le baptême du futur NCSM Preserver fait progresser le renouvellement de la flotte navale du Canada"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "action_officielle": true,
+   "champs_requis": true,
+   "date_de_l_adresse_concorde": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "liste_sdn_lue": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "titre_et_liste_concordent": true
+  },
+  "collected_at": "2026-12-18T20:46:57+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "ajouts": {
+    "entités": 23,
+    "navires": 1,
+    "personnes": 9
+   },
+   "communiques": [
+    "Operation Economic Outcast Continues with Sanctions Targeting Iran's Trade of Petroleum Products and Petrochemical Products",
+    "Further Sanctions on the Cuban Regime's Financial Facilitators and Economic Enablers",
+    "Terrorist Designation of Maniac Murder Cult",
+    "Sanctioning Irans Trade in Petroleum Products and Petrochemical Products"
+   ],
+   "retraits": 15,
+   "titre_officiel": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions"
+  },
+  "direction": 0,
+  "entities": [],
+  "id": "sanctions_us:20261218",
+  "kind": "sanctions",
+  "notes": [
+   "Communiqué du Trésor : Operation Economic Outcast Continues with Sanctions Targeting Iran's Trade of Petroleum Products and Petrochemical Products",
+   "Communiqué du Trésor : Further Sanctions on the Cuban Regime's Financial Facilitators and Economic Enablers",
+   "Ajoutés à la liste des sanctions (SDN) : 9 personnes, 23 entités, 1 navires.",
+   "Retirés de la liste : 15 fiches."
+  ],
+  "occurred_on": "2026-12-18",
+  "official_id": "20261218",
+  "official_url": "https://ofac.treasury.gov/recent-actions/20261218",
+  "parser_version": "ofac-1",
+  "published_on": "2026-12-18",
+  "sha256": "84d36a1e3b0b82849993f4efa3909a305e89144f8ac75d8513ce32bfbe9d81b7",
+  "source": "sanctions_us",
+  "tickers": [],
+  "title": "Sanctions américaines (OFAC) : Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-18T20:46:53+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "209742",
+   "date_rapport": "2026-12-16",
+   "long": 77702,
+   "marche": "Nasdaq-100 (E-mini)",
+   "net": 22343,
+   "nom_officiel": "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 327560,
+   "short": 55359,
+   "variation": 4912
+  },
+  "direction": 1,
+  "entities": [
+   "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261216209742F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-16",
+  "official_id": "261216209742F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261216209742F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-18",
+  "sha256": "4447d4093ef3fb0c1d22695fc9bc18703fd10f337e8587e447408f456597e7c1",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Nasdaq-100 (E-mini) : les gros spéculateurs sont acheteurs nets de 22 343 contrats (+4 912 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-18T20:46:53+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "13874A",
+   "date_rapport": "2026-12-16",
+   "long": 328480,
+   "marche": "S&P 500 (E-mini)",
+   "net": -46234,
+   "nom_officiel": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 2648405,
+   "short": 374714,
+   "variation": -8649
+  },
+  "direction": -1,
+  "entities": [
+   "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:26121613874AF",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-16",
+  "official_id": "26121613874AF",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=26121613874AF",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-18",
+  "sha256": "bba325492f96996ccd0f8564b3f5920eca2004e5d76e8849aa131e760751c441",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "S&P 500 (E-mini) : les gros spéculateurs sont vendeurs nets de 46 234 contrats (−8 649 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-18T20:46:53+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "133741",
+   "date_rapport": "2026-12-16",
+   "long": 13552,
+   "marche": "Bitcoin (CME)",
+   "net": -1075,
+   "nom_officiel": "BITCOIN - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 20669,
+   "short": 14627,
+   "variation": -1311
+  },
+  "direction": -1,
+  "entities": [
+   "BITCOIN - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261216133741F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-16",
+  "official_id": "261216133741F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261216133741F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-18",
+  "sha256": "55bc32b00211e15888e1846b976e7a90418f674701955a1ff973cbc3d069bfe7",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Bitcoin (CME) : les gros spéculateurs sont vendeurs nets de 1 075 contrats (−1 311 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-18T20:46:53+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "090741",
+   "date_rapport": "2026-12-16",
+   "long": 37153,
+   "marche": "Dollar canadien",
+   "net": -126089,
+   "nom_officiel": "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+   "open_interest": 299884,
+   "short": 163242,
+   "variation": -4041
+  },
+  "direction": -1,
+  "entities": [
+   "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261216090741F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-16",
+  "official_id": "261216090741F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261216090741F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-18",
+  "sha256": "2f97062f7df59200395744e15acfe144bd592633e220fc5894a9bb1b27951ea8",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Dollar canadien : les gros spéculateurs sont vendeurs nets de 126 089 contrats (−4 041 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-18T20:46:53+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "088691",
+   "date_rapport": "2026-12-16",
+   "long": 217323,
+   "marche": "Or",
+   "net": 168557,
+   "nom_officiel": "GOLD - COMMODITY EXCHANGE INC.",
+   "open_interest": 365321,
+   "short": 48766,
+   "variation": 844
+  },
+  "direction": 1,
+  "entities": [
+   "GOLD - COMMODITY EXCHANGE INC."
+  ],
+  "id": "cftc_cot:261216088691F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-16",
+  "official_id": "261216088691F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261216088691F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-18",
+  "sha256": "67cf81246ba202fd6cdc936143080827c006d15f7e549822e52bc634741f1d7f",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Or : les gros spéculateurs sont acheteurs nets de 168 557 contrats (+844 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-18T20:46:53+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "085692",
+   "date_rapport": "2026-12-16",
+   "long": 71803,
+   "marche": "Cuivre",
+   "net": 13729,
+   "nom_officiel": "COPPER- #1 - COMMODITY EXCHANGE INC.",
+   "open_interest": 297642,
+   "short": 58074,
+   "variation": 286
+  },
+  "direction": 1,
+  "entities": [
+   "COPPER- #1 - COMMODITY EXCHANGE INC."
+  ],
+  "id": "cftc_cot:261216085692F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-16",
+  "official_id": "261216085692F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261216085692F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-18",
+  "sha256": "9ade2397de68f22f07a00bf5bc49f93432bf3d2a47bef75ecdea12d846939ed9",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Cuivre : les gros spéculateurs sont acheteurs nets de 13 729 contrats (+286 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-18T20:46:53+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "067651",
+   "date_rapport": "2026-12-16",
+   "long": 280767,
+   "marche": "Pétrole WTI",
+   "net": 28824,
+   "nom_officiel": "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE",
+   "open_interest": 1832155,
+   "short": 251943,
+   "variation": -3184
+  },
+  "direction": -1,
+  "entities": [
+   "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE"
+  ],
+  "id": "cftc_cot:261216067651F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-16",
+  "official_id": "261216067651F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261216067651F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-18",
+  "sha256": "aec25bee071a95984140adf07c61ee0cc3b7dbc90b8eb7255f13fd9f0d900ab8",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Pétrole WTI : les gros spéculateurs sont acheteurs nets de 28 824 contrats (−3 184 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "baleines",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "marche_attendu": true,
+   "positions_coherentes": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "variation_coherente": true
+  },
+  "collected_at": "2026-12-18T20:46:53+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "code": "043602",
+   "date_rapport": "2026-12-16",
+   "long": 962533,
+   "marche": "Obligations américaines 10 ans",
+   "net": -673617,
+   "nom_officiel": "UST 10Y NOTE - CHICAGO BOARD OF TRADE",
+   "open_interest": 6315217,
+   "short": 1636150,
+   "variation": 25279
+  },
+  "direction": 1,
+  "entities": [
+   "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+  ],
+  "id": "cftc_cot:261216043602F",
+  "kind": "positions_speculateurs",
+  "notes": [],
+  "occurred_on": "2026-12-16",
+  "official_id": "261216043602F",
+  "official_url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?id=261216043602F",
+  "parser_version": "cftc-1",
+  "published_on": "2026-12-18",
+  "sha256": "c2df558ce36d63a1e16681e770c6cab7d86b1275f67e1a043ff2cf22067fa884",
+  "source": "cftc_cot",
+  "tickers": [],
+  "title": "Obligations américaines 10 ans : les gros spéculateurs sont vendeurs nets de 673 617 contrats (+25 279 en une semaine)"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
   "category": "militaire",
   "checks": {
    "champs_requis": true,
@@ -241,55 +836,6 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "action_officielle": true,
-   "champs_requis": true,
-   "date_de_l_adresse_concorde": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "liste_sdn_lue": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "titre_et_liste_concordent": true
-  },
-  "collected_at": "2026-12-18T16:43:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "ajouts": {
-    "entités": 23,
-    "navires": 1,
-    "personnes": 9
-   },
-   "communiques": [],
-   "retraits": 15,
-   "titre_officiel": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions"
-  },
-  "direction": 0,
-  "entities": [],
-  "id": "sanctions_us:20261218",
-  "kind": "sanctions",
-  "notes": [
-   "Ajoutés à la liste des sanctions (SDN) : 9 personnes, 23 entités, 1 navires.",
-   "Retirés de la liste : 15 fiches."
-  ],
-  "occurred_on": "2026-12-18",
-  "official_id": "20261218",
-  "official_url": "https://ofac.treasury.gov/recent-actions/20261218",
-  "parser_version": "ofac-1",
-  "published_on": "2026-12-18",
-  "sha256": "84d36a1e3b0b82849993f4efa3909a305e89144f8ac75d8513ce32bfbe9d81b7",
-  "source": "sanctions_us",
-  "tickers": [],
-  "title": "Sanctions américaines (OFAC) : Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions"
  },
  {
   "amount_max": 15000.0,
@@ -32564,472 +33110,6 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-15T08:42:10+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 1992983.0,
-   "amendement": "2",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0001860871",
-   "cik_sujet_entete": "0001860871",
-   "date_evenement": "2026-12-09",
-   "declarant": "Kirti Desai",
-   "extrait_but": "Item 4 of the Schedule 13D is hereby amended and supplemented by adding the following: The information set forth in Items 3 and 6 of this Amendment is incorporated into this Item 4 by reference.",
-   "nb_personnes": 1,
-   "nom_emetteur": "Tevogen Inc.",
-   "pourcentage": 2.74,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "IN"
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Kirti Desai",
-   "Tevogen Inc."
-  ],
-  "id": "sec_13dg:0001123292-26-001659",
-  "kind": "sous_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-12-09",
-  "official_id": "0001123292-26-001659",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1860871/000112329226001659/0001123292-26-001659-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-12-11",
-  "sha256": "6fe71253fa5b663708edd84a09850c16fb7b7cebfcaba5dc251a0e815d114d0a",
-  "source": "sec_13dg",
-  "tickers": [
-   "TVGN"
-  ],
-  "title": "Kirti Desai passe sous 5 % de Tevogen Inc. : il en détient maintenant 2,74 % (13D, intentions actives, mise à jour n° 2)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-15T08:42:10+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 633711.0,
-   "amendement": "1",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0000798528",
-   "cik_sujet_entete": "0000798528",
-   "date_evenement": "2026-12-09",
-   "declarant": "Two Seas Capital LP",
-   "extrait_but": "Item 4 of the Schedule 13D is hereby supplemented by the addition of the following: On December 9, 2026, the Merger was consummated (the \"Closing\"). Immediately prior to the Closing, the aggregate principal amount of approximately $7.5 million of convertible debentures of AOM (the \"AOM Bridge Debent",
-   "nb_personnes": 3,
-   "nom_emetteur": "American Ocean Minerals Corporation (f/k/a Odyssey Marine Exploration, Inc.)",
-   "pourcentage": 2.0,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "HC",
-    "IA",
-    "IN",
-    "OO",
-    "PN"
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Two Seas Capital LP",
-   "ODYSSEY MARINE EXPLORATION INC"
-  ],
-  "id": "sec_13dg:0000902664-26-004833",
-  "kind": "sous_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-12-09",
-  "official_id": "0000902664-26-004833",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/798528/000090266426004833/0000902664-26-004833-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-12-11",
-  "sha256": "e5297da2d4dc203f9293e15644865357c72844e9a805483b8c0c8a4cd4df1a95",
-  "source": "sec_13dg",
-  "tickers": [
-   "AOMC"
-  ],
-  "title": "Two Seas Capital LP passe sous 5 % de ODYSSEY MARINE EXPLORATION INC : il en détient maintenant 2 % (13D, intentions actives, mise à jour n° 1)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-15T08:42:09+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 25408967.0,
-   "amendement": "10",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": null,
-   "cik_emetteur": "0001803914",
-   "cik_sujet_entete": "0001803914",
-   "date_evenement": "2026-12-09",
-   "declarant": "Gyorgy Gattyan",
-   "extrait_but": null,
-   "nb_personnes": 4,
-   "nom_emetteur": "Playboy, Inc.",
-   "pourcentage": 19.7,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "HC",
-    "IN",
-    "OO"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Gyorgy Gattyan",
-   "Playboy, Inc."
-  ],
-  "id": "sec_13dg:0002044274-26-000008",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-12-09",
-  "official_id": "0002044274-26-000008",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1803914/000204427426000008/0002044274-26-000008-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-12-11",
-  "sha256": "feadb241bb84581be81c2b2c9f650b9fb5b2700299e8cf38857b097d00f13808",
-  "source": "sec_13dg",
-  "tickers": [
-   "PLBY"
-  ],
-  "title": "Gyorgy Gattyan détient 19,7 % de Playboy, Inc. (13D, intentions actives, mise à jour n° 10)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-15T08:42:09+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 108477295.0,
-   "amendement": "1",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": false,
-   "cik_emetteur": "0001795851",
-   "cik_sujet_entete": "0001795851",
-   "date_evenement": "2026-12-09",
-   "declarant": "Glen Anthony Whitefoord Steward",
-   "extrait_but": "The Reporting Persons acquired and hold the securities reported in this Schedule 13D for investment and in connection with their financing of the Issuer and Mr. Steward's service as Chairman and a director of the Issuer. The Series A conversion and dividend payment are described in Item 3. Mr. Stewa",
-   "nb_personnes": 8,
-   "nom_emetteur": "Stewards, Inc.",
-   "pourcentage": 35.4,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "CO",
-    "IN",
-    "OO"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Glen Anthony Whitefoord Steward",
-   "Stewards, Inc."
-  ],
-  "id": "sec_13dg:0001663577-26-000398",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-12-09",
-  "official_id": "0001663577-26-000398",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000398/0001663577-26-000398-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-12-11",
-  "sha256": "457230c32985d6ba8b7c161402212c855d4f7781a78e44b882886952098bb8bb",
-  "source": "sec_13dg",
-  "tickers": [
-   "SWRD"
-  ],
-  "title": "Glen Anthony Whitefoord Steward détient 35,4 % de Stewards, Inc. (13D, intentions actives, mise à jour n° 1)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-15T08:42:09+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 148950.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": null,
-   "cik_emetteur": "0001687277",
-   "cik_sujet_entete": "0001687277",
-   "date_evenement": "2026-12-04",
-   "declarant": "Orca Capital AG",
-   "extrait_but": null,
-   "nb_personnes": 1,
-   "nom_emetteur": "ReTo Eco-Solutions, Inc.",
-   "pourcentage": 9.9,
-   "type": "SCHEDULE 13G",
-   "types_declarants": [
-    "CO"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Orca Capital AG",
-   "ReTo Eco-Solutions, Inc."
-  ],
-  "id": "sec_13dg:0001493152-26-056452",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-12-04",
-  "official_id": "0001493152-26-056452",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1687277/000149315226056452/0001493152-26-056452-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-12-11",
-  "sha256": "d2d1f367a1d4cf12a8409bee9e87fcd13fb91210d4f23a5aece05d129415350e",
-  "source": "sec_13dg",
-  "tickers": [
-   "RETO"
-  ],
-  "title": "Orca Capital AG détient 9,9 % de ReTo Eco-Solutions, Inc. (13G, placement passif)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-15T08:42:09+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 5143913.0,
-   "amendement": "8",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": null,
-   "cik_emetteur": "0001704711",
-   "cik_sujet_entete": "0001704711",
-   "date_evenement": "2026-11-25",
-   "declarant": "Fund 1 Investments, LLC",
-   "extrait_but": null,
-   "nb_personnes": 1,
-   "nom_emetteur": "Funko, Inc.",
-   "pourcentage": 9.1,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "HC",
-    "OO"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Fund 1 Investments, LLC",
-   "Funko, Inc."
-  ],
-  "id": "sec_13dg:0000921895-26-003329",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-25",
-  "official_id": "0000921895-26-003329",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1704711/000092189526003329/0000921895-26-003329-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-12-11",
-  "sha256": "8ed4ef98eef97780ed0cc346945f6c6dabafe488cad5bc3b37300457d92bb0b8",
-  "source": "sec_13dg",
-  "tickers": [
-   "FNKO"
-  ],
-  "title": "Fund 1 Investments, LLC détient 9,1 % de Funko, Inc. (13D, intentions actives, mise à jour n° 8)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-15T08:42:08+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 66049615.0,
-   "amendement": "5",
-   "bourse": "Nasdaq",
-   "but_sous_evalue": null,
-   "cik_emetteur": "0001851484",
-   "cik_sujet_entete": "0001851484",
-   "date_evenement": "2026-12-09",
-   "declarant": "Citius Pharmaceuticals, Inc.",
-   "extrait_but": null,
-   "nb_personnes": 1,
-   "nom_emetteur": "CITIUS ONCOLOGY, INC.",
-   "pourcentage": 69.6,
-   "type": "SCHEDULE 13D/A",
-   "types_declarants": [
-    "CO"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Citius Pharmaceuticals, Inc.",
-   "CITIUS ONCOLOGY, INC."
-  ],
-  "id": "sec_13dg:0001213900-26-128942",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-12-09",
-  "official_id": "0001213900-26-128942",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026128942/0001213900-26-128942-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-12-11",
-  "sha256": "6256506f6106866e52bfe91f8d87832a37d723ef93474bbc621f0ed3340c075d",
-  "source": "sec_13dg",
-  "tickers": [
-   "CTOR"
-  ],
-  "title": "Citius Pharmaceuticals, Inc. détient 69,6 % de CITIUS ONCOLOGY, INC. (13D, intentions actives, mise à jour n° 5)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "baleines",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "emetteur_coherent": true,
-   "empreinte": true,
-   "pourcentage_valide": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-15T08:42:08+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "actions": 794110.0,
-   "amendement": null,
-   "bourse": "Nasdaq",
-   "but_sous_evalue": null,
-   "cik_emetteur": "0001604191",
-   "cik_sujet_entete": "0001604191",
-   "date_evenement": "2026-11-22",
-   "declarant": "Butcher Jason Thomas Kelly",
-   "extrait_but": null,
-   "nb_personnes": 2,
-   "nom_emetteur": "GridAI Power Corp.",
-   "pourcentage": 6.0,
-   "type": "SCHEDULE 13G",
-   "types_declarants": [
-    "CO",
-    "IN"
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Butcher Jason Thomas Kelly",
-   "GridAI Power Corp."
-  ],
-  "id": "sec_13dg:0001104659-26-136652",
-  "kind": "plus_5_pourcent",
-  "notes": [],
-  "occurred_on": "2026-11-22",
-  "official_id": "0001104659-26-136652",
-  "official_url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136652/0001104659-26-136652-index.htm",
-  "parser_version": "sec-8",
-  "published_on": "2026-12-11",
-  "sha256": "b02ad1f5c6ea913c89a957e5fb87d775c366cdfc4c5e968eaec0de22d0b06cae",
-  "source": "sec_13dg",
-  "tickers": [
-   "GRDX"
-  ],
-  "title": "Butcher Jason Thomas Kelly détient 6 % de GridAI Power Corp. (13G, placement passif)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
   "category": "canada",
   "checks": {
    "champs_requis": true,
@@ -48222,168 +48302,6 @@
   "source": "concurrence_ca",
   "tickers": [],
   "title": "Bureau de la concurrence : examen de fusion conclu (certificat de décision préalable), Public Sector Pension Investment Board / Enercare Inc"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "KED Icon Holdings LLC",
-   "cibles": [
-    "Getty Images Holdings Inc"
-   ],
-   "code": "CDP",
-   "conclusion": "2026-11-25",
-   "debut": "2026-11-16",
-   "details": [
-    [
-     "Acquéreur",
-     "KED Icon Holdings LLC"
-    ],
-    [
-     "Visé(s)",
-     "Getty Images Holdings Inc"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-16"
-    ],
-    [
-     "Examen conclu le",
-     "2026-11-25"
-    ],
-    [
-     "Résultat",
-     "certificat de décision préalable"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "5191"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "KED Icon Holdings LLC / Getty Images Holdings Inc",
-   "resultat": "certificat de décision préalable",
-   "scian": "5191"
-  },
-  "direction": 0,
-  "entities": [
-   "KED Icon Holdings LLC",
-   "Getty Images Holdings Inc"
-  ],
-  "id": "concurrence_ca:2026-11-16:ked-icon-holdings-llc-getty-images-holdings-inc:conclu",
-  "kind": "fusion_examen_conclu",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-25",
-  "official_id": "2026-11-16:ked-icon-holdings-llc-getty-images-holdings-inc:conclu",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "17032fc1e6ecccf8e5a1fc7223b2eddee340fffcafc381f94e7fb19f98ef3c2c",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion conclu (certificat de décision préalable), KED Icon Holdings LLC / Getty Images Holdings Inc"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "Strathcona Resources Ltd.",
-   "cibles": [
-    "Greenfire Resources Ltd."
-   ],
-   "code": "LNI",
-   "conclusion": "2026-11-26",
-   "debut": "2026-11-13",
-   "details": [
-    [
-     "Acquéreur",
-     "Strathcona Resources Ltd."
-    ],
-    [
-     "Visé(s)",
-     "Greenfire Resources Ltd."
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-13"
-    ],
-    [
-     "Examen conclu le",
-     "2026-11-26"
-    ],
-    [
-     "Résultat",
-     "lettre de non-intervention"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "2111"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "Strathcona Resources Ltd. / Greenfire Resources Ltd.",
-   "resultat": "lettre de non-intervention",
-   "scian": "2111"
-  },
-  "direction": 0,
-  "entities": [
-   "Strathcona Resources Ltd.",
-   "Greenfire Resources Ltd."
-  ],
-  "id": "concurrence_ca:2026-11-13:strathcona-resources-ltd-greenfire-resources-ltd:conclu",
-  "kind": "fusion_examen_conclu",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-26",
-  "official_id": "2026-11-13:strathcona-resources-ltd-greenfire-resources-ltd:conclu",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "c89952d954f7de5c3546ec3021f541425e73b2ca16fb15ef6d02f7dac21d6c49",
-  "source": "concurrence_ca",
-  "tickers": [
-   "GFR"
-  ],
-  "title": "Bureau de la concurrence : examen de fusion conclu (lettre de non-intervention), Strathcona Resources Ltd. / Greenfire Resources Ltd."
  },
  {
   "amount_max": null,
