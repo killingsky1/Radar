@@ -1,5 +1,201 @@
 [
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-18T16:43:21+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-gouvernement-du-canada-annonce-lelargissement-dune-surtaxe-qui-protege-les-industries-canadiennes-de-lacier-et-de-laluminium.html",
+   "ministere": "Ministère des Finances Canada",
+   "mis_a_jour": "2026-12-18T11:28:04-05:00",
+   "resume": "Les industries canadiennes de l’acier et de l’aluminium jouent un rôle essentiel dans la vigueur de l’économie du pays, la protection de ses intérêts fondamentaux en matière de sécurité et sa compétitivité industrielle. Dans un contexte commercial mondial de plus en plus incertain, le gouvernement du Canada prend de nouvelles mesures pour protéger ces industries stratégiques et renforcer les chaînes d’approvisionnement nationales.",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Ministère des Finances Canada"
+  ],
+  "id": "nouvelles_eco_ca:ministere-finances/nouvelles/2026/12/le-gouvernement-du-canada-annonce-lelargissement-dune-surtaxe-qui-protege-les-industries-canadiennes-de-lacier-et-de-laluminium.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-18",
+  "official_id": "ministere-finances/nouvelles/2026/12/le-gouvernement-du-canada-annonce-lelargissement-dune-surtaxe-qui-protege-les-industries-canadiennes-de-lacier-et-de-laluminium.html",
+  "official_url": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-gouvernement-du-canada-annonce-lelargissement-dune-surtaxe-qui-protege-les-industries-canadiennes-de-lacier-et-de-laluminium.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-18",
+  "sha256": "54fd508d70d30709404697e64b0f7a89d8dad5f428a7a0310473cea99404a315",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Le gouvernement du Canada annonce l’élargissement d’une surtaxe qui protège les industries canadiennes de l’acier et de l’aluminium"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_document": true,
+   "non_retire": true,
+   "numero_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_du_meme_document": true
+  },
+  "collected_at": "2026-12-18T16:43:15+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agences": [
+    "Industry and Security Bureau"
+   ],
+   "etape": "inspection_publique",
+   "numero": "2026-25903",
+   "numero_dans_le_texte": true,
+   "parution_prevue": "2026-12-21",
+   "sorte": "exportations",
+   "sous_type": null,
+   "titre_officiel": "Export Administration Regulations: Combined Space Reform",
+   "type": "Rule"
+  },
+  "direction": 0,
+  "entities": [
+   "Industry and Security Bureau"
+  ],
+  "id": "registre_federal:2026-25903",
+  "kind": "exportations",
+  "notes": [],
+  "occurred_on": "2026-12-18",
+  "official_id": "2026-25903",
+  "official_url": "https://www.federalregister.gov/public-inspection/2026-25903/export-administration-regulations-combined-space-reform",
+  "parser_version": "registre-4",
+  "published_on": "2026-12-18",
+  "sha256": "55d97d04903284240ea8396060b907bc7f71aa98d2ae5fec90b9ceb7e203b088",
+  "source": "registre_federal",
+  "tickers": [],
+  "title": "Exportations (Commerce, BIS) : Export Administration Regulations: Combined Space Reform"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_document": true,
+   "non_retire": true,
+   "numero_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_du_meme_document": true
+  },
+  "collected_at": "2026-12-18T16:43:14+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agences": [
+    "Foreign Assets Control Office"
+   ],
+   "etape": "inspection_publique",
+   "numero": "2026-25859",
+   "numero_dans_le_texte": true,
+   "parution_prevue": "2026-12-21",
+   "sorte": "sanctions",
+   "sous_type": null,
+   "titre_officiel": "Sanctions Action",
+   "type": "Notice"
+  },
+  "direction": 0,
+  "entities": [
+   "Foreign Assets Control Office"
+  ],
+  "id": "registre_federal:2026-25859",
+  "kind": "sanctions",
+  "notes": [],
+  "occurred_on": "2026-12-18",
+  "official_id": "2026-25859",
+  "official_url": "https://www.federalregister.gov/public-inspection/2026-25859/sanctions-action",
+  "parser_version": "registre-4",
+  "published_on": "2026-12-18",
+  "sha256": "71d38594ed59389cfe4a4f8e37e7f2fe05180392d16afbb9d4bd273efe857d10",
+  "source": "registre_federal",
+  "tickers": [],
+  "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "action_officielle": true,
+   "champs_requis": true,
+   "date_de_l_adresse_concorde": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "liste_sdn_lue": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "titre_et_liste_concordent": true
+  },
+  "collected_at": "2026-12-18T16:43:06+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "ajouts": {
+    "entités": 23,
+    "navires": 1,
+    "personnes": 9
+   },
+   "communiques": [],
+   "retraits": 15,
+   "titre_officiel": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions"
+  },
+  "direction": 0,
+  "entities": [],
+  "id": "sanctions_us:20261218",
+  "kind": "sanctions",
+  "notes": [
+   "Ajoutés à la liste des sanctions (SDN) : 9 personnes, 23 entités, 1 navires.",
+   "Retirés de la liste : 15 fiches."
+  ],
+  "occurred_on": "2026-12-18",
+  "official_id": "20261218",
+  "official_url": "https://ofac.treasury.gov/recent-actions/20261218",
+  "parser_version": "ofac-1",
+  "published_on": "2026-12-18",
+  "sha256": "84d36a1e3b0b82849993f4efa3909a305e89144f8ac75d8513ce32bfbe9d81b7",
+  "source": "sanctions_us",
+  "tickers": [],
+  "title": "Sanctions américaines (OFAC) : Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions"
+ },
+ {
   "amount_max": 100000000.0,
   "amount_min": 100000000.0,
   "badge": "officiel",
@@ -28414,6 +28610,56 @@
   "badge": "officiel",
   "category": "gouvernement",
   "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-18T16:43:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "campagne": "26S90",
+   "composant": "AIR BAGS",
+   "consequence": "In a crash, an improperly deployed air bag can fail to protect the passenger or break the instrument panel, sending fragments into the vehicle. Either situation can increase the risk of injury.",
+   "constructeur": "Ford Motor Company",
+   "defaut": "Ford Motor Company (Ford) is recalling certain 2018-2023 Mustang vehicles. The instrument panel air bag door may fail to tear properly during a front passenger air bag deployment.",
+   "numero": "26V814000",
+   "sorte": "Vehicle",
+   "sujet": "Front Passenger Air Bag May Deploy Improperly",
+   "unites": 343122
+  },
+  "direction": -1,
+  "entities": [
+   "Ford Motor Company"
+  ],
+  "id": "nhtsa:26V814000",
+  "kind": "rappel",
+  "notes": [],
+  "occurred_on": "2026-12-14",
+  "official_id": "26V814000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V814000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-12-14",
+  "sha256": "c8eb121976d3cf0f77d8da5e3d683f7e591ac51a3227ed53066794f4326d676a",
+  "source": "nhtsa",
+  "tickers": [
+   "F"
+  ],
+  "title": "Rappel de Ford Motor Company : 343 122 véhicules — « Front Passenger Air Bag May Deploy Improperly »"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
    "approbation_originale": true,
    "champs_requis": true,
    "dates_coherentes": true,
@@ -28425,15 +28671,15 @@
    "source_officielle": true,
    "symboles_valides": true
   },
-  "collected_at": "2026-12-16T20:15:21+00:00",
+  "collected_at": "2026-12-18T16:43:04+00:00",
   "confirmations": [],
   "currency": "USD",
   "data": {
    "application": "BLA761479",
    "classe": "TYPE 1",
-   "compagnie": "NOVARTIS PHARMS CORP",
+   "compagnie": "Novartis Pharmaceuticals Corporation",
    "date": "20261214",
-   "fabricant": null,
+   "fabricant": "Novartis Pharmaceuticals Corporation",
    "ingredients": [],
    "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761479Orig1s000ltr.pdf",
    "marques": [],
@@ -28446,7 +28692,7 @@
   },
   "direction": 1,
   "entities": [
-   "NOVARTIS PHARMS CORP"
+   "Novartis Pharmaceuticals Corporation"
   ],
   "id": "fda:BLA761479-ORIG-1",
   "kind": "approbation_fda",
@@ -28462,7 +28708,7 @@
   "sha256": "da288f999faa7cc70848ec06d69cf0edf24db04108fdcfe90b9e7247e3aab62f",
   "source": "fda",
   "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, nom inconnu, de NOVARTIS PHARMS CORP"
+  "title": "FDA : nouveau médicament approuvé, nom inconnu, de Novartis Pharmaceuticals Corporation"
  },
  {
   "amount_max": null,
@@ -39420,15 +39666,15 @@
    "source_officielle": true,
    "symboles_valides": true
   },
-  "collected_at": "2026-12-08T22:19:11+00:00",
+  "collected_at": "2026-12-18T16:43:04+00:00",
   "confirmations": [],
   "currency": "USD",
   "data": {
    "application": "NDA219758",
    "classe": "TYPE 1",
-   "compagnie": "Deciphera Pharmaceuticals, LLC",
+   "compagnie": "DECIPHERA PHARMS",
    "date": "20261203",
-   "fabricant": "Deciphera Pharmaceuticals, LLC",
+   "fabricant": null,
    "ingredients": [
     "TIRABRUTINIB"
    ],
@@ -39445,7 +39691,7 @@
   },
   "direction": 1,
   "entities": [
-   "Deciphera Pharmaceuticals, LLC"
+   "DECIPHERA PHARMS"
   ],
   "id": "fda:NDA219758-ORIG-1",
   "kind": "approbation_fda",
@@ -39460,7 +39706,7 @@
   "sha256": "2a9ceaf055e8f41a885ca2c4e99a35c8396e55268246d1d8de378f756d7c5a78",
   "source": "fda",
   "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, VELEXBRU (tirabrutinib), de Deciphera Pharmaceuticals, LLC"
+  "title": "FDA : nouveau médicament approuvé, VELEXBRU (tirabrutinib), de DECIPHERA PHARMS"
  },
  {
   "amount_max": null,
@@ -48059,86 +48305,6 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "Outwest Energy Inc.",
-   "cibles": [
-    "Paramount Resources Ltd."
-   ],
-   "code": "LNI",
-   "conclusion": "2026-11-27",
-   "debut": "2026-11-13",
-   "details": [
-    [
-     "Acquéreur",
-     "Outwest Energy Inc."
-    ],
-    [
-     "Visé(s)",
-     "Paramount Resources Ltd."
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-13"
-    ],
-    [
-     "Examen conclu le",
-     "2026-11-27"
-    ],
-    [
-     "Résultat",
-     "lettre de non-intervention"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "2111"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "Outwest Energy Inc. / Paramount Resources Ltd.",
-   "resultat": "lettre de non-intervention",
-   "scian": "2111"
-  },
-  "direction": 0,
-  "entities": [
-   "Outwest Energy Inc.",
-   "Paramount Resources Ltd."
-  ],
-  "id": "concurrence_ca:2026-11-13:outwest-energy-inc-paramount-resources-ltd:conclu",
-  "kind": "fusion_examen_conclu",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-27",
-  "official_id": "2026-11-13:outwest-energy-inc-paramount-resources-ltd:conclu",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "23b4a09a708c42f785192f9c11301a22a10635d627c1798f5a0e1f96e8b093c0",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion conclu (lettre de non-intervention), Outwest Energy Inc. / Paramount Resources Ltd."
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
   "category": "gouvernement",
   "checks": {
    "champs_requis": true,
@@ -53709,252 +53875,6 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
- },
- {
-  "amount_max": 158762599.55,
-  "amount_min": 158762599.55,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "contrat_federal": true,
-   "date_de_signature_lue": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "fournisseur_lu": true,
-   "lien_de_la_fiche_du_contrat": true,
-   "montant_coherent": true,
-   "seuil_de_100_millions": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-06T11:10:05+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Department of Veterans Affairs",
-   "debut": "2026-10-01",
-   "description": "TASK ORDER SUBJECT TO THE AVAILABILITY OF FY27 FUNDS.",
-   "details": [
-    [
-     "Fournisseur",
-     "QTC MEDICAL SERVICES INC"
-    ],
-    [
-     "Société mère déclarée",
-     "LEIDOS HOLDINGS, INC."
-    ],
-    [
-     "Ministère ou agence",
-     "Department of Veterans Affairs"
-    ],
-    [
-     "Sous-agence",
-     "Department of Veterans Affairs"
-    ],
-    [
-     "Sommes engagées",
-     "158,8 M$"
-    ],
-    [
-     "Signé le",
-     "2026-10-01"
-    ],
-    [
-     "Type",
-     "commande dans un contrat-cadre"
-    ],
-    [
-     "Description",
-     "TASK ORDER SUBJECT TO THE AVAILABILITY OF FY27 FUNDS."
-    ],
-    [
-     "Numéro",
-     "36C10X27N0007"
-    ]
-   ],
-   "fournisseur": "QTC MEDICAL SERVICES INC",
-   "id": "CONT_AWD_36C10X27N0007_3600_36C10X22D0007_3600",
-   "modifie_le": "2026-11-03 12:49:49",
-   "montant": 158762599.55,
-   "numero": "36C10X27N0007",
-   "plafond": 158762599.55,
-   "signe_le": "2026-10-01",
-   "societe_mere": "LEIDOS HOLDINGS, INC.",
-   "sous_agence": "Department of Veterans Affairs",
-   "type": "DELIVERY ORDER",
-   "uei": "GN8YP96TMPK6"
-  },
-  "direction": 0,
-  "entities": [
-   "QTC MEDICAL SERVICES INC",
-   "Department of Veterans Affairs"
-  ],
-  "id": "usaspending:CONT_AWD_36C10X27N0007_3600_36C10X22D0007_3600",
-  "kind": "contrat_federal_us",
-  "notes": [
-   "Date de publication : le jour où Radar a vu le contrat pour la 1re fois (USAspending ne date pas la mise en ligne).",
-   "Montant : les sommes engagées (« obligations ») à la lecture ; le plafond, si toutes les options sont levées, est dans les détails."
-  ],
-  "occurred_on": "2026-10-01",
-  "official_id": "CONT_AWD_36C10X27N0007_3600_36C10X22D0007_3600",
-  "official_url": "https://www.usaspending.gov/award/CONT_AWD_36C10X27N0007_3600_36C10X22D0007_3600",
-  "parser_version": "usaspending-1",
-  "published_on": "2026-11-06",
-  "sha256": "3afb74ce4febe46a45cff688e133a33d2667c49bcabf26aa95430172cde82794",
-  "source": "usaspending",
-  "tickers": [
-   "LDOS"
-  ],
-  "title": "Contrat fédéral américain de 158,8 M$ : QTC MEDICAL SERVICES INC (Anciens combattants)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_rappel": true,
-   "nombre_plausible": true,
-   "numero_de_rappel_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-14T10:45:16+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "campagne": "CQC",
-   "composant": "ELECTRICAL SYSTEM",
-   "consequence": "A loss of brake pressure may reduce braking ability, extending the distance needed to stop and increasing the risk of a crash.",
-   "constructeur": "Honda (American Honda Motor Co.)",
-   "defaut": "Acura (American Honda Motor Co.) is recalling certain 2024 Acura ZDX vehicles equipped with all-wheel drive. A software error may unexpectedly activate the anti-lock brake system (ABS) and release brake pressure.",
-   "numero": "26V735000",
-   "sorte": "Vehicle",
-   "sujet": "Unexpected Loss of Brake Pressure",
-   "unites": 14648
-  },
-  "direction": -1,
-  "entities": [
-   "Honda (American Honda Motor Co.)"
-  ],
-  "id": "nhtsa:26V735000",
-  "kind": "rappel",
-  "notes": [],
-  "occurred_on": "2026-11-05",
-  "official_id": "26V735000",
-  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V735000",
-  "parser_version": "nhtsa-1",
-  "published_on": "2026-11-05",
-  "sha256": "2d33932c4d6d63ab78d47416eadca860b4d63e88bea10b2afda5a8d26e2f7fcb",
-  "source": "nhtsa",
-  "tickers": [],
-  "title": "Rappel de Honda (American Honda Motor Co.) : 14 648 véhicules — « Unexpected Loss of Brake Pressure »"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "categorie_officielle_reconnue": true,
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_d_une_action_presidentielle": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_officiel_lu": true
-  },
-  "collected_at": "2026-11-06T02:29:58+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "categories": [
-    "Presidential Actions",
-    "Proclamations"
-   ],
-   "guid": "",
-   "resume": "A PROCLAMATION The Oval Office stands as one of the most recognizable and historically significant spaces in the United States. Since its establishment in its present location and form during the administration of President Franklin D. Roosevelt, it has served as the principal working office of the President of the United States. Decisions of profound national and international consequence have been made within its walls. It has hosted heads of state, shaped the daily conduct of the executive branch, and become a symbol of the American Presidency itself. The room’s distinctive oval design, fir",
-   "sorte": "proclamation",
-   "titre_officiel": "ESTABLISHMENT OF THE OVAL OFFICE NATIONAL MONUMENT"
-  },
-  "direction": 0,
-  "entities": [
-   "The White House"
-  ],
-  "id": "maison_blanche:2026/11/establishment-of-the-oval-office-national-monument",
-  "kind": "proclamation",
-  "notes": [],
-  "occurred_on": "2026-11-05",
-  "official_id": "2026/11/establishment-of-the-oval-office-national-monument",
-  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/11/establishment-of-the-oval-office-national-monument/",
-  "parser_version": "maison-blanche-1",
-  "published_on": "2026-11-05",
-  "sha256": "6cfdd376fdc967e9b7f93224784c14cf1489fda9eb661c402c6a4895f8f9cb7d",
-  "source": "maison_blanche",
-  "tickers": [],
-  "title": "Proclamation présidentielle : ESTABLISHMENT OF THE OVAL OFFICE NATIONAL MONUMENT"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-11-05T22:14:27+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Industry and Security Bureau"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-22793",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-11-09",
-   "sorte": "exportations",
-   "sous_type": null,
-   "titre_officiel": "Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities",
-   "type": "Rule"
-  },
-  "direction": 0,
-  "entities": [
-   "Industry and Security Bureau"
-  ],
-  "id": "registre_federal:2026-22793",
-  "kind": "exportations",
-  "notes": [],
-  "occurred_on": "2026-11-05",
-  "official_id": "2026-22793",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed",
-  "parser_version": "registre-4",
-  "published_on": "2026-11-05",
-  "sha256": "e154c11d81fb4e3e76cafd3dcaa48b7183804e7156b97dcd3b2cc608b8f1644e",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Exportations (Commerce, BIS) : Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities"
  },
  {
   "amount_max": null,
