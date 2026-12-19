@@ -1,5 +1,82 @@
 [
  {
+  "amount_max": 5049090814.11,
+  "amount_min": 5049090814.11,
+  "badge": "a_verifier",
+  "category": "compagnies",
+  "checks": {
+   "champs_requis": true,
+   "code_achat_ou_vente_reel": true,
+   "dates_coherentes": true,
+   "dates_transaction_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "montant_coherent": true,
+   "montant_plausible": false,
+   "montant_recalcule": true,
+   "prix_et_actions_positifs": true,
+   "prix_plausible": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_conforme_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-19T09:22:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "actions": 66725133.0,
+   "automatique": null,
+   "bourse": "NYSE",
+   "cik_emetteur": "0002134688",
+   "hors_bourse": null,
+   "plan_10b5_1": false,
+   "prix_moyen": 75.67,
+   "proprietaires_cik": [
+    "2168014"
+   ],
+   "roles": [
+    "actionnaire de 10 %"
+   ],
+   "symbole_declare": "SYY",
+   "symboles_sec": [
+    "SYY"
+   ],
+   "transactions": [
+    {
+     "acquis_cede": "D",
+     "actions": 66725133.0,
+     "apres": 0.0,
+     "automatique": null,
+     "code": "S",
+     "date": "2026-12-16",
+     "hors_bourse": null,
+     "prix": 75.67,
+     "titre_valeur": "Common Stock"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Ki Atlantic Holdings Limited",
+   "Sysco Holdings Corp"
+  ],
+  "id": "sec_form4:0001140361-26-048884:S",
+  "kind": "vente_initie",
+  "notes": [],
+  "occurred_on": "2026-12-16",
+  "official_id": "0001140361-26-048884:S",
+  "official_url": "https://www.sec.gov/Archives/edgar/data/2134688/000114036126048884/0001140361-26-048884-index.htm",
+  "parser_version": "sec-8",
+  "published_on": "2026-12-18",
+  "sha256": "783733e25f4f837b484578816f0a0c63906b531e11c582104ecf7b43a230788c",
+  "source": "sec_form4",
+  "tickers": [
+   "SYY"
+  ],
+  "title": "Ki Atlantic Holdings Limited (actionnaire de 10 %) vend 66 725 133 actions de Sysco Holdings Corp"
+ },
+ {
   "amount_max": 6563246.4,
   "amount_min": 6563246.4,
   "badge": "a_verifier",
@@ -8299,74 +8376,5 @@
    "CMG"
   ],
   "title": "Pete Sessions (Chambre, TX17) vend CMG — conjoint·e"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "BERKSHIRE HATHAWAY INC",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Berkshire Hathaway Inc. New Common Stock (BRK.B) [ST]",
-     "avis": "2026-10-15",
-     "date": "2026-10-15",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "BERKSHIRE HATHAWAY INC"
-  ],
-  "id": "chambre_ptr:20035563:BRK-B:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-15",
-  "official_id": "20035563:BRK-B:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "BRK-B"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend BRK-B"
  }
 ]
