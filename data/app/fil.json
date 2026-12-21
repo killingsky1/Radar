@@ -3,6 +3,53 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "categorie_officielle_reconnue": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_d_une_action_presidentielle": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_officiel_lu": true
+  },
+  "collected_at": "2026-12-21T21:52:32+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "categories": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "guid": "",
+   "resume": "A PROCLAMATION 1. Anthracite coal is an integral component used in electric arc furnace steelmaking, which is the most common form of steel production in the United States. American steel builds our Navy ships, Army vehicle armor plating, and critical infrastructure. The United States has an abundant supply of high-grade anthracite coal, yet unfairly lower priced foreign imports — whose price advantage stems from low labor costs, foreign government subsidies, and a lax regulatory environment — have markedly increased in the last few years and continue to penetrate the United States market. Tod",
+   "sorte": "proclamation",
+   "titre_officiel": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES"
+  },
+  "direction": 0,
+  "entities": [
+   "The White House"
+  ],
+  "id": "maison_blanche:2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states",
+  "kind": "proclamation",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states",
+  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+  "parser_version": "maison-blanche-1",
+  "published_on": "2026-12-21",
+  "sha256": "2e29f5a8498d835ca7a51fbfb50a9bb4a67931489b8c60164b8fa06d73894ec8",
+  "source": "maison_blanche",
+  "tickers": [],
+  "title": "Proclamation présidentielle : ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
   "category": "canada",
   "checks": {
    "champs_requis": true,
@@ -33508,6 +33555,70 @@
   "badge": "officiel",
   "category": "gouvernement",
   "checks": {
+   "approbation_originale": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lettre_officielle": true,
+   "nouvelle_molecule": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T21:52:32+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "anciennes_empreintes": [
+    "da288f999faa7cc70848ec06d69cf0edf24db04108fdcfe90b9e7247e3aab62f"
+   ],
+   "application": "BLA761479",
+   "classe": "TYPE 1",
+   "compagnie": "Novartis Pharmaceuticals Corporation",
+   "date": "20261214",
+   "fabricant": "Novartis Pharmaceuticals Corporation",
+   "ingredients": [
+    "IANALUMAB-BDUX"
+   ],
+   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761479Orig1s000ltr.pdf",
+   "marques": [
+    "KHONDAYA"
+   ],
+   "numero_soumission": "1",
+   "orphelin": false,
+   "priorite": "PRIORITY",
+   "sponsor": "NOVARTIS PHARMS CORP",
+   "statut": "AP",
+   "type_soumission": "ORIG"
+  },
+  "direction": 1,
+  "entities": [
+   "Novartis Pharmaceuticals Corporation"
+  ],
+  "id": "fda:BLA761479-ORIG-1",
+  "kind": "approbation_fda",
+  "notes": [
+   "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important.",
+   "Produit biologique.",
+   "Document modifié à la source depuis la 1re lecture."
+  ],
+  "occurred_on": "2026-12-14",
+  "official_id": "BLA761479-ORIG-1",
+  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+  "parser_version": "fda-1",
+  "published_on": "2026-12-14",
+  "sha256": "93ab97e1d04f9ba8fdc67d7491bd45043f9b048c429434ef3d8527ef46babedb",
+  "source": "fda",
+  "tickers": [],
+  "title": "FDA : nouveau médicament approuvé, KHONDAYA (ianalumab-bdux), de Novartis Pharmaceuticals Corporation"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
    "champs_requis": true,
    "dates_coherentes": true,
    "domaine_officiel": true,
@@ -33551,62 +33662,6 @@
    "F"
   ],
   "title": "Rappel de Ford Motor Company : 343 122 véhicules — « Front Passenger Air Bag May Deploy Improperly »"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "approbation_originale": true,
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lettre_officielle": true,
-   "nouvelle_molecule": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-18T16:43:04+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "application": "BLA761479",
-   "classe": "TYPE 1",
-   "compagnie": "Novartis Pharmaceuticals Corporation",
-   "date": "20261214",
-   "fabricant": "Novartis Pharmaceuticals Corporation",
-   "ingredients": [],
-   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761479Orig1s000ltr.pdf",
-   "marques": [],
-   "numero_soumission": "1",
-   "orphelin": false,
-   "priorite": "PRIORITY",
-   "sponsor": "NOVARTIS PHARMS CORP",
-   "statut": "AP",
-   "type_soumission": "ORIG"
-  },
-  "direction": 1,
-  "entities": [
-   "Novartis Pharmaceuticals Corporation"
-  ],
-  "id": "fda:BLA761479-ORIG-1",
-  "kind": "approbation_fda",
-  "notes": [
-   "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important.",
-   "Produit biologique."
-  ],
-  "occurred_on": "2026-12-14",
-  "official_id": "BLA761479-ORIG-1",
-  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
-  "parser_version": "fda-1",
-  "published_on": "2026-12-14",
-  "sha256": "da288f999faa7cc70848ec06d69cf0edf24db04108fdcfe90b9e7247e3aab62f",
-  "source": "fda",
-  "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, nom inconnu, de Novartis Pharmaceuticals Corporation"
  },
  {
   "amount_max": null,
@@ -42422,17 +42477,20 @@
    "source_officielle": true,
    "symboles_valides": true
   },
-  "collected_at": "2026-12-18T16:43:04+00:00",
+  "collected_at": "2026-12-21T21:52:32+00:00",
   "confirmations": [],
   "currency": "USD",
   "data": {
+   "anciennes_empreintes": [
+    "2a9ceaf055e8f41a885ca2c4e99a35c8396e55268246d1d8de378f756d7c5a78"
+   ],
    "application": "NDA219758",
    "classe": "TYPE 1",
-   "compagnie": "DECIPHERA PHARMS",
+   "compagnie": "Deciphera Pharmaceuticals, LLC",
    "date": "20261203",
-   "fabricant": null,
+   "fabricant": "Deciphera Pharmaceuticals, LLC",
    "ingredients": [
-    "TIRABRUTINIB"
+    "TIRABRUTINIB HYDROCHLORIDE"
    ],
    "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219758Orig1s000ltr.pdf",
    "marques": [
@@ -42447,22 +42505,23 @@
   },
   "direction": 1,
   "entities": [
-   "DECIPHERA PHARMS"
+   "Deciphera Pharmaceuticals, LLC"
   ],
   "id": "fda:NDA219758-ORIG-1",
   "kind": "approbation_fda",
   "notes": [
-   "Médicament orphelin : maladie rare."
+   "Médicament orphelin : maladie rare.",
+   "Document modifié à la source depuis la 1re lecture."
   ],
   "occurred_on": "2026-12-03",
   "official_id": "NDA219758-ORIG-1",
   "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758",
   "parser_version": "fda-1",
   "published_on": "2026-12-03",
-  "sha256": "2a9ceaf055e8f41a885ca2c4e99a35c8396e55268246d1d8de378f756d7c5a78",
+  "sha256": "02cbd742f3cd4d9598e540bedd5426de64625a53f28b7701a92f0267f2149ec4",
   "source": "fda",
   "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, VELEXBRU (tirabrutinib), de DECIPHERA PHARMS"
+  "title": "FDA : nouveau médicament approuvé, VELEXBRU (tirabrutinib hydrochloride), de Deciphera Pharmaceuticals, LLC"
  },
  {
   "amount_max": null,
@@ -48704,6 +48763,69 @@
    "source_officielle": true,
    "symboles_valides": true
   },
+  "collected_at": "2026-12-21T21:52:32+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "anciennes_empreintes": [
+    "54efde9d076210e96bbf6f6bd9e38b226f2e9788454dd52369f15d3b29e7a610"
+   ],
+   "application": "NDA221325",
+   "classe": "TYPE 1",
+   "compagnie": "GENENTECH INC",
+   "date": "20261123",
+   "fabricant": null,
+   "ingredients": [
+    "GIREDESTRANT TARTRATE"
+   ],
+   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221325Orig1s000ltr.pdf",
+   "marques": [
+    "WILSERDLY"
+   ],
+   "numero_soumission": "1",
+   "orphelin": false,
+   "priorite": "PRIORITY",
+   "sponsor": "GENENTECH INC",
+   "statut": "AP",
+   "type_soumission": "ORIG"
+  },
+  "direction": 1,
+  "entities": [
+   "GENENTECH INC"
+  ],
+  "id": "fda:NDA221325-ORIG-1",
+  "kind": "approbation_fda",
+  "notes": [
+   "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important.",
+   "Document modifié à la source depuis la 1re lecture."
+  ],
+  "occurred_on": "2026-11-23",
+  "official_id": "NDA221325-ORIG-1",
+  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221325",
+  "parser_version": "fda-1",
+  "published_on": "2026-11-23",
+  "sha256": "056d0a62d3884c6dd87d66d33bf6ca4d90c7cbe52ac80d6aa7d06b0eb9f77e73",
+  "source": "fda",
+  "tickers": [],
+  "title": "FDA : nouveau médicament approuvé, WILSERDLY (giredestrant tartrate), de GENENTECH INC"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "approbation_originale": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lettre_officielle": true,
+   "nouvelle_molecule": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
   "collected_at": "2026-12-15T23:17:17+00:00",
   "confirmations": [],
   "currency": "USD",
@@ -48752,65 +48874,6 @@
    "BBIO"
   ],
   "title": "FDA : nouveau médicament approuvé, WELGEMDA (ribitol), de BridgeBio Pharma, Inc."
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "approbation_originale": true,
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lettre_officielle": true,
-   "nouvelle_molecule": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-27T22:21:25+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "application": "NDA221325",
-   "classe": "TYPE 1",
-   "compagnie": "GENENTECH INC",
-   "date": "20261123",
-   "fabricant": null,
-   "ingredients": [
-    "GIREDESTRANT"
-   ],
-   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221325Orig1s000ltr.pdf",
-   "marques": [
-    "WILSERDLY"
-   ],
-   "numero_soumission": "1",
-   "orphelin": false,
-   "priorite": "PRIORITY",
-   "sponsor": "GENENTECH INC",
-   "statut": "AP",
-   "type_soumission": "ORIG"
-  },
-  "direction": 1,
-  "entities": [
-   "GENENTECH INC"
-  ],
-  "id": "fda:NDA221325-ORIG-1",
-  "kind": "approbation_fda",
-  "notes": [
-   "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important."
-  ],
-  "occurred_on": "2026-11-23",
-  "official_id": "NDA221325-ORIG-1",
-  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221325",
-  "parser_version": "fda-1",
-  "published_on": "2026-11-23",
-  "sha256": "54efde9d076210e96bbf6f6bd9e38b226f2e9788454dd52369f15d3b29e7a610",
-  "source": "fda",
-  "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, WILSERDLY (giredestrant), de GENENTECH INC"
  },
  {
   "amount_max": null,
@@ -52238,57 +52301,6 @@
   "parser_version": "registre-4",
   "published_on": "2026-11-09",
   "sha256": "b7f5f43ee5974a3a4bdb9b9d449675336bdc4a73d16dfc9481be61e1e02e404a",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-11-09T21:24:40+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Foreign Assets Control Office"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-22861",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-11-10",
-   "sorte": "sanctions",
-   "sous_type": null,
-   "titre_officiel": "Sanctions Action",
-   "type": "Notice"
-  },
-  "direction": 0,
-  "entities": [
-   "Foreign Assets Control Office"
-  ],
-  "id": "registre_federal:2026-22861",
-  "kind": "sanctions",
-  "notes": [],
-  "occurred_on": "2026-11-09",
-  "official_id": "2026-22861",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-22861/sanctions-action",
-  "parser_version": "registre-4",
-  "published_on": "2026-11-09",
-  "sha256": "33ef8a7ce16c5e2193bb1ff79ffbe0a52cdafeb1716506b428d67bbeb1cd3837",
   "source": "registre_federal",
   "tickers": [],
   "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
