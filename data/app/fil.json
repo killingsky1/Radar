@@ -3,6 +3,2359 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "indicateur_de_la_liste_officielle": true,
+   "lien_du_quotidien": true,
+   "resume_lu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:40+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "details": [
+    [
+     "Indicateur",
+     "Voyages entre le Canada et les autres pays"
+    ],
+    [
+     "Période",
+     "octobre 2026"
+    ]
+   ],
+   "indicateur": "Voyages entre le Canada et les autres pays",
+   "lien": "https://www.statcan.gc.ca/daily-quotidien/261221/dq261221a-fra.htm",
+   "liste_officielle": "https://www150.statcan.gc.ca/n1/dai-quo/cal1-fra.htm",
+   "mis_a_jour": "2026-12-21T08:30:00-05:00",
+   "periode": "octobre 2026",
+   "resume": "En octobre, le nombre de voyages de retour des États-Unis effectués par des résidents canadiens a augmenté de 4,8 % d'une année à l'autre, et le nombre de voyages au Canada effectués par des résidents des États-Unis a progressé de 6,3 %."
+  },
+  "direction": 0,
+  "entities": [
+   "Statistique Canada"
+  ],
+  "id": "statcan:261221/dq261221a",
+  "kind": "indicateur_principal",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "261221/dq261221a",
+  "official_url": "https://www.statcan.gc.ca/daily-quotidien/261221/dq261221a-fra.htm",
+  "parser_version": "statcan-1",
+  "published_on": "2026-12-21",
+  "sha256": "a3df68853788123b03a7a699464975d27024b305bd2a51cd93e081abee1b1b42",
+  "source": "statcan",
+  "tickers": [],
+  "title": "Statistique Canada : Voyages entre le Canada et les autres pays, octobre 2026"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-21T20:11:36+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/modification-des-regles-qui-sappliquent-a-lassurance-des-prets-hypothecaires-a-faible-ratio.html",
+   "ministere": "Ministère des Finances Canada",
+   "mis_a_jour": "2026-12-21T12:06:32-05:00",
+   "resume": "Modification des règles qui s’appliquent à l’assurance des prêts hypothécaires à faible ratio",
+   "type": "documents d'information"
+  },
+  "direction": 0,
+  "entities": [
+   "Ministère des Finances Canada"
+  ],
+  "id": "nouvelles_eco_ca:ministere-finances/nouvelles/2026/12/modification-des-regles-qui-sappliquent-a-lassurance-des-prets-hypothecaires-a-faible-ratio.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "ministere-finances/nouvelles/2026/12/modification-des-regles-qui-sappliquent-a-lassurance-des-prets-hypothecaires-a-faible-ratio.html",
+  "official_url": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/modification-des-regles-qui-sappliquent-a-lassurance-des-prets-hypothecaires-a-faible-ratio.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-21",
+  "sha256": "94821a5b9281ab67d769ca65c4b2f04e93cf8ff985945ff52e3228e7a1ad2040",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Modification des règles qui s’appliquent à l’assurance des prêts hypothécaires à faible ratio"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-21T20:11:36+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-ministre-champagne-se-rejouit-que-le-fmi-reconnaisse-la-resilience-economique-et-le-programme-dinvestissement-du-canada.html",
+   "ministere": "Ministère des Finances Canada",
+   "mis_a_jour": "2026-12-21T11:35:56-05:00",
+   "resume": "Aujourd’hui, l’honorable François-Philippe Champagne, ministre des Finances et du Revenu national, s’est réjoui de la déclaration finale du Fonds monétaire international (FMI) à l’issue de sa mission de consultation de 2026 au titre de l’article IV, qui souligne la résilience économique continue du Canada, sa solide situation financière et ses perspectives de croissance favorables, et salue le programme ambitieux d’investissement et de croissance présenté dans le Budget de 2026.",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Ministère des Finances Canada"
+  ],
+  "id": "nouvelles_eco_ca:ministere-finances/nouvelles/2026/12/le-ministre-champagne-se-rejouit-que-le-fmi-reconnaisse-la-resilience-economique-et-le-programme-dinvestissement-du-canada.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "ministere-finances/nouvelles/2026/12/le-ministre-champagne-se-rejouit-que-le-fmi-reconnaisse-la-resilience-economique-et-le-programme-dinvestissement-du-canada.html",
+  "official_url": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-ministre-champagne-se-rejouit-que-le-fmi-reconnaisse-la-resilience-economique-et-le-programme-dinvestissement-du-canada.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-21",
+  "sha256": "310ee95a19b73222fec24f82c67759c344c47baacc6ce322a2cc346ed06e83b8",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Le ministre Champagne se réjouit que le FMI reconnaisse la résilience économique et le programme d’investissement du Canada"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-21T20:11:36+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-gouvernement-du-canada-met-en-uvre-des-mesures-visant-a-offrir-aux-acheteurs-canadiens-plus-doptions-de-prets-hypothecaires.html",
+   "ministere": "Ministère des Finances Canada",
+   "mis_a_jour": "2026-12-21T12:06:14-05:00",
+   "resume": "Le gouvernement du Canada franchit une nouvelle étape pour rendre l’accès à la propriété plus abordable et plus facile pour les Canadiens et les Canadiennes. Aujourd’hui, il a confirmé les modifications aux règles de l’assurance hypothécaire annoncées dans le Budget de 2026, qui offriront aux acheteurs d’une première habitation et aux Canadiens qui achètent une habitation nouvellement construite davantage de choix lorsqu’ils cherchent un prêt hypothécaire.",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Ministère des Finances Canada"
+  ],
+  "id": "nouvelles_eco_ca:ministere-finances/nouvelles/2026/12/le-gouvernement-du-canada-met-en-uvre-des-mesures-visant-a-offrir-aux-acheteurs-canadiens-plus-doptions-de-prets-hypothecaires.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "ministere-finances/nouvelles/2026/12/le-gouvernement-du-canada-met-en-uvre-des-mesures-visant-a-offrir-aux-acheteurs-canadiens-plus-doptions-de-prets-hypothecaires.html",
+  "official_url": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-gouvernement-du-canada-met-en-uvre-des-mesures-visant-a-offrir-aux-acheteurs-canadiens-plus-doptions-de-prets-hypothecaires.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-21",
+  "sha256": "aeea078033a8ffc5056d039c933032f0119f7d92dac49e40cc3e98087b449a97",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Le gouvernement du Canada met en œuvre des mesures visant à offrir aux acheteurs canadiens plus d’options de prêts hypothécaires"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-21T20:11:36+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-gouvernement-du-canada-nomme-isabelle-t-jacques-au-poste-de-commissaire-de-la-concurrence.html",
+   "ministere": "Innovation, Sciences et Développement économique Canada",
+   "mis_a_jour": "2026-12-21T14:13:56-05:00",
+   "resume": "Le gouvernement du Canada nomme Isabelle T. Jacques au poste de commissaire de la concurrence",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Innovation, Sciences et Développement économique Canada"
+  ],
+  "id": "nouvelles_eco_ca:innovation-sciences-developpement-economique/nouvelles/2026/12/le-gouvernement-du-canada-nomme-isabelle-t-jacques-au-poste-de-commissaire-de-la-concurrence.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "innovation-sciences-developpement-economique/nouvelles/2026/12/le-gouvernement-du-canada-nomme-isabelle-t-jacques-au-poste-de-commissaire-de-la-concurrence.html",
+  "official_url": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-gouvernement-du-canada-nomme-isabelle-t-jacques-au-poste-de-commissaire-de-la-concurrence.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-21",
+  "sha256": "d828d6f8d1e8921915e8594f5d549bf668d8037e7610c03c84321d0d0aa08b94",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Le gouvernement du Canada nomme Isabelle T. Jacques au poste de commissaire de la concurrence"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-21T20:11:36+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-amorce-la-prochaine-phase-du-programme-des-champions-quantiques-canadiens-en-vue-de-renforcer-les-capacites-de-calcul-souveraines.html",
+   "ministere": "Innovation, Sciences et Développement économique Canada",
+   "mis_a_jour": "2026-12-21T10:30:10-05:00",
+   "resume": "L’investissement proposé de 200 millions de dollars aiderait les entreprises quantiques à déployer des technologies révolutionnaires à grande échelle et à consolider la position du Canada à titre de chef de file mondial",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Innovation, Sciences et Développement économique Canada"
+  ],
+  "id": "nouvelles_eco_ca:innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-amorce-la-prochaine-phase-du-programme-des-champions-quantiques-canadiens-en-vue-de-renforcer-les-capacites-de-calcul-souveraines.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-amorce-la-prochaine-phase-du-programme-des-champions-quantiques-canadiens-en-vue-de-renforcer-les-capacites-de-calcul-souveraines.html",
+  "official_url": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-amorce-la-prochaine-phase-du-programme-des-champions-quantiques-canadiens-en-vue-de-renforcer-les-capacites-de-calcul-souveraines.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-21",
+  "sha256": "f9400ce3430e1c58a04de662df68e696e85c5df9b0394c58c4f29df1734ca921",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Le Canada amorce la prochaine phase du Programme des champions quantiques canadiens en vue de renforcer les capacités de calcul souveraines"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-21T20:11:36+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/la-ministre-joly-annonce-la-nomination-dun-nouveau-statisticien-en-chef-du-canada-et-le-renouvellement-de-mandats-au-conseil-consultatif-canadien-d.html",
+   "ministere": "Innovation, Sciences et Développement économique Canada",
+   "mis_a_jour": "2026-12-21T14:12:06-05:00",
+   "resume": "Les Canadiens se fient à Statistique Canada pour obtenir des données dignes de confiance, opportunes et de qualité supérieure qui les rendent aptes à prendre des décisions éclairées sur l’économie, la société et les communautés.",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Innovation, Sciences et Développement économique Canada"
+  ],
+  "id": "nouvelles_eco_ca:innovation-sciences-developpement-economique/nouvelles/2026/12/la-ministre-joly-annonce-la-nomination-dun-nouveau-statisticien-en-chef-du-canada-et-le-renouvellement-de-mandats-au-conseil-consultatif-canadien-d.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "innovation-sciences-developpement-economique/nouvelles/2026/12/la-ministre-joly-annonce-la-nomination-dun-nouveau-statisticien-en-chef-du-canada-et-le-renouvellement-de-mandats-au-conseil-consultatif-canadien-d.html",
+  "official_url": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/la-ministre-joly-annonce-la-nomination-dun-nouveau-statisticien-en-chef-du-canada-et-le-renouvellement-de-mandats-au-conseil-consultatif-canadien-d.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-21",
+  "sha256": "0c9a24bbe295651019e5baff9058a48a2ecbe488d2a96bf21b109e67dd3bd65a",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "La ministre Joly annonce la nomination d’un nouveau statisticien en chef du Canada et le renouvellement de mandats au Conseil consultatif canadien de la statistique"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "militaire",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-21T20:11:35+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/12/les-forces-armees-canadiennes-soulignent-les-operations-dans-le-nord-et-larctique-en-2026.html",
+   "ministere": "Défense nationale",
+   "mis_a_jour": "2026-12-21T11:14:13-05:00",
+   "resume": "Tout au long de 2026, les membres des Forces armées canadiennes (FAC) ont mené des opérations dans l’Arctique et le Nord du Canada, y compris des activités d’endurance par temps froid, des patrouilles maritimes, des activités de surveillance et des missions essentielles de réapprovisionnement.",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Défense nationale"
+  ],
+  "id": "nouvelles_defense_ca:ministere-defense-nationale/nouvelles/2026/12/les-forces-armees-canadiennes-soulignent-les-operations-dans-le-nord-et-larctique-en-2026.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "ministere-defense-nationale/nouvelles/2026/12/les-forces-armees-canadiennes-soulignent-les-operations-dans-le-nord-et-larctique-en-2026.html",
+  "official_url": "https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/12/les-forces-armees-canadiennes-soulignent-les-operations-dans-le-nord-et-larctique-en-2026.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-21",
+  "sha256": "10b51e20ce8042a0ee234510da85e6e1b63556ebe9bd2c3fffe0e71a7a06ed10",
+  "source": "nouvelles_defense_ca",
+  "tickers": [],
+  "title": "Les Forces armées canadiennes soulignent les opérations dans le Nord et l’Arctique en 2026"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_document": true,
+   "non_retire": true,
+   "numero_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_du_meme_document": true
+  },
+  "collected_at": "2026-12-21T20:11:26+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agences": [
+    "Foreign Assets Control Office"
+   ],
+   "etape": "inspection_publique",
+   "numero": "2026-26077",
+   "numero_dans_le_texte": true,
+   "parution_prevue": "2026-12-22",
+   "sorte": "sanctions",
+   "sous_type": null,
+   "titre_officiel": "Sanctions Action",
+   "type": "Notice"
+  },
+  "direction": 0,
+  "entities": [
+   "Foreign Assets Control Office"
+  ],
+  "id": "registre_federal:2026-26077",
+  "kind": "sanctions",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "2026-26077",
+  "official_url": "https://www.federalregister.gov/public-inspection/2026-26077/sanctions-action",
+  "parser_version": "registre-4",
+  "published_on": "2026-12-21",
+  "sha256": "7afea36d4a545cb2edb2f2b0caa4000006b2c3d902a967527c3e301da12556f3",
+  "source": "registre_federal",
+  "tickers": [],
+  "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Vertiv Holdings Co",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Vertiv Holdings, LLC Class A Common Stock (VRT) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "Vertiv Holdings Co"
+  ],
+  "id": "chambre_ptr:20038037:VRT:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:VRT:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "VRT"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète VRT — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "VIVMARK RESIDENTIAL",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Vivmark Residential Common Shares of Beneficial Interest (VMRK) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Dan Newhouse",
+   "VIVMARK RESIDENTIAL"
+  ],
+  "id": "chambre_ptr:20038037:VMRK:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:VMRK:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "VMRK"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) vend VMRK — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "QUALCOMM INC/DE",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "QUALCOMM Incorporated - Common Stock (QCOM) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "QUALCOMM INC/DE"
+  ],
+  "id": "chambre_ptr:20038037:QCOM:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:QCOM:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "QCOM"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète QCOM — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Palo Alto Networks Inc",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Palo Alto Networks, Inc. (PANW) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Dan Newhouse",
+   "Palo Alto Networks Inc"
+  ],
+  "id": "chambre_ptr:20038037:PANW:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:PANW:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "PANW"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) vend PANW — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "NVIDIA CORP",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "NVIDIA CORP"
+  ],
+  "id": "chambre_ptr:20038037:NVDA:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:NVDA:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "NVDA"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète NVDA — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "NIKE, Inc.",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Nike, Inc. Common Stock (NKE) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Dan Newhouse",
+   "NIKE, Inc."
+  ],
+  "id": "chambre_ptr:20038037:NKE:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:NKE:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "NKE"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) vend NKE — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Marathon Petroleum Corp",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Dan Newhouse",
+   "Marathon Petroleum Corp"
+  ],
+  "id": "chambre_ptr:20038037:MPC:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:MPC:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "MPC"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) vend MPC — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "GE Vernova Inc.",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "GE Vernova Inc. Common Stock (GEV) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "GE Vernova Inc."
+  ],
+  "id": "chambre_ptr:20038037:GEV:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:GEV:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "GEV"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète GEV — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Evergy, Inc.",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Evergy, Inc. (EVRG) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Dan Newhouse",
+   "Evergy, Inc."
+  ],
+  "id": "chambre_ptr:20038037:EVRG:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:EVRG:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "EVRG"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) vend EVRG — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Eaton Corp plc",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Eaton Corporation, PLC Ordinary Shares (ETN) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "Eaton Corp plc"
+  ],
+  "id": "chambre_ptr:20038037:ETN:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:ETN:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "ETN"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète ETN — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "DANAHER CORP /DE/",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Danaher Corporation Common Stock (DHR) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Dan Newhouse",
+   "DANAHER CORP /DE/"
+  ],
+  "id": "chambre_ptr:20038037:DHR:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:DHR:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "DHR"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) vend DHR — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Dell Technologies Inc.",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Dell Technologies Inc. Class C Common Stock (DELL) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "Dell Technologies Inc."
+  ],
+  "id": "chambre_ptr:20038037:DELL:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:DELL:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "DELL"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète DELL — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "DECKERS OUTDOOR CORP",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Deckers Outdoor Corporation (DECK) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "DECKERS OUTDOOR CORP"
+  ],
+  "id": "chambre_ptr:20038037:DECK:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:DECK:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "DECK"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète DECK — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Constellation Energy Corp",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Constellation Energy Corporation - Common Stock When-Issued (CEG) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "Constellation Energy Corp"
+  ],
+  "id": "chambre_ptr:20038037:CEG:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:CEG:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "CEG"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète CEG — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "CATERPILLAR INC",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Caterpillar, Inc. Common Stock (CAT) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "CATERPILLAR INC"
+  ],
+  "id": "chambre_ptr:20038037:CAT:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:CAT:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "CAT"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète CAT — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Baker Hughes Co",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Baker Hughes Company - Common Stock (BKR) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "Baker Hughes Co"
+  ],
+  "id": "chambre_ptr:20038037:BKR:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:BKR:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "BKR"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète BKR — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Booking Holdings Inc.",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Booking Holdings Inc. - Common Stock (BKNG) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "Booking Holdings Inc."
+  ],
+  "id": "chambre_ptr:20038037:BKNG:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:BKNG:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "BKNG"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète BKNG — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "AMERICAN EXPRESS CO",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "American Express Company Common Stock (AXP) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "AMERICAN EXPRESS CO"
+  ],
+  "id": "chambre_ptr:20038037:AXP:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:AXP:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AXP"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète AXP — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Broadcom Inc.",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Broadcom Inc. - Common Stock (AVGO) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "Broadcom Inc."
+  ],
+  "id": "chambre_ptr:20038037:AVGO:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:AVGO:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AVGO"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète AVGO — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "ADVANCED MICRO DEVICES INC",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Advanced Micro Devices, Inc. (AMD) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "ADVANCED MICRO DEVICES INC"
+  ],
+  "id": "chambre_ptr:20038037:AMD:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:AMD:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AMD"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète AMD — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "APPLIED MATERIALS INC /DE",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Applied Materials, Inc. - Common Stock (AMAT) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "APPLIED MATERIALS INC /DE"
+  ],
+  "id": "chambre_ptr:20038037:AMAT:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:AMAT:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AMAT"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète AMAT — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "ALBEMARLE CORP",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Albemarle Corporation Common Stock (ALB) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "ALBEMARLE CORP"
+  ],
+  "id": "chambre_ptr:20038037:ALB:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:ALB:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "ALB"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète ALB — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "ADVANCED ENERGY INDUSTRIES INC",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Advanced Energy Industries, Inc. - Common Stock (AEIS) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "ADVANCED ENERGY INDUSTRIES INC"
+  ],
+  "id": "chambre_ptr:20038037:AEIS:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:AEIS:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AEIS"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète AEIS — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "AMEREN CORP",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Ameren Corporation Common Stock (AEE) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "AMEREN CORP"
+  ],
+  "id": "chambre_ptr:20038037:AEE:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:AEE:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AEE"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète AEE — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Autodesk, Inc.",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Autodesk, Inc. - Common Stock (ADSK) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Dan Newhouse",
+   "Autodesk, Inc."
+  ],
+  "id": "chambre_ptr:20038037:ADSK:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:ADSK:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "ADSK"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) achète ADSK — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Accenture plc",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Accenture plc Class A Ordinary Shares (ACN) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Dan Newhouse",
+   "Accenture plc"
+  ],
+  "id": "chambre_ptr:20038037:ACN:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:ACN:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "ACN"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) vend ACN — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:33+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "WA04",
+   "elu": "Dan Newhouse",
+   "lecture_complete": true,
+   "nom_sec": "Apple Inc.",
+   "rapport": "20038037",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Apple Inc. - Common Stock (AAPL) [ST]",
+     "avis": "2026-12-11",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Dan Newhouse",
+   "Apple Inc."
+  ],
+  "id": "chambre_ptr:20038037:AAPL:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038037:AAPL:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AAPL"
+  ],
+  "title": "Dan Newhouse (Chambre, WA04) vend AAPL — conjoint·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-21T20:11:32+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "MI10",
+   "elu": "John James",
+   "lecture_complete": true,
+   "nom_sec": "Anthropic, PBC",
+   "rapport": "20036884",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Anthropic, PBC - Class A Common Stock (ANT) [ST]",
+     "avis": "2026-11-19",
+     "date": "2026-11-19",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "John James",
+   "Anthropic, PBC"
+  ],
+  "id": "chambre_ptr:20036884:ANT:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-19",
+  "official_id": "20036884:ANT:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-18",
+  "sha256": "4b10f67a511859b394eadd00f0cbae088550ec62593ae880ea5029284b428da4",
+  "source": "chambre_ptr",
+  "tickers": [
+   "ANT"
+  ],
+  "title": "John James (Chambre, MI10) achète ANT — conjoint·e"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
   "category": "compagnies",
   "checks": {
    "champs_requis": true,
@@ -39472,283 +41825,6 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "declarant_concorde": true,
-   "document_pdf": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montants_officiels": true,
-   "poste_publie_sans_201": true,
-   "sans_formulaire_201": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "type_reconnu": true
-  },
-  "collected_at": "2026-12-05T12:08:32+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Office of Personnel Management",
-   "ajoute_le": "2026-12-05",
-   "declarant_concorde": true,
-   "lecture_complete": true,
-   "modifie_le": null,
-   "niveau": "Level II",
-   "nom": "Kupor, Scott A",
-   "pdf_valide": true,
-   "signe_le": "2026-10-19",
-   "taille": 5165,
-   "titre": "Director",
-   "transactions": [
-    {
-     "avis": "No",
-     "date": "2026-10-16",
-     "description": "Okta, Inc. (OKTA)",
-     "montant": "$250,001 - $500,000",
-     "n": "1",
-     "note": "Exercise of covered call option",
-     "symbole": "OKTA",
-     "type": "Sale"
-    }
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Scott A Kupor",
-   "Office of Personnel Management"
-  ],
-  "id": "oge_278t:5B635410EE6E3F5B85258EC400333105",
-  "kind": "rapport_278t",
-  "notes": [
-   "1 ligne lue : reliée à une action cotée à la SEC."
-  ],
-  "occurred_on": "2026-12-05",
-  "official_id": "5B635410EE6E3F5B85258EC400333105",
-  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf",
-  "parser_version": "oge-3",
-  "published_on": "2026-12-05",
-  "sha256": "e0a3cf2aea105d3a2f68725746dcb7ef58a408ce96fb5f46a2d80f0a7b2dfefc",
-  "source": "oge_278t",
-  "tickers": [],
-  "title": "Scott A Kupor (Director, Office of Personnel Management, niveau II) : rapport de transactions (278-T), 1 transaction"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-08T00:28:50+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "PA16",
-   "elu": "Mike Kelly",
-   "lecture_complete": true,
-   "nom_sec": "MCDONALDS CORP",
-   "rapport": "20037961",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "McDonald's Corporation Common Stock (MCD) [ST]",
-     "avis": "2026-12-04",
-     "date": "2026-11-12",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Mike Kelly",
-   "MCDONALDS CORP"
-  ],
-  "id": "chambre_ptr:20037961:MCD:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-12",
-  "official_id": "20037961:MCD:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-04",
-  "sha256": "789b167f5d32f804783903dcc57ec1875a708143d6bf2dd5bc6c640b10da3b18",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MCD"
-  ],
-  "title": "Mike Kelly (Chambre, PA16) vend MCD — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-08T00:28:50+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX37",
-   "elu": "Lloyd Doggett",
-   "lecture_complete": true,
-   "nom_sec": "PROCTER & GAMBLE Co",
-   "rapport": "20037960",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Procter & Gamble Company (PG) [ST]",
-     "avis": "2026-12-04",
-     "date": "2026-11-16",
-     "description": "Automatic reinvestment of",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Lloyd Doggett",
-   "PROCTER & GAMBLE Co"
-  ],
-  "id": "chambre_ptr:20037960:PG:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-16",
-  "official_id": "20037960:PG:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-04",
-  "sha256": "de709d793b5331e65adcbd969aa31a59f172096a0b6fbc692dd367a5c9edde14",
-  "source": "chambre_ptr",
-  "tickers": [
-   "PG"
-  ],
-  "title": "Lloyd Doggett (Chambre, TX37) achète PG"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-08T00:28:50+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "FL17",
-   "elu": "Greg Steube",
-   "lecture_complete": true,
-   "nom_sec": "Pinnacle Financial Partners, Inc.",
-   "rapport": "20035057",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Pinnacle Financial Partners, Inc. - Common Stock (PNFP) [ST]",
-     "avis": "2026-11-30",
-     "date": "2026-10-29",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Greg Steube",
-   "Pinnacle Financial Partners, Inc."
-  ],
-  "id": "chambre_ptr:20035057:PNFP:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-29",
-  "official_id": "20035057:PNFP:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-04",
-  "sha256": "1f91b2699ea226b05310cf6fd33327f3d064d06632d587740fe4368dee62a795",
-  "source": "chambre_ptr",
-  "tickers": [
-   "PNFP"
-  ],
-  "title": "Greg Steube (Chambre, FL17) vend PNFP — conjoint·e"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
   "category": "gouvernement",
   "checks": {
    "champs_requis": true,
@@ -40571,578 +42647,6 @@
   "title": "Le Bureau de la concurrence souhaite recueillir des commentaires sur les modifications proposées aux frais de dépôt pour les examens de fusions"
  },
  {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T21:40:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "UNION PACIFIC CORP",
-   "rapport": "20037952",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Union Pacific Corporation Common Stock (UNP) [ST]",
-     "avis": "2026-11-24",
-     "date": "2026-11-24",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "UNION PACIFIC CORP"
-  ],
-  "id": "chambre_ptr:20037952:UNP:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-24",
-  "official_id": "20037952:UNP:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-03",
-  "sha256": "4bd165e52f46b3e315bf6f62c7274a1ac5510174ed088c91ec35000861279345",
-  "source": "chambre_ptr",
-  "tickers": [
-   "UNP"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend UNP — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T21:40:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "TARGET CORP",
-   "rapport": "20037952",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Target Corporation Common Stock (TGT) [ST]",
-     "avis": "2026-11-24",
-     "date": "2026-11-24",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "TARGET CORP"
-  ],
-  "id": "chambre_ptr:20037952:TGT:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-24",
-  "official_id": "20037952:TGT:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-03",
-  "sha256": "4bd165e52f46b3e315bf6f62c7274a1ac5510174ed088c91ec35000861279345",
-  "source": "chambre_ptr",
-  "tickers": [
-   "TGT"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend TGT — conjoint·e"
- },
- {
-  "amount_max": 65000.0,
-  "amount_min": 16002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T21:40:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "PEPSICO INC",
-   "rapport": "20037952",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Pepsico, Inc. (PEP) [ST]",
-     "avis": "2026-11-09",
-     "date": "2026-11-09",
-     "description": "Independent professionally",
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "Pepsico, Inc. (PEP) [ST]",
-     "avis": "2026-11-09",
-     "date": "2026-11-09",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "PEPSICO INC"
-  ],
-  "id": "chambre_ptr:20037952:PEP:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-09",
-  "official_id": "20037952:PEP:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-03",
-  "sha256": "4bd165e52f46b3e315bf6f62c7274a1ac5510174ed088c91ec35000861279345",
-  "source": "chambre_ptr",
-  "tickers": [
-   "PEP"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète PEP (2 transactions) — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T21:40:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "Marvell Technology, Inc.",
-   "rapport": "20037952",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Marvell Technology, Inc. - Common Stock (MRVL) [ST]",
-     "avis": "2026-11-17",
-     "date": "2026-11-17",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "Marvell Technology, Inc."
-  ],
-  "id": "chambre_ptr:20037952:MRVL:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-17",
-  "official_id": "20037952:MRVL:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-03",
-  "sha256": "4bd165e52f46b3e315bf6f62c7274a1ac5510174ed088c91ec35000861279345",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MRVL"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend MRVL — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T21:40:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "LyondellBasell Industries N.V.",
-   "rapport": "20037952",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "LyondellBasell Industries NV Ordinary Shares Class A (LYB) [ST]",
-     "avis": "2026-11-24",
-     "date": "2026-11-24",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "LyondellBasell Industries N.V."
-  ],
-  "id": "chambre_ptr:20037952:LYB:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-24",
-  "official_id": "20037952:LYB:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-03",
-  "sha256": "4bd165e52f46b3e315bf6f62c7274a1ac5510174ed088c91ec35000861279345",
-  "source": "chambre_ptr",
-  "tickers": [
-   "LYB"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend LYB — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T21:40:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "ELI LILLY & Co",
-   "rapport": "20037952",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Eli Lilly and Company Common Stock (LLY) [ST]",
-     "avis": "2026-11-17",
-     "date": "2026-11-17",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Harriet Hageman",
-   "ELI LILLY & Co"
-  ],
-  "id": "chambre_ptr:20037952:LLY:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-17",
-  "official_id": "20037952:LLY:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-03",
-  "sha256": "4bd165e52f46b3e315bf6f62c7274a1ac5510174ed088c91ec35000861279345",
-  "source": "chambre_ptr",
-  "tickers": [
-   "LLY"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) achète LLY — conjoint·e"
- },
- {
-  "amount_max": 65000.0,
-  "amount_min": 16002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T21:40:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "CVS HEALTH Corp",
-   "rapport": "20037952",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "CVS Health Corporation Common Stock (CVS) [ST]",
-     "avis": "2026-11-09",
-     "date": "2026-11-09",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    },
-    {
-     "actif": "CVS Health Corporation Common Stock (CVS) [ST]",
-     "avis": "2026-11-09",
-     "date": "2026-11-09",
-     "description": "Independent professionally",
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "CVS HEALTH Corp"
-  ],
-  "id": "chambre_ptr:20037952:CVS:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-09",
-  "official_id": "20037952:CVS:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-03",
-  "sha256": "4bd165e52f46b3e315bf6f62c7274a1ac5510174ed088c91ec35000861279345",
-  "source": "chambre_ptr",
-  "tickers": [
-   "CVS"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend CVS (2 transactions) — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T21:40:31+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WY00",
-   "elu": "Harriet Hageman",
-   "lecture_complete": true,
-   "nom_sec": "CISCO SYSTEMS, INC.",
-   "rapport": "20037952",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Cisco Systems, Inc. - Common Stock (CSCO) [ST]",
-     "avis": "2026-11-24",
-     "date": "2026-11-24",
-     "description": "Independent professionally",
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Harriet Hageman",
-   "CISCO SYSTEMS, INC."
-  ],
-  "id": "chambre_ptr:20037952:CSCO:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-24",
-  "official_id": "20037952:CSCO:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-03",
-  "sha256": "4bd165e52f46b3e315bf6f62c7274a1ac5510174ed088c91ec35000861279345",
-  "source": "chambre_ptr",
-  "tickers": [
-   "CSCO"
-  ],
-  "title": "Harriet Hageman (Chambre, WY00) vend CSCO — conjoint·e"
- },
- {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -41421,1217 +42925,6 @@
   "source": "legisinfo",
   "tickers": [],
   "title": "Projet de loi C-22 (Loi de 2026 sur l'accès légal) : adopté en troisième lecture au Sénat"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "declarant_concorde": true,
-   "document_pdf": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montants_officiels": true,
-   "poste_publie_sans_201": true,
-   "sans_formulaire_201": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "type_reconnu": true
-  },
-  "collected_at": "2026-12-04T11:07:58+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Office of Director of National Intelligence",
-   "ajoute_le": "2026-12-03",
-   "declarant_concorde": true,
-   "lecture_complete": true,
-   "modifie_le": null,
-   "niveau": "Level I",
-   "nom": "Clayton, Walter J",
-   "pdf_valide": true,
-   "signe_le": "2026-11-01",
-   "taille": 16882,
-   "titre": "Director",
-   "transactions": [
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Accenture",
-     "montant": "$1,001 - $15,000",
-     "n": "1",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Advanced Micro Devices",
-     "montant": "$50,001 - $100,000",
-     "n": "2",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Alphabet, Inc.",
-     "montant": "$100,001 - $250,000",
-     "n": "3",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Amazon",
-     "montant": "$100,001 - $250,000",
-     "n": "4",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "American Express",
-     "montant": "$500,001 - $1,000,000",
-     "n": "5",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Amphenol Corp CL-A (New)",
-     "montant": "$15,001 - $50,000",
-     "n": "6",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Analog Devices, Inc.",
-     "montant": "$15,001 - $50,000",
-     "n": "7",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "APA Corp",
-     "montant": "$1,001 - $15,000",
-     "n": "8",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Apple, Inc.",
-     "montant": "$250,001 - $500,000",
-     "n": "9",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Applied Materials Inc.",
-     "montant": "$15,001 - $50,000",
-     "n": "10",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Arista Networks, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "11",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "AT&T",
-     "montant": "$1,001 - $15,000",
-     "n": "12",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Autodesk, Inc",
-     "montant": "$1,001 - $15,000",
-     "n": "13",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Axon Enterprise Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "14",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Baker Hughes Co",
-     "montant": "$1,001 - $15,000",
-     "n": "15",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Bank of America",
-     "montant": "$15,001 - $50,000",
-     "n": "16",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Blackrock Funding, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "17",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Blackstone Group, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "18",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Boeing Co.",
-     "montant": "$1,001 - $15,000",
-     "n": "19",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Broadcom, Inc.",
-     "montant": "$50,001 - $100,000",
-     "n": "20",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Cadence Design Systems Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "21",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Capital One",
-     "montant": "$1,001 - $15,000",
-     "n": "22",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Charles Schwab Corporation",
-     "montant": "$1,001 - $15,000",
-     "n": "23",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Charter Communications, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "24",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Chevron Corp",
-     "montant": "$1,001 - $15,000",
-     "n": "25",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Cintas Corporation",
-     "montant": "$1,001 - $15,000",
-     "n": "26",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Cisco Systems",
-     "montant": "$15,001 - $50,000",
-     "n": "27",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "CitiGroup",
-     "montant": "$15,001 - $50,000",
-     "n": "28",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "CME Investment Group",
-     "montant": "$1,001 - $15,000",
-     "n": "29",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Cognizant Technology Solutions Corp Class A",
-     "montant": "$1,001 - $15,000",
-     "n": "30",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Comcast Corporation Class A Voting",
-     "montant": "$1,001 - $15,000",
-     "n": "31",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "ConocoPhillips",
-     "montant": "$15,001 - $50,000",
-     "n": "32",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Corning Incorporated",
-     "montant": "$1,001 - $15,000",
-     "n": "33",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Corpay",
-     "montant": "$1,001 - $15,000",
-     "n": "34",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Crowdstrike Holdings Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "35",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Devon Energy Corporation (New)",
-     "montant": "$1,001 - $15,000",
-     "n": "36",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Eaton Corp PLC",
-     "montant": "$1,001 - $15,000",
-     "n": "37",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Emerson Electric Co.",
-     "montant": "$1,001 - $15,000",
-     "n": "38",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "EOG Resources Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "39",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "EPAM Systems, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "40",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "EQT Corporation",
-     "montant": "$1,001 - $15,000",
-     "n": "41",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Exxon Mobil Corp",
-     "montant": "$15,001 - $50,000",
-     "n": "42",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "F5, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "43",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Fiserv",
-     "montant": "$1,001 - $15,000",
-     "n": "44",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Fortinet, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "45",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Fortive Corporation",
-     "montant": "$1,001 - $15,000",
-     "n": "46",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Freeport-McMoran Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "47",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "General Dynamics Corp.",
-     "montant": "$1,001 - $15,000",
-     "n": "48",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Halliburton Co.",
-     "montant": "$1,001 - $15,000",
-     "n": "49",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Hewlett Packard Enterprise Co.",
-     "montant": "$1,001 - $15,000",
-     "n": "50",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Honeywell Intl. Inc",
-     "montant": "$1,001 - $15,000",
-     "n": "51",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Howmet Aerospace Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "52",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Hubbell Incorporated",
-     "montant": "$1,001 - $15,000",
-     "n": "53",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Intel Corp.",
-     "montant": "$15,001 - $50,000",
-     "n": "54",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Intercontinental Exchange Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "55",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Intl Business Machines Corp",
-     "montant": "$1,001 - $15,000",
-     "n": "56",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Intuit Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "57",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "JP Morgan Chase",
-     "montant": "$50,001 - $100,000",
-     "n": "58",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Keysight Technologies, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "59",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Kinder Morgan Inc. Class P",
-     "montant": "$1,001 - $15,000",
-     "n": "60",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "KKR & Co., Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "61",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "KLA Corp",
-     "montant": "$15,001 - $50,000",
-     "n": "62",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "L3 Harris",
-     "montant": "$1,001 - $15,000",
-     "n": "63",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "LAM Research Corporation",
-     "montant": "$15,001 - $50,000",
-     "n": "64",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Lockheed Martin",
-     "montant": "$1,001 - $15,000",
-     "n": "65",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Marathon Petroleum",
-     "montant": "$1,001 - $15,000",
-     "n": "66",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Marvell Technology, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "67",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Mastercard",
-     "montant": "$15,001 - $50,000",
-     "n": "68",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "META Platforms, Inc.",
-     "montant": "$50,001 - $100,000",
-     "n": "69",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Microchip Technology, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "70",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Micron Technology, Inc.",
-     "montant": "$50,001 - $100,000",
-     "n": "71",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Microsoft",
-     "montant": "$250,001 - $500,000",
-     "n": "72",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Monolithic Power Systems, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "73",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Moody's Corporation",
-     "montant": "$1,001 - $15,000",
-     "n": "74",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Morgan Stanley",
-     "montant": "$1,001 - $15,000",
-     "n": "75",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Motorola Solutions Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "76",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "MSCI",
-     "montant": "$1,001 - $15,000",
-     "n": "77",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Nasdaq, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "78",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "NETAPP, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "79",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Newmont Corp",
-     "montant": "$1,001 - $15,000",
-     "n": "80",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Northern Trust",
-     "montant": "$1,001 - $15,000",
-     "n": "81",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Northrup Grumman Corp",
-     "montant": "$1,001 - $15,000",
-     "n": "82",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Nvidia Corp",
-     "montant": "$250,001 - $500,000",
-     "n": "83",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "NXP Semiconductor",
-     "montant": "$1,001 - $15,000",
-     "n": "84",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Oneok Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "85",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Oracle Corp",
-     "montant": "$1,001 - $15,000",
-     "n": "86",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Palantir",
-     "montant": "$15,001 - $50,000",
-     "n": "87",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Palo Alto Networks Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "88",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Paypal",
-     "montant": "$1,001 - $15,000",
-     "n": "89",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Phillips 66",
-     "montant": "$1,001 - $15,000",
-     "n": "90",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Qualcomm, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "91",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Rockwell Automation Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "92",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Roper Technologies Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "93",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "RTX Corp",
-     "montant": "$15,001 - $50,000",
-     "n": "94",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "S&P Global",
-     "montant": "$1,001 - $15,000",
-     "n": "95",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Salesforce, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "96",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "SBA Communications Corporation",
-     "montant": "$1,001 - $15,000",
-     "n": "97",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "ServiceNow Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "98",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "State Street Corporation",
-     "montant": "$1,001 - $15,000",
-     "n": "99",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Steel Dynamics, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "100",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Super Micro Computer, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "101",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Synchrony Financial",
-     "montant": "$1,001 - $15,000",
-     "n": "102",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Synopsys Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "103",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Sysco Corporation",
-     "montant": "$1,001 - $15,000",
-     "n": "104",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Targa Resources Corp",
-     "montant": "$1,001 - $15,000",
-     "n": "105",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Teledyne Technologies Incorporated",
-     "montant": "$1,001 - $15,000",
-     "n": "106",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Texas Instruments Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "107",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "The Williams Companies, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "108",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "T-Mobile US, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "109",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Transdigm Group Incorporated",
-     "montant": "$1,001 - $15,000",
-     "n": "110",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Valero Energy Corp",
-     "montant": "$1,001 - $15,000",
-     "n": "111",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Verisign, Inc.",
-     "montant": "$1,001 - $15,000",
-     "n": "112",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Verizon Communications",
-     "montant": "$1,001 - $15,000",
-     "n": "113",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Visa Inc.",
-     "montant": "$15,001 - $50,000",
-     "n": "114",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-21",
-     "description": "Wells Fargo",
-     "montant": "$15,001 - $50,000",
-     "n": "115",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    }
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Walter J Clayton",
-   "Office of Director of National Intelligence"
-  ],
-  "id": "oge_278t:3139CCE635BE60F585258EC200331994",
-  "kind": "rapport_278t",
-  "notes": [
-   "115 lignes lues : aucune action cotée à la SEC (des fonds, des obligations, des placements privés ou un symbole introuvable à la SEC : voir les lignes).",
-   "Rapport déposé avec une prolongation de 45 jours (selon le document)."
-  ],
-  "occurred_on": "2026-12-03",
-  "official_id": "3139CCE635BE60F585258EC200331994",
-  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
-  "parser_version": "oge-3",
-  "published_on": "2026-12-03",
-  "sha256": "3bbb8879fe08a585a1d2e2c858d66f4b764c267359ec66d49199a036bb45a894",
-  "source": "oge_278t",
-  "tickers": [],
-  "title": "Walter J Clayton (Director, Office of Director of National Intelligence, niveau I) : rapport de transactions (278-T), 115 transactions"
  },
  {
   "amount_max": null,
@@ -43040,75 +43333,6 @@
   "source": "legisinfo",
   "tickers": [],
   "title": "Projet de loi C-31 (Loi no 2 d'exécution du budget de 2025) : adopté en deuxième lecture au Sénat"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-03T18:27:23+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MI06",
-   "elu": "Debbie Dingell",
-   "lecture_complete": true,
-   "nom_sec": "COCA COLA CO",
-   "rapport": "20035601",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Coca-Cola Company (KO) [ST]",
-     "avis": "2026-11-30",
-     "date": "2026-11-23",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Debbie Dingell",
-   "COCA COLA CO"
-  ],
-  "id": "chambre_ptr:20035601:KO:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-23",
-  "official_id": "20035601:KO:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-02",
-  "sha256": "bc1297a636a574baa873cc95342a47f0c9a9110499dc5bf72844ad50fceb42bd",
-  "source": "chambre_ptr",
-  "tickers": [
-   "KO"
-  ],
-  "title": "Debbie Dingell (Chambre, MI06) vend KO"
  },
  {
   "amount_max": null,
@@ -46491,976 +46715,6 @@
   "title": "La ministre Anand annonce de nouvelles sanctions visant le programme de missiles russe"
  },
  {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "VERTEX PHARMACEUTICALS INC / MA",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Vertex Pharmaceuticals Incorporated - Common Stock (VRTX) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "VERTEX PHARMACEUTICALS INC / MA"
-  ],
-  "id": "chambre_ptr:20035340:VRTX:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:VRTX:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "VRTX"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend VRTX"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "VEEVA SYSTEMS INC",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Veeva Systems Inc. Class A Common Stock (VEEV) [ST]",
-     "avis": "2025-04-04",
-     "date": "2025-04-04",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "VEEVA SYSTEMS INC"
-  ],
-  "id": "chambre_ptr:20035340:VEEV:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2025-04-04",
-  "official_id": "20035340:VEEV:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "VEEV"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend VEEV"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "UNITED RENTALS, INC.",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "United Rentals, Inc. Common Stock (URI) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "UNITED RENTALS, INC."
-  ],
-  "id": "chambre_ptr:20035340:URI:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:URI:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "URI"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend URI"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "UNITEDHEALTH GROUP INC",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "UnitedHealth Group Incorporated Common Stock (UNH) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "UNITEDHEALTH GROUP INC"
-  ],
-  "id": "chambre_ptr:20035340:UNH:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:UNH:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "UNH"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend UNH"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "THERMO FISHER SCIENTIFIC INC.",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Thermo Fisher Scientific Inc Common Stock (TMO) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "THERMO FISHER SCIENTIFIC INC."
-  ],
-  "id": "chambre_ptr:20035340:TMO:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:TMO:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "TMO"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend TMO"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "THERMO FISHER SCIENTIFIC INC.",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Thermo Fisher Scientific Inc Common Stock (TMO) [ST]",
-     "avis": "2025-04-04",
-     "date": "2025-04-04",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "William R. Keating",
-   "THERMO FISHER SCIENTIFIC INC."
-  ],
-  "id": "chambre_ptr:20035340:TMO:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2025-04-04",
-  "official_id": "20035340:TMO:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "TMO"
-  ],
-  "title": "William R. Keating (Chambre, MA09) achète TMO"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "TJX COMPANIES INC /DE/",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "TJX Companies, Inc. (TJX) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "TJX COMPANIES INC /DE/"
-  ],
-  "id": "chambre_ptr:20035340:TJX:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:TJX:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "TJX"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend TJX"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "TransDigm Group INC",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Transdigm Group Incorporated Common Stock (TDG) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "TransDigm Group INC"
-  ],
-  "id": "chambre_ptr:20035340:TDG:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:TDG:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "TDG"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend TDG"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "QUALCOMM INC/DE",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "QUALCOMM Incorporated - Common Stock (QCOM) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "QUALCOMM INC/DE"
-  ],
-  "id": "chambre_ptr:20035340:QCOM:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:QCOM:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "QCOM"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend QCOM"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "PNC FINANCIAL SERVICES GROUP, INC.",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "PNC Financial Services Group, Inc. (PNC) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "PNC FINANCIAL SERVICES GROUP, INC."
-  ],
-  "id": "chambre_ptr:20035340:PNC:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:PNC:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "PNC"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend PNC"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "PROCTER & GAMBLE Co",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Procter & Gamble Company (PG) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "PROCTER & GAMBLE Co"
-  ],
-  "id": "chambre_ptr:20035340:PG:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:PG:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "PG"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend PG"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "PEPSICO INC",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Pepsico, Inc. (PEP) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "PEPSICO INC"
-  ],
-  "id": "chambre_ptr:20035340:PEP:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:PEP:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "PEP"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend PEP"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "Palo Alto Networks Inc",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Palo Alto Networks, Inc. (PANW) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "Palo Alto Networks Inc"
-  ],
-  "id": "chambre_ptr:20035340:PANW:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:PANW:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "PANW"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend PANW"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T17:29:22+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "MA09",
-   "elu": "William R. Keating",
-   "lecture_complete": true,
-   "nom_sec": "ServiceNow, Inc.",
-   "rapport": "20035340",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "ServiceNow, Inc. Common Stock (NOW) [ST]",
-     "avis": "2026-11-16",
-     "date": "2026-11-06",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "William R. Keating",
-   "ServiceNow, Inc."
-  ],
-  "id": "chambre_ptr:20035340:NOW:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-06",
-  "official_id": "20035340:NOW:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-01",
-  "sha256": "f8359cf522f9733629441d1d962bbd90deffbe4dfe05c788c80170b3f65cfbe9",
-  "source": "chambre_ptr",
-  "tickers": [
-   "NOW"
-  ],
-  "title": "William R. Keating (Chambre, MA09) vend NOW"
- },
- {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -47689,560 +46943,6 @@
    "RCI"
   ],
   "title": "Bureau de la concurrence : examen de fusion ouvert, Birch Hill Equity Partners Management Inc / Rogers Communications Inc et Rogers Communications Canada Inc"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "Niobrara Capital",
-   "cibles": [
-    "Creation Holdings Inc"
-   ],
-   "code": "en cours",
-   "conclusion": "en cours",
-   "debut": "2026-11-26",
-   "details": [
-    [
-     "Acquéreur",
-     "Niobrara Capital"
-    ],
-    [
-     "Visé(s)",
-     "Creation Holdings Inc"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-26"
-    ],
-    [
-     "Résultat",
-     "en cours"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "3344"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "Niobrara Capital / Creation Holdings Inc",
-   "resultat": "",
-   "scian": "3344"
-  },
-  "direction": 0,
-  "entities": [
-   "Niobrara Capital",
-   "Creation Holdings Inc"
-  ],
-  "id": "concurrence_ca:2026-11-26:niobrara-capital-creation-holdings-inc:ouvert",
-  "kind": "fusion_examen_ouvert",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-26",
-  "official_id": "2026-11-26:niobrara-capital-creation-holdings-inc:ouvert",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "f3faa13ab67abe81048069f31f2aa856b5ea6b405029eabbc470aee0572a802f",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion ouvert, Niobrara Capital / Creation Holdings Inc"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "IIF US Holding 2 LP",
-   "cibles": [
-    "DTE Energy Resources LLC"
-   ],
-   "code": "en cours",
-   "conclusion": "en cours",
-   "debut": "2026-11-26",
-   "details": [
-    [
-     "Acquéreur",
-     "IIF US Holding 2 LP"
-    ],
-    [
-     "Visé(s)",
-     "DTE Energy Resources LLC"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-26"
-    ],
-    [
-     "Résultat",
-     "en cours"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "2211"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "IIF US Holding 2 LP / DTE Energy Resources LLC",
-   "resultat": "",
-   "scian": "2211"
-  },
-  "direction": 0,
-  "entities": [
-   "IIF US Holding 2 LP",
-   "DTE Energy Resources LLC"
-  ],
-  "id": "concurrence_ca:2026-11-26:iif-us-holding-2-lp-dte-energy-resources-llc:ouvert",
-  "kind": "fusion_examen_ouvert",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-26",
-  "official_id": "2026-11-26:iif-us-holding-2-lp-dte-energy-resources-llc:ouvert",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "7528d863ecbdd5c28312d5f1250fc935bc525ff058a8ad6ee939e14f12146da9",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion ouvert, IIF US Holding 2 LP / DTE Energy Resources LLC"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "Durham Creek Energy Ltd",
-   "cibles": [
-    "Karve Energy Inc"
-   ],
-   "code": "en cours",
-   "conclusion": "en cours",
-   "debut": "2026-11-26",
-   "details": [
-    [
-     "Acquéreur",
-     "Durham Creek Energy Ltd"
-    ],
-    [
-     "Visé(s)",
-     "Karve Energy Inc"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-26"
-    ],
-    [
-     "Résultat",
-     "en cours"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "2111"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "Durham Creek Energy Ltd / Karve Energy Inc",
-   "resultat": "",
-   "scian": "2111"
-  },
-  "direction": 0,
-  "entities": [
-   "Durham Creek Energy Ltd",
-   "Karve Energy Inc"
-  ],
-  "id": "concurrence_ca:2026-11-26:durham-creek-energy-ltd-karve-energy-inc:ouvert",
-  "kind": "fusion_examen_ouvert",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-26",
-  "official_id": "2026-11-26:durham-creek-energy-ltd-karve-energy-inc:ouvert",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "2b7f0e9150b1416337a15fd7a3578b04324b3d652f75fbad083a62546adab4b7",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion ouvert, Durham Creek Energy Ltd / Karve Energy Inc"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "Peninsula Consumer Services Co-Operative",
-   "cibles": [
-    "Brentwood Village Foods Ltd",
-    "Canaway Holdings Ltd",
-    "Fairway Holdings (1994) Ltd",
-    "Goldstream Village Foods Ltd",
-    "Mayfair Village Foods Ltd",
-    "Quadra Village Foods Ltd",
-    "University Way Holdings Ltd",
-    "Sidney Super Foods Ltd"
-   ],
-   "code": "en cours",
-   "conclusion": "en cours",
-   "debut": "2026-11-25",
-   "details": [
-    [
-     "Acquéreur",
-     "Peninsula Consumer Services Co-Operative"
-    ],
-    [
-     "Visé(s)",
-     "Brentwood Village Foods Ltd, Canaway Holdings Ltd, Fairway Holdings (1994) Ltd, Goldstream Village Foods Ltd, Mayfair Village Foods Ltd, Quadra Village Foods Ltd, University Way Holdings Ltd, Sidney Super Foods Ltd"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-25"
-    ],
-    [
-     "Résultat",
-     "en cours"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "4451"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "Peninsula Consumer Services Co-Operative / Brentwood Village Foods Ltd, Canaway Holdings Ltd, Fairway Holdings (1994) Ltd, Goldstream Village Foods Ltd, Mayfair Village Foods Ltd, Quadra Village Foods Ltd, University Way Holdings Ltd et Sidney Super Foods Ltd",
-   "resultat": "",
-   "scian": "4451"
-  },
-  "direction": 0,
-  "entities": [
-   "Peninsula Consumer Services Co-Operative",
-   "Brentwood Village Foods Ltd",
-   "Canaway Holdings Ltd",
-   "Fairway Holdings (1994) Ltd",
-   "Goldstream Village Foods Ltd",
-   "Mayfair Village Foods Ltd",
-   "Quadra Village Foods Ltd",
-   "University Way Holdings Ltd",
-   "Sidney Super Foods Ltd"
-  ],
-  "id": "concurrence_ca:2026-11-25:peninsula-consumer-services-co-operative-brentwood-village-foods-ltd-canaway-hol:ouvert",
-  "kind": "fusion_examen_ouvert",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-25",
-  "official_id": "2026-11-25:peninsula-consumer-services-co-operative-brentwood-village-foods-ltd-canaway-hol:ouvert",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "7189681bc9589be31bde1b878b0ab0ab0c998ba8bf6ef614176d891bf1ca3a29",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion ouvert, Peninsula Consumer Services Co-Operative / Brentwood Village Foods Ltd, Canaway Holdings Ltd, Fairway Holdings (1994) Ltd, Goldstream Village Foods Ltd, Mayfair Village Foods Ltd, Quadra Village Foods Ltd, University Way Holdings Ltd et Sidney Super Foods Ltd"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "OEP X General Partner LP",
-   "cibles": [
-    "Jam Industries Ltd",
-    "Nexora Holdings (North America) Limited"
-   ],
-   "code": "en cours",
-   "conclusion": "en cours",
-   "debut": "2026-11-25",
-   "details": [
-    [
-     "Acquéreur",
-     "OEP X General Partner LP"
-    ],
-    [
-     "Visé(s)",
-     "Jam Industries Ltd, Nexora Holdings (North America) Limited"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-25"
-    ],
-    [
-     "Résultat",
-     "en cours"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "4173"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "OEP X General Partner LP / Jam Industries Ltd et Nexora Holdings (North America) Limited",
-   "resultat": "",
-   "scian": "4173"
-  },
-  "direction": 0,
-  "entities": [
-   "OEP X General Partner LP",
-   "Jam Industries Ltd",
-   "Nexora Holdings (North America) Limited"
-  ],
-  "id": "concurrence_ca:2026-11-25:oep-x-general-partner-lp-jam-industries-ltd-et-nexora-holdings-north-america-lim:ouvert",
-  "kind": "fusion_examen_ouvert",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-25",
-  "official_id": "2026-11-25:oep-x-general-partner-lp-jam-industries-ltd-et-nexora-holdings-north-america-lim:ouvert",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "7b09ea3192790e901736b19a4f0f861a442b5907ead0d6349298ea4e51f21745",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion ouvert, OEP X General Partner LP / Jam Industries Ltd et Nexora Holdings (North America) Limited"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "ADENTRA Inc",
-   "cibles": [
-    "AccessSMT Holdings Ltd"
-   ],
-   "code": "en cours",
-   "conclusion": "en cours",
-   "debut": "2026-11-24",
-   "details": [
-    [
-     "Acquéreur",
-     "ADENTRA Inc"
-    ],
-    [
-     "Visé(s)",
-     "AccessSMT Holdings Ltd"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-24"
-    ],
-    [
-     "Résultat",
-     "en cours"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "4163"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "ADENTRA Inc / AccessSMT Holdings Ltd",
-   "resultat": "",
-   "scian": "4163"
-  },
-  "direction": 0,
-  "entities": [
-   "ADENTRA Inc",
-   "AccessSMT Holdings Ltd"
-  ],
-  "id": "concurrence_ca:2026-11-24:adentra-inc-accesssmt-holdings-ltd:ouvert",
-  "kind": "fusion_examen_ouvert",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-24",
-  "official_id": "2026-11-24:adentra-inc-accesssmt-holdings-ltd:ouvert",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "5b7e1f014b9896e0bdb9fa3257629c323392b877057ee68105b8eb5ded9f4fb2",
-  "source": "concurrence_ca",
-  "tickers": [],
-  "title": "Bureau de la concurrence : examen de fusion ouvert, ADENTRA Inc / AccessSMT Holdings Ltd"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "Canadian Natural Resources Limited",
-   "cibles": [
-    "Advantage Energy Ltd"
-   ],
-   "code": "LNI",
-   "conclusion": "2026-11-27",
-   "debut": "2026-11-19",
-   "details": [
-    [
-     "Acquéreur",
-     "Canadian Natural Resources Limited"
-    ],
-    [
-     "Visé(s)",
-     "Advantage Energy Ltd"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-19"
-    ],
-    [
-     "Examen conclu le",
-     "2026-11-27"
-    ],
-    [
-     "Résultat",
-     "lettre de non-intervention"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "2111"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "Canadian Natural Resources Limited / Advantage Energy Ltd",
-   "resultat": "lettre de non-intervention",
-   "scian": "2111"
-  },
-  "direction": 0,
-  "entities": [
-   "Canadian Natural Resources Limited",
-   "Advantage Energy Ltd"
-  ],
-  "id": "concurrence_ca:2026-11-19:canadian-natural-resources-limited-advantage-energy-ltd:conclu",
-  "kind": "fusion_examen_conclu",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-27",
-  "official_id": "2026-11-19:canadian-natural-resources-limited-advantage-energy-ltd:conclu",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "1592e47a71cbd7a13c91568a027461dee6dddeefe0186fd62a31ccbe0843595d",
-  "source": "concurrence_ca",
-  "tickers": [
-   "CNQ"
-  ],
-  "title": "Bureau de la concurrence : examen de fusion conclu (lettre de non-intervention), Canadian Natural Resources Limited / Advantage Energy Ltd"
  },
  {
   "amount_max": null,
@@ -53637,55 +52337,6 @@
   "source": "nouvelles_defense_ca",
   "tickers": [],
   "title": "Le secrétaire d’État Fuhr présente dans le Budget de 2026 un plan visant à mettre fin à l’itinérance et accroître l’offre de logements hors marché"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "action_officielle": true,
-   "champs_requis": true,
-   "date_de_l_adresse_concorde": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "liste_sdn_lue": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "titre_et_liste_concordent": true
-  },
-  "collected_at": "2026-11-06T21:44:50+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "ajouts": {
-    "entités": 8
-   },
-   "communiques": [
-    "Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime"
-   ],
-   "retraits": 0,
-   "titre_officiel": "Iran-related Designations"
-  },
-  "direction": 0,
-  "entities": [],
-  "id": "sanctions_us:20261106",
-  "kind": "sanctions",
-  "notes": [
-   "Communiqué du Trésor : Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime",
-   "Ajoutés à la liste des sanctions (SDN) : 8 entités."
-  ],
-  "occurred_on": "2026-11-06",
-  "official_id": "20261106",
-  "official_url": "https://ofac.treasury.gov/recent-actions/20261106",
-  "parser_version": "ofac-1",
-  "published_on": "2026-11-06",
-  "sha256": "523d938178467e46c144071bdd24b4a33d375d9a99be026eb35e6f0832e4ec9a",
-  "source": "sanctions_us",
-  "tickers": [],
-  "title": "Sanctions américaines (OFAC) : Iran-related Designations"
  },
  {
   "amount_max": null,
