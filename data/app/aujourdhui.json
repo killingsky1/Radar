@@ -7,6 +7,85 @@
    },
    "contexte": [
     {
+     "id": "sec_8k:0001493152-26-053479",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_13dg:0001213900-26-121842",
+     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
+    },
+    {
+     "id": "sec_8k:0001493152-26-051977",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_8k:0001493152-26-049788",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_8k:0001493152-26-048802",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    }
+   ],
+   "depot_recent": "2026-12-21",
+   "depuis": "2026-12-22T03:22:10+00:00",
+   "derniere_info": "2026-12-21",
+   "groupes": [
+    {
+     "famille": "compagnie",
+     "infos": [
+      {
+       "age": 0,
+       "base": -5.0,
+       "compte": true,
+       "facteurs": [],
+       "id": "sec_8k:0001493152-26-057671",
+       "points": -5.0,
+       "regle": "etats_financiers",
+       "temps": 1.0
+      }
+     ],
+     "points": -5.0,
+     "sens": -1
+    }
+   ],
+   "moins": -5.0,
+   "nom": "Ocean Power Technologies, Inc.",
+   "note10": 0.8,
+   "note10_sans_bonus": 0.8,
+   "note10_sans_taille": 0.8,
+   "plus": 0.0,
+   "recent": true,
+   "score": -5.0,
+   "symbole": "OPTT",
+   "taille": {
+    "actions": [
+     9004628,
+     "2026-09-11"
+    ],
+    "note": "Nouveau code du titre (CUSIP) vu dès le 15 septembre 2026, après les actions déclarées au 11 septembre 2026, avec un prix 17,1 fois plus haut : regroupement d'actions probable. Leur nombre est peut-être d'avant le regroupement : la valeur est au plus 1,7 M$, petite compagnie dans tous les cas.",
+    "prix": [
+     "20261127",
+     0.19
+    ],
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 1.7,
+    "valeur_max": true
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [
+    {
      "id": "sec_8k:0001213900-26-128974",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     },
@@ -360,107 +439,6 @@
     "moins": 1.0,
     "plus": 1.0
    },
-   "contexte": [],
-   "depot_recent": "2026-12-17",
-   "depuis": "2026-12-18T09:44:36+00:00",
-   "derniere_info": "2026-12-17",
-   "groupes": [
-    {
-     "famille": "compagnie",
-     "infos": [
-      {
-       "age": 4,
-       "base": -5.0,
-       "compte": true,
-       "facteurs": [],
-       "id": "sec_8k:0001213900-26-130300",
-       "points": -4.56,
-       "regle": "faillite",
-       "temps": 0.912
-      }
-     ],
-     "points": -4.56,
-     "sens": -1
-    },
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 33,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "Seulement un actionnaire de 10 %",
-         0.5
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001213900-26-121946:P",
-       "points": 0.7,
-       "regle": "achat_dirigeant",
-       "temps": 0.467
-      },
-      {
-       "age": 56,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Seulement un actionnaire de 10 %",
-         0.5
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001213900-26-112593:P",
-       "points": 0.41,
-       "regle": "achat_dirigeant",
-       "temps": 0.274
-      }
-     ],
-     "points": 0.7,
-     "sens": 1
-    }
-   ],
-   "moins": -4.56,
-   "nom": "Optimum Communications, Inc.",
-   "note10": 1.8,
-   "note10_sans_bonus": 1.8,
-   "note10_sans_taille": 1.6,
-   "plus": 0.7,
-   "recent": true,
-   "score": -3.86,
-   "symbole": "OPTU",
-   "taille": {
-    "actions": [
-     273578000,
-     "2026-10-30"
-    ],
-    "prix": [
-     "20261130",
-     0.67
-    ],
-    "seuils": {
-     "mois": "202610",
-     "p30": 1918.79,
-     "p70": 12224.06
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 183.3
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
    "contexte": [
     {
      "id": "sec_8k:0002001557-26-000214",
@@ -531,6 +509,126 @@
     "source_actions": "frames",
     "taille": "petite",
     "valeur_m": 11.5
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [],
+   "depot_recent": "2026-12-17",
+   "depuis": "2026-12-18T09:44:36+00:00",
+   "derniere_info": "2026-12-21",
+   "groupes": [
+    {
+     "famille": "compagnie",
+     "infos": [
+      {
+       "age": 4,
+       "base": -5.0,
+       "compte": true,
+       "facteurs": [],
+       "id": "sec_8k:0001213900-26-130300",
+       "points": -4.56,
+       "regle": "faillite",
+       "temps": 0.912
+      }
+     ],
+     "points": -4.56,
+     "sens": -1
+    },
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "Seulement un actionnaire de 10 %",
+         0.5
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001213900-26-131509:P",
+       "points": 1.5,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 33,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Seulement un actionnaire de 10 %",
+         0.5
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001213900-26-121946:P",
+       "points": 0.7,
+       "regle": "achat_dirigeant",
+       "temps": 0.467
+      },
+      {
+       "age": 56,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Seulement un actionnaire de 10 %",
+         0.5
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001213900-26-112593:P",
+       "points": 0.41,
+       "regle": "achat_dirigeant",
+       "temps": 0.274
+      }
+     ],
+     "points": 1.5,
+     "sens": 1
+    }
+   ],
+   "moins": -4.56,
+   "nom": "Optimum Communications, Inc.",
+   "note10": 2.5,
+   "note10_sans_bonus": 2.5,
+   "note10_sans_taille": 2.0,
+   "plus": 1.5,
+   "recent": true,
+   "score": -3.06,
+   "symbole": "OPTU",
+   "taille": {
+    "actions": [
+     273578000,
+     "2026-10-30"
+    ],
+    "prix": [
+     "20261130",
+     0.67
+    ],
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 183.3
    }
   },
   {
@@ -862,7 +960,7 @@
    }
   }
  ],
- "compagnies_notees": 1286,
+ "compagnies_notees": 1297,
  "ecartees": [
   {
    "bonus": {
@@ -877,7 +975,7 @@
    ],
    "depot_recent": "2026-12-16",
    "depuis": "2026-12-17T09:58:37+00:00",
-   "derniere_info": "2026-12-16",
+   "derniere_info": "2026-12-21",
    "groupes": [
     {
      "famille": "inities",
@@ -927,6 +1025,25 @@
        "points": 7.02,
        "regle": "achat_dirigeant",
        "temps": 0.891
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Seulement un actionnaire de 10 %",
+         0.5
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001104659-26-139612:P",
+       "points": 1.5,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
       },
       {
        "age": 80,
@@ -3148,54 +3265,95 @@
     "plus": 1.0
    },
    "contexte": [],
-   "depot_recent": "2026-12-02",
-   "depuis": "2026-12-03T13:16:20+00:00",
-   "derniere_info": "2026-12-02",
+   "depot_recent": "2026-12-21",
+   "depuis": "2026-12-22T03:22:10+00:00",
+   "derniere_info": "2026-12-21",
    "groupes": [
     {
      "famille": "inities",
      "infos": [
       {
-       "age": 19,
+       "age": 0,
        "base": 2.0,
        "compte": true,
        "facteurs": [
-        [
-         "PDG, directeur financier ou président du conseil",
-         1.5
-        ],
         [
          "Petite compagnie",
          1.5
         ]
        ],
-       "id": "sec_form4:0001683168-26-009220:P",
-       "points": 2.9,
+       "id": "sec_form4:0000912282-26-001711:P",
+       "points": 3.0,
        "regle": "achat_dirigeant",
-       "temps": 0.645
+       "temps": 1.0
+      },
+      {
+       "age": 4,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0000912282-26-001687:P",
+       "points": 2.74,
+       "regle": "achat_dirigeant",
+       "temps": 0.912
+      },
+      {
+       "age": 35,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0000912282-26-001509:P",
+       "points": 1.34,
+       "regle": "achat_dirigeant",
+       "temps": 0.445
+      },
+      {
+       "age": 39,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0000912282-26-001461:P",
+       "points": 1.22,
+       "regle": "achat_dirigeant",
+       "temps": 0.406
       }
      ],
-     "points": 2.9,
+     "points": 3.0,
      "sens": 1
     }
    ],
    "moins": 0.0,
-   "nom": "ACCESS Newswire Inc.",
-   "note10": 7.4,
-   "note10_sans_bonus": 7.4,
-   "note10_sans_taille": 6.6,
-   "plus": 2.9,
-   "recent": false,
-   "score": 2.9,
-   "symbole": "ACCS",
+   "nom": "Big Digital Energy, Inc.",
+   "note10": 7.5,
+   "note10_sans_bonus": 7.5,
+   "note10_sans_taille": 6.7,
+   "plus": 3.0,
+   "recent": true,
+   "score": 3.0,
+   "symbole": "BGDE",
    "taille": {
     "actions": [
-     3769479,
-     "2026-11-10"
+     6419242,
+     "2026-11-04"
     ],
     "prix": [
-     "20261130",
-     3.22
+     "20261127",
+     2.36
     ],
     "seuils": {
      "mois": "202610",
@@ -3204,7 +3362,7 @@
     },
     "source_actions": "frames",
     "taille": "petite",
-    "valeur_m": 12.1
+    "valeur_m": 15.1
    }
   }
  ],
@@ -3992,67 +4150,6 @@
    ],
    "title": "Maltese Capital Management LLC détient 5,33 % de Marathon Bancorp, Inc. /MD/ (13G, placement passif)"
   },
-  "sec_13dg:0000919574-26-008224": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-11-21T03:18:18+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 0.0,
-    "amendement": "6",
-    "bourse": "NYSE",
-    "but_sous_evalue": false,
-    "cik_emetteur": "0001564180",
-    "cik_sujet_entete": "0001564180",
-    "date_evenement": "2026-11-20",
-    "declarant": "Astaris Capital Management LLP",
-    "extrait_but": "This Schedule 13D Amendment No. 6 is being filed in connection with the matters discussed below. On November 20, 2026 (the \"Closing Date\"), the Reporting Persons and Knutsen NYK Offshore Tankers AS, a Norway limited company (\"KNOT\"), entered into a Unit Purchase Agreement (the \"2026 Unit Purchase Ag",
-    "nb_personnes": 5,
-    "nom_emetteur": "KNOT Offshore Partners LP",
-    "pourcentage": 0.0,
-    "type": "SCHEDULE 13D/A",
-    "types_declarants": [
-     "CO",
-     "HC",
-     "IA",
-     "IN",
-     "PN"
-    ]
-   },
-   "direction": -1,
-   "entities": [
-    "Astaris Capital Management LLP",
-    "KNOT Offshore Partners LP"
-   ],
-   "id": "sec_13dg:0000919574-26-008224",
-   "kind": "sous_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-11-20",
-   "official_id": "0000919574-26-008224",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1564180/000091957426008224/0000919574-26-008224-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-11-20",
-   "sha256": "f5c5e9ba7c6a90387b0fffcc92d6dea5828b78a30a54f98819cb461a1a64b3d7",
-   "source": "sec_13dg",
-   "tickers": [
-    "KNOP"
-   ],
-   "title": "Astaris Capital Management LLP passe sous 5 % de KNOT Offshore Partners LP : il en détient maintenant 0 % (13D, intentions actives, mise à jour n° 6)"
-  },
   "sec_13dg:0000919574-26-008464": {
    "amount_max": null,
    "amount_min": null,
@@ -4351,7 +4448,7 @@
    ],
    "title": "683 Capital Partners, LP passe sous 5 % de KNOT Offshore Partners LP : il en détient maintenant 4,8 % (13D, intentions actives, mise à jour n° 4)"
   },
-  "sec_13dg:0001104659-26-122690": {
+  "sec_13dg:0001085146-26-000970": {
    "amount_max": null,
    "amount_min": null,
    "badge": "officiel",
@@ -4367,46 +4464,49 @@
     "source_officielle": true,
     "symboles_valides": true
    },
-   "collected_at": "2026-11-05T11:07:46+00:00",
+   "collected_at": "2026-12-22T03:25:35+00:00",
    "confirmations": [],
    "currency": "USD",
    "data": {
-    "actions": 14000914.0,
-    "amendement": "7",
+    "actions": 1585277.0,
+    "amendement": "5",
     "bourse": "NYSE",
     "but_sous_evalue": false,
     "cik_emetteur": "0001564180",
     "cik_sujet_entete": "0001564180",
-    "date_evenement": "2026-11-03",
-    "declarant": "Knutsen NYK Offshore Tankers AS",
-    "extrait_but": "The information contained in Item 3 above is incorporated herein by reference. KNOT acquired its Common Units (including any Common Units issuable upon conversion of the Class B Units and Series A Preferred Units) for investment purposes and (in the case of the original acquisition of the Subordinat",
+    "date_evenement": "2026-12-21",
+    "declarant": "Eric Brinkley",
+    "extrait_but": "On December 21, 2026 (the \"Initial Closing Date\"), 683 Partners, Mr. Oliva, the Oliva Family Continuation Trust, Mr. Oliva's spouse and Mr. Brinkley (collectively, the \"Sellers\"), 683 Capital GP, 683 Management and Mr. Zweiman entered into a Transaction Agreement (the \"Transaction Agreement\") with K",
     "nb_personnes": 6,
     "nom_emetteur": "KNOT Offshore Partners LP",
-    "pourcentage": 36.9,
+    "pourcentage": 4.7,
     "type": "SCHEDULE 13D/A",
     "types_declarants": [
-     "OO"
+     "IA",
+     "IN",
+     "OO",
+     "PN"
     ]
    },
-   "direction": 0,
+   "direction": -1,
    "entities": [
-    "Knutsen NYK Offshore Tankers AS",
+    "Eric Brinkley",
     "KNOT Offshore Partners LP"
    ],
-   "id": "sec_13dg:0001104659-26-122690",
-   "kind": "plus_5_pourcent",
+   "id": "sec_13dg:0001085146-26-000970",
+   "kind": "sous_5_pourcent",
    "notes": [],
-   "occurred_on": "2026-11-03",
-   "official_id": "0001104659-26-122690",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926122690/0001104659-26-122690-index.htm",
+   "occurred_on": "2026-12-21",
+   "official_id": "0001085146-26-000970",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1564180/000108514626000970/0001085146-26-000970-index.htm",
    "parser_version": "sec-8",
-   "published_on": "2026-11-04",
-   "sha256": "6379958b4d033fd76f5e1898e2f74d40dca8ae89a66822a10a99cfef3317230e",
+   "published_on": "2026-12-21",
+   "sha256": "14e2a17450d4023ed62052cc1dc31d6b8f3740981621420fb131d9edc53e34bc",
    "source": "sec_13dg",
    "tickers": [
     "KNOP"
    ],
-   "title": "Knutsen NYK Offshore Tankers AS détient 36,9 % de KNOT Offshore Partners LP (13D, intentions actives, mise à jour n° 7)"
+   "title": "Eric Brinkley passe sous 5 % de KNOT Offshore Partners LP : il en détient maintenant 4,7 % (13D, intentions actives, mise à jour n° 5)"
   },
   "sec_13dg:0001104659-26-130660": {
    "amount_max": null,
@@ -4464,6 +4564,63 @@
     "KNOP"
    ],
    "title": "Knutsen NYK Offshore Tankers AS détient 44,3 % de KNOT Offshore Partners LP (13D, intentions actives, mise à jour n° 8)"
+  },
+  "sec_13dg:0001104659-26-139629": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-22T03:25:37+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 20827470.0,
+    "amendement": "9",
+    "bourse": "NYSE",
+    "but_sous_evalue": false,
+    "cik_emetteur": "0001564180",
+    "cik_sujet_entete": "0001564180",
+    "date_evenement": "2026-12-21",
+    "declarant": "Knutsen NYK Offshore Tankers AS",
+    "extrait_but": "The information contained in Item 3 above is incorporated herein by reference. KNOT acquired its Common Units (including any Common Units issuable upon conversion of the Class B Units and Series A Preferred Units) for investment purposes and (in the case of the original acquisition of the Subordinat",
+    "nb_personnes": 6,
+    "nom_emetteur": "KNOT Offshore Partners LP",
+    "pourcentage": 54.9,
+    "type": "SCHEDULE 13D/A",
+    "types_declarants": [
+     "OO"
+    ]
+   },
+   "direction": 0,
+   "entities": [
+    "Knutsen NYK Offshore Tankers AS",
+    "KNOT Offshore Partners LP"
+   ],
+   "id": "sec_13dg:0001104659-26-139629",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-12-21",
+   "official_id": "0001104659-26-139629",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139629/0001104659-26-139629-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-21",
+   "sha256": "de4c9f3cb1040a176672bcd2bbc893cacbf1e60ccc56a45825790cb3f0c2c330",
+   "source": "sec_13dg",
+   "tickers": [
+    "KNOP"
+   ],
+   "title": "Knutsen NYK Offshore Tankers AS détient 54,9 % de KNOT Offshore Partners LP (13D, intentions actives, mise à jour n° 9)"
   },
   "sec_13dg:0001140361-26-042483": {
    "amount_max": null,
@@ -4694,6 +4851,64 @@
     "CATX"
    ],
    "title": "Lantheus Holdings, Inc. passe sous 5 % de Perspective Therapeutics, Inc. : il en détient maintenant 3,9 % (13D, intentions actives, mise à jour n° 4)"
+  },
+  "sec_13dg:0001213900-26-121842": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-19T03:34:47+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 871148.0,
+    "amendement": null,
+    "bourse": "NYSE",
+    "but_sous_evalue": null,
+    "cik_emetteur": "0001378140",
+    "cik_sujet_entete": "0001378140",
+    "date_evenement": "2026-11-12",
+    "declarant": "Mitchell P. Kopin",
+    "extrait_but": null,
+    "nb_personnes": 3,
+    "nom_emetteur": "Ocean Power Technologies, Inc.",
+    "pourcentage": 4.99,
+    "type": "SCHEDULE 13G",
+    "types_declarants": [
+     "HC",
+     "OO"
+    ]
+   },
+   "direction": 0,
+   "entities": [
+    "Mitchell P. Kopin",
+    "Ocean Power Technologies, Inc."
+   ],
+   "id": "sec_13dg:0001213900-26-121842",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-11-12",
+   "official_id": "0001213900-26-121842",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1378140/000121390026121842/0001213900-26-121842-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-18",
+   "sha256": "3072de74e45d5162c2701b51081df4df24e0ad1a0ff8c09a61b2d6f098e1f1b6",
+   "source": "sec_13dg",
+   "tickers": [
+    "OPTT"
+   ],
+   "title": "Mitchell P. Kopin détient 4,99 % de Ocean Power Technologies, Inc. (13G, placement passif)"
   },
   "sec_13dg:0001213900-26-125938": {
    "amount_max": null,
@@ -6801,6 +7016,108 @@
    ],
    "title": "American Resources Corp : états financiers passés à ne plus croire"
   },
+  "sec_8k:0001493152-26-048802": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-10-29T10:05:48+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "NYSE",
+    "cik": "0001378140",
+    "items": [
+     {
+      "direction": -1,
+      "item": "4.01",
+      "libelle": "changement de vérificateur comptable",
+      "officiel": "Changes in Registrant's Certifying Accountant"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Ocean Power Technologies, Inc."
+   ],
+   "id": "sec_8k:0001493152-26-048802",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-10-26",
+   "official_id": "0001493152-26-048802",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226048802/0001493152-26-048802-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-10-28",
+   "sha256": "aa57b49b7fe399ef8efb7bb1696d0e27692bfa8ad65203e97804c852b10a5fc6",
+   "source": "sec_8k",
+   "tickers": [
+    "OPTT"
+   ],
+   "title": "Ocean Power Technologies, Inc. : changement de vérificateur comptable"
+  },
+  "sec_8k:0001493152-26-049788": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-11-04T11:05:41+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "NYSE",
+    "cik": "0001378140",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": 0,
+   "entities": [
+    "Ocean Power Technologies, Inc."
+   ],
+   "id": "sec_8k:0001493152-26-049788",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-11-02",
+   "official_id": "0001493152-26-049788",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226049788/0001493152-26-049788-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-03",
+   "sha256": "ee2198dcc66a0b0c7b3ff9342db38d13804af6569faa5d113bb585f424da1a56",
+   "source": "sec_8k",
+   "tickers": [
+    "OPTT"
+   ],
+   "title": "Ocean Power Technologies, Inc. : contrat important signé"
+  },
   "sec_8k:0001493152-26-051238": {
    "amount_max": null,
    "amount_min": null,
@@ -6902,6 +7219,114 @@
     "LFMD"
    ],
    "title": "LifeMD, Inc. : contrat important signé"
+  },
+  "sec_8k:0001493152-26-051977": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-11-17T04:35:38+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "NYSE",
+    "cik": "0001378140",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": 0,
+   "entities": [
+    "Ocean Power Technologies, Inc."
+   ],
+   "id": "sec_8k:0001493152-26-051977",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-11-12",
+   "official_id": "0001493152-26-051977",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226051977/0001493152-26-051977-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-16",
+   "sha256": "6775ecbaedd0718496c516b77b7b5f6158544b31047a4cd8b292da9a3c779557",
+   "source": "sec_8k",
+   "tickers": [
+    "OPTT"
+   ],
+   "title": "Ocean Power Technologies, Inc. : contrat important signé"
+  },
+  "sec_8k:0001493152-26-053479": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-11-21T03:17:38+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "NYSE",
+    "cik": "0001378140",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     },
+     {
+      "direction": -1,
+      "item": "1.02",
+      "libelle": "contrat important résilié",
+      "officiel": "Termination of a Material Definitive Agreement"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Ocean Power Technologies, Inc."
+   ],
+   "id": "sec_8k:0001493152-26-053479",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-11-16",
+   "official_id": "0001493152-26-053479",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226053479/0001493152-26-053479-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-20",
+   "sha256": "95b8f9d0a0c43c377a3e57fd2b222d86957c2564bdfedfa2304d5133cb03ea00",
+   "source": "sec_8k",
+   "tickers": [
+    "OPTT"
+   ],
+   "title": "Ocean Power Technologies, Inc. : contrat important signé + contrat important résilié"
   },
   "sec_8k:0001493152-26-054465": {
    "amount_max": null,
@@ -7055,6 +7480,57 @@
     "NXGL"
    ],
    "title": "NEXGEL, INC. : contrat important signé"
+  },
+  "sec_8k:0001493152-26-057671": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-22T03:24:55+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "NYSE",
+    "cik": "0001378140",
+    "items": [
+     {
+      "direction": -1,
+      "item": "4.02",
+      "libelle": "états financiers passés à ne plus croire",
+      "officiel": "Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Ocean Power Technologies, Inc."
+   ],
+   "id": "sec_8k:0001493152-26-057671",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-12-16",
+   "official_id": "0001493152-26-057671",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057671/0001493152-26-057671-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-21",
+   "sha256": "14abd6e82e00e1badc78b33aa8ce3be68a590721d06a1fee04e5d0b6a5b7df98",
+   "source": "sec_8k",
+   "tickers": [
+    "OPTT"
+   ],
+   "title": "Ocean Power Technologies, Inc. : états financiers passés à ne plus croire"
   },
   "sec_8k:0001533615-26-000004": {
    "amount_max": null,
@@ -9037,6 +9513,202 @@
    ],
    "title": "TIMOTHY WRENDON (CFO & Secretary) achète 79 250 actions de OXBRIDGE RE HOLDINGS Ltd"
   },
+  "sec_form4:0000912282-26-001461:P": {
+   "amount_max": 68825.21,
+   "amount_min": 68825.21,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-13T11:08:09+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 21317.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001218683",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 3.2287,
+    "proprietaires_cik": [
+     "2101945",
+     "2105932",
+     "2106415",
+     "1972752",
+     "2144081"
+    ],
+    "roles": [
+     "SEE REMARKS",
+     "actionnaire de 10 %"
+    ],
+    "symbole_declare": "BGDE",
+    "symboles_sec": [
+     "BGDE"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 11376.0,
+      "apres": 40226.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-09",
+      "hors_bourse": null,
+      "prix": 3.21,
+      "titre_valeur": "Common Shares"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 9941.0,
+      "apres": 114941.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-10",
+      "hors_bourse": null,
+      "prix": 3.25,
+      "titre_valeur": "Common Shares"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Endeavor Blockchain, LLC",
+    "Kilgore Joshua Allen",
+    "Smith Cody",
+    "PM Squared LLC",
+    "Six Thirty AI, LLC",
+    "Big Digital Energy, Inc."
+   ],
+   "id": "sec_form4:0000912282-26-001461:P",
+   "kind": "achat_initie",
+   "notes": [
+    "Déclaré en retard : 3 jours ouvrables après la transaction (limite légale : 2)."
+   ],
+   "occurred_on": "2026-11-09",
+   "official_id": "0000912282-26-001461:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1218683/000091228226001461/0000912282-26-001461-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-12",
+   "sha256": "4802843e5b8fa2a5bef39e646090932dd87a20169bc6d097755daa795388178b",
+   "source": "sec_form4",
+   "tickers": [
+    "BGDE"
+   ],
+   "title": "Endeavor Blockchain, LLC et Kilgore Joshua Allen et Smith Cody et PM Squared LLC et Six Thirty AI, LLC (SEE REMARKS, actionnaire de 10 %) achète 21 317 actions de Big Digital Energy, Inc."
+  },
+  "sec_form4:0000912282-26-001509:P": {
+   "amount_max": 182058.0,
+   "amount_min": 182058.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-11-17T04:31:42+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 62100.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001218683",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 2.9317,
+    "proprietaires_cik": [
+     "2101945",
+     "2105932",
+     "2106415",
+     "1972752",
+     "2144081"
+    ],
+    "roles": [
+     "SEE REMARKS",
+     "actionnaire de 10 %"
+    ],
+    "symbole_declare": "BGDE",
+    "symboles_sec": [
+     "BGDE"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 60000.0,
+      "apres": 2152899.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-13",
+      "hors_bourse": null,
+      "prix": 2.93,
+      "titre_valeur": "Common Shares"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 2100.0,
+      "apres": 42326.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-11-12",
+      "hors_bourse": null,
+      "prix": 2.98,
+      "titre_valeur": "Common Shares"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Endeavor Blockchain, LLC",
+    "Kilgore Joshua Allen",
+    "Smith Cody",
+    "PM Squared LLC",
+    "Six Thirty AI, LLC",
+    "Big Digital Energy, Inc."
+   ],
+   "id": "sec_form4:0000912282-26-001509:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-11-12",
+   "official_id": "0000912282-26-001509:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1218683/000091228226001509/0000912282-26-001509-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-16",
+   "sha256": "bd2bd57a20b002e1c977207b4f92090b89f6df4e0511b93919b0a8cbee795fbb",
+   "source": "sec_form4",
+   "tickers": [
+    "BGDE"
+   ],
+   "title": "Endeavor Blockchain, LLC et Kilgore Joshua Allen et Smith Cody et PM Squared LLC et Six Thirty AI, LLC (SEE REMARKS, actionnaire de 10 %) achète 62 100 actions de Big Digital Energy, Inc."
+  },
   "sec_form4:0000912282-26-001658:P": {
    "amount_max": 100470.13,
    "amount_min": 100470.13,
@@ -9426,6 +10098,233 @@
     "LFMD"
    ],
    "title": "Kavthekar Atul (Chief Financial Officer) achète 17 031 actions de LifeMD, Inc."
+  },
+  "sec_form4:0000912282-26-001687:P": {
+   "amount_max": 137009.35,
+   "amount_min": 137009.35,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-18T09:45:21+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 78625.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001218683",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 1.7426,
+    "proprietaires_cik": [
+     "2101945",
+     "2105932",
+     "2106415",
+     "1972752",
+     "2144081"
+    ],
+    "roles": [
+     "SEE REMARKS",
+     "actionnaire de 10 %"
+    ],
+    "symbole_declare": "BGDE",
+    "symboles_sec": [
+     "BGDE"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 10000.0,
+      "apres": 144941.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-15",
+      "hors_bourse": null,
+      "prix": 1.7285,
+      "titre_valeur": "Common Shares"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 25625.0,
+      "apres": 69951.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-16",
+      "hors_bourse": null,
+      "prix": 1.69,
+      "titre_valeur": "Common Shares"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 30000.0,
+      "apres": 2202899.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-16",
+      "hors_bourse": null,
+      "prix": 1.77,
+      "titre_valeur": "Common Shares"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 13000.0,
+      "apres": 157941.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-16",
+      "hors_bourse": null,
+      "prix": 1.7937,
+      "titre_valeur": "Common Shares"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Endeavor Blockchain, LLC",
+    "Kilgore Joshua Allen",
+    "Smith Cody",
+    "PM Squared LLC",
+    "Six Thirty AI, LLC",
+    "Big Digital Energy, Inc."
+   ],
+   "id": "sec_form4:0000912282-26-001687:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-15",
+   "official_id": "0000912282-26-001687:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1218683/000091228226001687/0000912282-26-001687-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-17",
+   "sha256": "6a6722187de86126b7adaba014022b040fd4b06d86248c12d694229a003df10e",
+   "source": "sec_form4",
+   "tickers": [
+    "BGDE"
+   ],
+   "title": "Endeavor Blockchain, LLC et Kilgore Joshua Allen et Smith Cody et PM Squared LLC et Six Thirty AI, LLC (SEE REMARKS, actionnaire de 10 %) achète 78 625 actions de Big Digital Energy, Inc."
+  },
+  "sec_form4:0000912282-26-001711:P": {
+   "amount_max": 127788.89,
+   "amount_min": 127788.89,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-22T03:22:36+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 49100.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001218683",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 2.6026,
+    "proprietaires_cik": [
+     "2101945",
+     "2105932",
+     "2106415",
+     "1972752",
+     "2144081"
+    ],
+    "roles": [
+     "SEE REMARKS",
+     "actionnaire de 10 %"
+    ],
+    "symbole_declare": "BGDE",
+    "symboles_sec": [
+     "BGDE"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 1000.0,
+      "apres": 26625.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-17",
+      "hors_bourse": null,
+      "prix": 1.8644,
+      "titre_valeur": "Common Shares"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 8100.0,
+      "apres": 34725.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-18",
+      "hors_bourse": null,
+      "prix": 2.2129,
+      "titre_valeur": "Common Shares"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 40000.0,
+      "apres": 2242899.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-18",
+      "hors_bourse": null,
+      "prix": 2.7,
+      "titre_valeur": "Common Shares"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Endeavor Blockchain, LLC",
+    "Kilgore Joshua Allen",
+    "Smith Cody",
+    "PM Squared LLC",
+    "Six Thirty AI, LLC",
+    "Big Digital Energy, Inc."
+   ],
+   "id": "sec_form4:0000912282-26-001711:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-17",
+   "official_id": "0000912282-26-001711:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1218683/000091228226001711/0000912282-26-001711-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-21",
+   "sha256": "fdb8f0cf5e6463afc9cde1396878faf5eb43ae25effb6eec323a5d5a625d62bb",
+   "source": "sec_form4",
+   "tickers": [
+    "BGDE"
+   ],
+   "title": "Endeavor Blockchain, LLC et Kilgore Joshua Allen et Smith Cody et PM Squared LLC et Six Thirty AI, LLC (SEE REMARKS, actionnaire de 10 %) achète 49 100 actions de Big Digital Energy, Inc."
   },
   "sec_form4:0000941542-26-000004:P": {
    "amount_max": 149779.23,
@@ -10822,6 +11721,185 @@
     "ELUT"
    ],
    "title": "RAKIN KEVIN et HighCape Partners GP II, LLC et HighCape Partners GP II, L.P. et HighCape Partners QP II, L.P. (actionnaire de 10 %, administrateur) achète 300 000 actions de ELUTIA INC."
+  },
+  "sec_form4:0001104659-26-139612:P": {
+   "amount_max": 29247.0,
+   "amount_min": 29247.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-22T03:22:14+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 15000.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0000785557",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 1.9498,
+    "proprietaires_cik": [
+     "899083",
+     "1251565",
+     "1030806",
+     "1289453",
+     "1056835",
+     "1251567",
+     "1017043",
+     "1251568"
+    ],
+    "roles": [
+     "actionnaire de 10 %"
+    ],
+    "symbole_declare": "DLHC",
+    "symboles_sec": [
+     "DLHC"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 6000.0,
+      "apres": 1036495.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-17",
+      "hors_bourse": null,
+      "prix": 1.9498,
+      "titre_valeur": "Common Stock, par value $0.001 per share (\"Common Stock\")"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 9000.0,
+      "apres": 2664926.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-17",
+      "hors_bourse": null,
+      "prix": 1.9498,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "WYNNEFIELD PARTNERS SMALL CAP VALUE LP",
+    "WYNNEFIELD PARTNERS SMALL CAP VALUE LP I",
+    "WYNNEFIELD SMALL CAP VALUE OFFSHORE FUND LTD",
+    "Wynnefield Capital, Inc. Profit Sharing Plan",
+    "WYNNEFIELD CAPITAL MANAGEMENT LLC",
+    "WYNNEFIELD CAPITAL INC",
+    "OBUS NELSON",
+    "LANDES JOSHUA",
+    "DLH Holdings Corp."
+   ],
+   "id": "sec_form4:0001104659-26-139612:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-17",
+   "official_id": "0001104659-26-139612:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/785557/000110465926139612/0001104659-26-139612-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-21",
+   "sha256": "389845d9aa2c72ceebe36761e9e7b7c21131cdb350bfa6ab47695caa99047a24",
+   "source": "sec_form4",
+   "tickers": [
+    "DLHC"
+   ],
+   "title": "WYNNEFIELD PARTNERS SMALL CAP VALUE LP et WYNNEFIELD PARTNERS SMALL CAP VALUE LP I et WYNNEFIELD SMALL CAP VALUE OFFSHORE FUND LTD et Wynnefield Capital, Inc. Profit Sharing Plan et WYNNEFIELD CAPITAL MANAGEMENT LLC et WYNNEFIELD CAPITAL INC et OBUS NELSON et LANDES JOSHUA (actionnaire de 10 %) achète 15 000 actions de DLH Holdings Corp."
+  },
+  "sec_form4:0001104659-26-139650:P": {
+   "amount_max": 50455300.0,
+   "amount_min": 50455300.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-22T03:23:21+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 4036424.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001564180",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 12.5,
+    "proprietaires_cik": [
+     "1681573"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "KNOP",
+    "symboles_sec": [
+     "KNOP"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 4036424.0,
+      "apres": 16486749.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-21",
+      "hors_bourse": null,
+      "prix": 12.5,
+      "titre_valeur": "Common Units"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Seglem Trygve",
+    "KNOT Offshore Partners LP"
+   ],
+   "id": "sec_form4:0001104659-26-139650:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-21",
+   "official_id": "0001104659-26-139650:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139650/0001104659-26-139650-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-21",
+   "sha256": "7ba7659b03ccef5df44f4636d9d1f4810a220a0464ddccde320ec223bfe4a0fd",
+   "source": "sec_form4",
+   "tickers": [
+    "KNOP"
+   ],
+   "title": "Seglem Trygve (administrateur) achète 4 036 424 actions de KNOT Offshore Partners LP"
   },
   "sec_form4:0001193125-26-445315:P": {
    "amount_max": 63173.25,
@@ -14017,6 +15095,89 @@
    ],
    "title": "ROESCHLEIN BILL (Chief Financial Officer) achète 180 000 actions de TIGO ENERGY, INC."
   },
+  "sec_form4:0001213900-26-131509:P": {
+   "amount_max": 2500000.0,
+   "amount_min": 2500000.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-22T03:22:33+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 5000000.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001702780",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 0.5,
+    "proprietaires_cik": [
+     "1201333",
+     "1728825",
+     "2159232",
+     "2023628"
+    ],
+    "roles": [
+     "actionnaire de 10 %"
+    ],
+    "symbole_declare": "OPTU",
+    "symboles_sec": [
+     "OPTU"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 5000000.0,
+      "apres": 27044621.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-17",
+      "hors_bourse": null,
+      "prix": 0.5,
+      "titre_valeur": "Class A Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "SUBIN NEIL S",
+    "MILFAM LLC",
+    "MILFAM GP, LLC",
+    "Dark Mirage, LP",
+    "Optimum Communications, Inc."
+   ],
+   "id": "sec_form4:0001213900-26-131509:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-17",
+   "official_id": "0001213900-26-131509:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026131509/0001213900-26-131509-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-21",
+   "sha256": "0f97208efc56d5534f4181d744034d71e9bf4821a7846e478722920b6ba0f34d",
+   "source": "sec_form4",
+   "tickers": [
+    "OPTU"
+   ],
+   "title": "SUBIN NEIL S et MILFAM LLC et MILFAM GP, LLC et Dark Mirage, LP (actionnaire de 10 %) achète 5 000 000 actions de Optimum Communications, Inc."
+  },
   "sec_form4:0001223192-26-000008:P": {
    "amount_max": 31941.75,
    "amount_min": 31941.75,
@@ -17198,83 +18359,6 @@
    ],
    "title": "Pangalos Menelas N (administrateur) achète 20 949 actions de Absci Corp"
   },
-  "sec_form4:0001683168-26-009220:P": {
-   "amount_max": 45375.0,
-   "amount_min": 45375.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-12-03T13:17:06+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 12500.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0000843006",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 3.63,
-    "proprietaires_cik": [
-     "1282217"
-    ],
-    "roles": [
-     "Director, CEO"
-    ],
-    "symbole_declare": "ACCS",
-    "symboles_sec": [
-     "ACCS"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 12500.0,
-      "apres": 657167.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-11-30",
-      "hors_bourse": null,
-      "prix": 3.63,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "BALBIRNIE BRIAN R",
-    "ACCESS Newswire Inc."
-   ],
-   "id": "sec_form4:0001683168-26-009220:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-11-30",
-   "official_id": "0001683168-26-009220:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/843006/000168316826009220/0001683168-26-009220-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-12-02",
-   "sha256": "bd2d6757959efb4bd86f5fb5ae9a4666fd63474e31b7f8a0fb2b7411599fe810",
-   "source": "sec_form4",
-   "tickers": [
-    "ACCS"
-   ],
-   "title": "BALBIRNIE BRIAN R (Director, CEO) achète 12 500 actions de ACCESS Newswire Inc."
-  },
   "sec_form4:0001711202-26-000002:P": {
    "amount_max": 95250.0,
    "amount_min": 95250.0,
@@ -18893,7 +19977,7 @@
    "title": "Expro Ltd : nouveau programme de rachat d'actions, jusqu'à 100 M$"
   }
  },
- "genere_a": "2026-12-21T23:14:37+00:00",
+ "genere_a": "2026-12-22T03:22:10+00:00",
  "hausse": [
   {
    "bonus": {
@@ -19569,6 +20653,111 @@
   {
    "bonus": {
     "moins": 1.0,
+    "plus": 1.25
+   },
+   "contexte": [
+    {
+     "id": "sec_13dg:0001104659-26-139629",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    },
+    {
+     "id": "sec_13dg:0001085146-26-000970",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    },
+    {
+     "id": "sec_13dg:0001085146-26-000968",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    },
+    {
+     "id": "sec_13dg:0001085146-26-000962",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    },
+    {
+     "id": "sec_13dg:0001104659-26-130660",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    }
+   ],
+   "depot_recent": "2026-12-21",
+   "depuis": "2026-12-01T04:15:10+00:00",
+   "derniere_info": "2026-12-21",
+   "groupes": [
+    {
+     "famille": "activistes",
+     "infos": [
+      {
+       "age": 21,
+       "base": 5.0,
+       "compte": true,
+       "facteurs": [],
+       "id": "sec_13dg:0001085146-26-000958",
+       "points": 3.08,
+       "regle": "activiste_13d",
+       "temps": 0.616
+      }
+     ],
+     "points": 3.08,
+     "sens": 1
+    },
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [],
+       "id": "sec_form4:0001104659-26-139650:P",
+       "points": 2.0,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 31,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [],
+       "id": "sec_form4:0001104659-26-130671:P",
+       "points": 0.98,
+       "regle": "achat_dirigeant",
+       "temps": 0.489
+      },
+      {
+       "age": 47,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [],
+       "id": "sec_form4:0001104659-26-122691:P",
+       "points": 0.68,
+       "regle": "achat_dirigeant",
+       "temps": 0.338
+      }
+     ],
+     "points": 2.0,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "KNOT Offshore Partners LP",
+   "note10": 10.0,
+   "note10_sans_bonus": 9.2,
+   "note10_sans_taille": 10.0,
+   "plus": 6.35,
+   "recent": true,
+   "score": 6.35,
+   "symbole": "KNOP",
+   "taille": {
+    "raison": "compagnie étrangère ou sans rapports américains (10-K, 10-Q) : ses titres cotés aux États-Unis peuvent valoir plusieurs actions",
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "taille": null
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
     "plus": 1.0
    },
    "contexte": [
@@ -19935,101 +21124,6 @@
     "source_actions": "frames",
     "taille": "petite",
     "valeur_m": 218.2
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.25
-   },
-   "contexte": [
-    {
-     "id": "sec_13dg:0001085146-26-000968",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_13dg:0001085146-26-000962",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_13dg:0001104659-26-130660",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_13dg:0000919574-26-008224",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_13dg:0001104659-26-122690",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    }
-   ],
-   "depot_recent": "2026-11-30",
-   "depuis": "2026-12-01T04:15:10+00:00",
-   "derniere_info": "2026-11-30",
-   "groupes": [
-    {
-     "famille": "activistes",
-     "infos": [
-      {
-       "age": 21,
-       "base": 5.0,
-       "compte": true,
-       "facteurs": [],
-       "id": "sec_13dg:0001085146-26-000958",
-       "points": 3.08,
-       "regle": "activiste_13d",
-       "temps": 0.616
-      }
-     ],
-     "points": 3.08,
-     "sens": 1
-    },
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 31,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [],
-       "id": "sec_form4:0001104659-26-130671:P",
-       "points": 0.98,
-       "regle": "achat_dirigeant",
-       "temps": 0.489
-      },
-      {
-       "age": 47,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [],
-       "id": "sec_form4:0001104659-26-122691:P",
-       "points": 0.68,
-       "regle": "achat_dirigeant",
-       "temps": 0.338
-      }
-     ],
-     "points": 0.98,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "KNOT Offshore Partners LP",
-   "note10": 9.2,
-   "note10_sans_bonus": 8.4,
-   "note10_sans_taille": 9.2,
-   "plus": 5.07,
-   "recent": false,
-   "score": 5.07,
-   "symbole": "KNOP",
-   "taille": {
-    "raison": "compagnie étrangère ou sans rapports américains (10-K, 10-Q) : ses titres cotés aux États-Unis peuvent valoir plusieurs actions",
-    "seuils": {
-     "mois": "202610",
-     "p30": 1918.79,
-     "p70": 12224.06
-    },
-    "taille": null
    }
   },
   {

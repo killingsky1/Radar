@@ -6337,6 +6337,52 @@
    "symbole": "OLOX",
    "taille": "petite",
    "vue": "2026-12-21"
+  },
+  {
+   "entree": "2026-12-22T03:22:10+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "Ocean Power Technologies, Inc.",
+   "note10": 0.8,
+   "note10_sans_bonus": 0.8,
+   "note10_sans_taille": 0.8,
+   "sens": "baisse",
+   "signaux": [
+    {
+     "facteurs": [],
+     "famille": "compagnie",
+     "regle": "etats_financiers",
+     "sens": -1
+    }
+   ],
+   "symbole": "OPTT",
+   "taille": "petite",
+   "vue": "2026-12-21"
+  },
+  {
+   "entree": "2026-12-22T03:22:10+00:00",
+   "grace_a_la_taille": true,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "Big Digital Energy, Inc.",
+   "note10": 7.5,
+   "note10_sans_bonus": 7.5,
+   "note10_sans_taille": 6.7,
+   "sens": "ecartee",
+   "signaux": [
+    {
+     "facteurs": [
+      "Petite compagnie"
+     ],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    }
+   ],
+   "symbole": "BGDE",
+   "taille": "petite",
+   "vue": "2026-12-21"
   }
  ]
 }
