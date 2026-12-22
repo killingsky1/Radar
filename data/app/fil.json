@@ -1,5 +1,50 @@
 [
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-22T17:57:07+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-gouvernement-consulte-la-population-canadienne-sur-les-mesures-fiscales-du-budget-de-2026.html",
+   "ministere": "Ministère des Finances Canada",
+   "mis_a_jour": "2026-12-22T16:40:00-05:00",
+   "resume": "Le gouvernement consulte la population canadienne sur les mesures fiscales du Budget de 2026",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Ministère des Finances Canada"
+  ],
+  "id": "nouvelles_eco_ca:ministere-finances/nouvelles/2026/12/le-gouvernement-consulte-la-population-canadienne-sur-les-mesures-fiscales-du-budget-de-2026.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-22",
+  "official_id": "ministere-finances/nouvelles/2026/12/le-gouvernement-consulte-la-population-canadienne-sur-les-mesures-fiscales-du-budget-de-2026.html",
+  "official_url": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-gouvernement-consulte-la-population-canadienne-sur-les-mesures-fiscales-du-budget-de-2026.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-22",
+  "sha256": "31ffb7cb892f0bacd5ca24996d22bd633b77a1b5b33dd4ea7382adb4142384dd",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Le gouvernement consulte la population canadienne sur les mesures fiscales du Budget de 2026"
+ },
+ {
   "amount_max": 106353917.32,
   "amount_min": 106353917.32,
   "badge": "officiel",
@@ -1968,6 +2013,1556 @@
   "source": "usaspending",
   "tickers": [],
   "title": "Contrat fédéral américain de 581,2 M$ : NITRADYN, LLC (Défense)"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "UNITEDHEALTH GROUP INC",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "UnitedHealth Group Incorporated Common Stock (UNH) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Jared Moskowitz",
+   "UNITEDHEALTH GROUP INC"
+  ],
+  "id": "chambre_ptr:20037985:UNH:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:UNH:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "UNH"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) vend UNH"
+ },
+ {
+  "amount_max": 60000.0,
+  "amount_min": 4004.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "TRAVELERS COMPANIES, INC.",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "The Travelers Companies, Inc. Common Stock (TRV) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-27",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "The Travelers Companies, Inc. Common Stock (TRV) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-25",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "The Travelers Companies, Inc. Common Stock (TRV) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "The Travelers Companies, Inc. Common Stock (TRV) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "TRAVELERS COMPANIES, INC."
+  ],
+  "id": "chambre_ptr:20037985:TRV:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-20",
+  "official_id": "20037985:TRV:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "TRV"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète TRV (4 transactions) — enfant à charge, l'élu·e"
+ },
+ {
+  "amount_max": 45000.0,
+  "amount_min": 3003.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Space Exploration Technologies Corp. - Class A Common Stock (SPCX) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-25",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Space Exploration Technologies Corp. - Class A Common Stock (SPCX) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-25",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Space Exploration Technologies Corp. - Class A Common Stock (SPCX) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-27",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "SPACE EXPLORATION TECHNOLOGIES CORP"
+  ],
+  "id": "chambre_ptr:20037985:SPCX:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-25",
+  "official_id": "20037985:SPCX:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "SPCX"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète SPCX (3 transactions) — enfant à charge, l'élu·e"
+ },
+ {
+  "amount_max": 45000.0,
+  "amount_min": 3003.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "SEI INVESTMENTS CO",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "SEI Investments Company - Common Stock (SEIC) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-27",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "SEI Investments Company - Common Stock (SEIC) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "SEI Investments Company - Common Stock (SEIC) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-25",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "SEI INVESTMENTS CO"
+  ],
+  "id": "chambre_ptr:20037985:SEIC:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-20",
+  "official_id": "20037985:SEIC:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "SEIC"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète SEIC (3 transactions) — enfant à charge, l'élu·e"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "Palo Alto Networks Inc",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Palo Alto Networks, Inc. (PANW) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-27",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Palo Alto Networks, Inc. (PANW) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-27",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "Palo Alto Networks Inc"
+  ],
+  "id": "chambre_ptr:20037985:PANW:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-27",
+  "official_id": "20037985:PANW:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "PANW"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète PANW (2 transactions) — enfant à charge"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "Monster Beverage Corp",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Monster Beverage Corporation - Common Stock (MNST) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "Monster Beverage Corp"
+  ],
+  "id": "chambre_ptr:20037985:MNST:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:MNST:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "MNST"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète MNST"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "Lumen Technologies, Inc.",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Lumen Technologies, Inc. - Common Stock (LUMN) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Jared Moskowitz",
+   "Lumen Technologies, Inc."
+  ],
+  "id": "chambre_ptr:20037985:LUMN:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:LUMN:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "LUMN"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) vend LUMN"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "COCA COLA CO",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Coca-Cola Company (KO) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Coca-Cola Company (KO) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-27",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "COCA COLA CO"
+  ],
+  "id": "chambre_ptr:20037985:KO:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-20",
+  "official_id": "20037985:KO:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "KO"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète KO (2 transactions) — enfant à charge"
+ },
+ {
+  "amount_max": 45000.0,
+  "amount_min": 3003.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "Honeywell Aerospace Inc.",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Honeywell Aerospace Inc. - Common Stock (HONA) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "Honeywell Aerospace Inc. - Common Stock (HONA) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "DC",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "Honeywell Aerospace Inc. - Common Stock (HONA) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "DC",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Jared Moskowitz",
+   "Honeywell Aerospace Inc."
+  ],
+  "id": "chambre_ptr:20037985:HONA:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:HONA:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "HONA"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) vend HONA (3 transactions) — enfant à charge, l'élu·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "HCA Healthcare, Inc.",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "HCA Healthcare, Inc. Common Stock (HCA) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "HCA Healthcare, Inc."
+  ],
+  "id": "chambre_ptr:20037985:HCA:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:HCA:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "HCA"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète HCA"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "Alphabet Inc.",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Alphabet Inc. - Class C Capital Stock (GOOG) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "Alphabet Inc."
+  ],
+  "id": "chambre_ptr:20037985:GOOG:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:GOOG:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "GOOG"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète GOOG"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "CINTAS CORP",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Cintas Corporation - Common Stock (CTAS) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-25",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "CINTAS CORP"
+  ],
+  "id": "chambre_ptr:20037985:CTAS:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-25",
+  "official_id": "20037985:CTAS:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "CTAS"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète CTAS"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "Salesforce, Inc.",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Salesforce, Inc. Common Stock (CRM) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Jared Moskowitz",
+   "Salesforce, Inc."
+  ],
+  "id": "chambre_ptr:20037985:CRM:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:CRM:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "CRM"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) vend CRM"
+ },
+ {
+  "amount_max": 45000.0,
+  "amount_min": 3003.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "CASEYS GENERAL STORES INC",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Caseys General Stores, Inc. - Common Stock (CASY) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Caseys General Stores, Inc. - Common Stock (CASY) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-25",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Caseys General Stores, Inc. - Common Stock (CASY) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-27",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "CASEYS GENERAL STORES INC"
+  ],
+  "id": "chambre_ptr:20037985:CASY:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-20",
+  "official_id": "20037985:CASY:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "CASY"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète CASY (3 transactions) — enfant à charge, l'élu·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "BERKSHIRE HATHAWAY INC",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Berkshire Hathaway Inc. New Common Stock (BRK.B) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "BERKSHIRE HATHAWAY INC"
+  ],
+  "id": "chambre_ptr:20037985:BRK-B:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:BRK-B:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "BRK-B"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète BRK-B"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "AMERICAN EXPRESS CO",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "American Express Company Common Stock (AXP) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "AMERICAN EXPRESS CO"
+  ],
+  "id": "chambre_ptr:20037985:AXP:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:AXP:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AXP"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète AXP"
+ },
+ {
+  "amount_max": 50000.0,
+  "amount_min": 15001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "Broadcom Inc.",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Broadcom Inc. - Common Stock (AVGO) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$15,001 - $50,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Jared Moskowitz",
+   "Broadcom Inc."
+  ],
+  "id": "chambre_ptr:20037985:AVGO:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:AVGO:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AVGO"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) vend AVGO"
+ },
+ {
+  "amount_max": 45000.0,
+  "amount_min": 3003.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "Anthropic, PBC",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Anthropic, PBC - Class A Common Stock (ANT) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-27",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Anthropic, PBC - Class A Common Stock (ANT) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-27",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Anthropic, PBC - Class A Common Stock (ANT) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-25",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Jared Moskowitz",
+   "Anthropic, PBC"
+  ],
+  "id": "chambre_ptr:20037985:ANT:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-11-25",
+  "official_id": "20037985:ANT:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "ANT"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) achète ANT (3 transactions) — enfant à charge, l'élu·e"
+ },
+ {
+  "amount_max": 265000.0,
+  "amount_min": 101002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "AMAZON COM INC",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$100,001 - $250,000",
+     "partielle": true,
+     "proprietaire": "",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Jared Moskowitz",
+   "AMAZON COM INC"
+  ],
+  "id": "chambre_ptr:20037985:AMZN:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:AMZN:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AMZN"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) vend AMZN (2 transactions)"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:57:04+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "FL23",
+   "elu": "Jared Moskowitz",
+   "lecture_complete": true,
+   "nom_sec": "APPLIED MATERIALS INC /DE",
+   "rapport": "20037985",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Applied Materials, Inc. - Common Stock (AMAT) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "S"
+    },
+    {
+     "actif": "Applied Materials, Inc. - Common Stock (AMAT) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-20",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "DC",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Jared Moskowitz",
+   "APPLIED MATERIALS INC /DE"
+  ],
+  "id": "chambre_ptr:20037985:AMAT:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-11-06",
+  "official_id": "20037985:AMAT:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-21",
+  "sha256": "30ba3589be0754a26b1388aedb32183abf1fae2cc043f663340faa860ff346c0",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AMAT"
+  ],
+  "title": "Jared Moskowitz (Chambre, FL23) vend AMAT (2 transactions) — enfant à charge, l'élu·e"
  },
  {
   "amount_max": null,
@@ -24652,6 +26247,54 @@
   "title": "Contrat fédéral américain de 364,9 M$ : CONSIGLI CONSTRUCTION CO., INC. (Défense)"
  },
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:56:55+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "campagne": null,
+   "composant": "ELECTRICAL SYSTEM",
+   "consequence": "An instrument panel that fails to display critical safety information such as vehicle speed or fuel level can increase the risk of a crash.",
+   "constructeur": "BMW of North America, LLC",
+   "defaut": "BMW of North America, LLC (BMW) is recalling certain 2020-2024 MINI Hardtop 2 Door (Cooper SE), 2021-2024 MINI Hardtop 2 Door (Cooper, Cooper S, JCW), 2021-2023 MINI Countryman (Cooper SE ALL4), 2021-2024 MINI Countryman (Cooper, Cooper ALL4, Cooper S, Cooper S ALL4, JCW ALL4), 2021-2024 MINI Clubman (Cooper S, Cooper S ALL4, JCW ALL4), 2021-2024 MINI Convertible (Cooper, Cooper S, JCW), and 2021-2024 MINI Hardtop 4 Door (Cooper, Cooper S) vehicles. The instrument panel may fail to display criti",
+   "numero": "26V821000",
+   "sorte": "Vehicle",
+   "sujet": "Instrument Panel Display Failure",
+   "unites": 106405
+  },
+  "direction": -1,
+  "entities": [
+   "BMW of North America, LLC"
+  ],
+  "id": "nhtsa:26V821000",
+  "kind": "rappel",
+  "notes": [],
+  "occurred_on": "2026-12-16",
+  "official_id": "26V821000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V821000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-12-16",
+  "sha256": "d8cbb18ebf10ec03ab0b842796b532f77c9360f94296b30b58ae456f91c945dc",
+  "source": "nhtsa",
+  "tickers": [],
+  "title": "Rappel de BMW of North America, LLC : 106 405 véhicules — « Instrument Panel Display Failure »"
+ },
+ {
   "amount_max": 15000.0,
   "amount_min": 1001.0,
   "badge": "officiel",
@@ -41788,608 +43431,6 @@
   "title": "Maria Elvira Salazar (Chambre, FL27) achète MRVL"
  },
  {
-  "amount_max": 30000.0,
-  "amount_min": 2002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-09T16:55:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "FL27",
-   "elu": "Maria Elvira Salazar",
-   "lecture_complete": true,
-   "nom_sec": "3M CO",
-   "rapport": "20037940",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "3M Company Common Stock (MMM) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-05",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "3M Company Common Stock (MMM) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-05",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Maria Elvira Salazar",
-   "3M CO"
-  ],
-  "id": "chambre_ptr:20037940:MMM:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-05",
-  "official_id": "20037940:MMM:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-08",
-  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MMM"
-  ],
-  "title": "Maria Elvira Salazar (Chambre, FL27) achète MMM (2 transactions)"
- },
- {
-  "amount_max": 30000.0,
-  "amount_min": 2002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-09T16:55:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "FL27",
-   "elu": "Maria Elvira Salazar",
-   "lecture_complete": true,
-   "nom_sec": "Meta Platforms, Inc.",
-   "rapport": "20037940",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Meta Platforms, Inc. - Class A Common Stock (META) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-05",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "Meta Platforms, Inc. - Class A Common Stock (META) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-30",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Maria Elvira Salazar",
-   "Meta Platforms, Inc."
-  ],
-  "id": "chambre_ptr:20037940:META:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-05",
-  "official_id": "20037940:META:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-08",
-  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
-  "source": "chambre_ptr",
-  "tickers": [
-   "META"
-  ],
-  "title": "Maria Elvira Salazar (Chambre, FL27) achète META (2 transactions)"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-09T16:55:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "FL27",
-   "elu": "Maria Elvira Salazar",
-   "lecture_complete": true,
-   "nom_sec": "W.W. GRAINGER, INC.",
-   "rapport": "20037940",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "W.W. Grainger, Inc. Common Stock (GWW) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-05",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Maria Elvira Salazar",
-   "W.W. GRAINGER, INC."
-  ],
-  "id": "chambre_ptr:20037940:GWW:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-05",
-  "official_id": "20037940:GWW:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-08",
-  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
-  "source": "chambre_ptr",
-  "tickers": [
-   "GWW"
-  ],
-  "title": "Maria Elvira Salazar (Chambre, FL27) achète GWW"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-09T16:55:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "FL27",
-   "elu": "Maria Elvira Salazar",
-   "lecture_complete": true,
-   "nom_sec": "CORNING INC /NY",
-   "rapport": "20037940",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Corning Incorporated Common Stock (GLW) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-30",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Maria Elvira Salazar",
-   "CORNING INC /NY"
-  ],
-  "id": "chambre_ptr:20037940:GLW:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-30",
-  "official_id": "20037940:GLW:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-08",
-  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
-  "source": "chambre_ptr",
-  "tickers": [
-   "GLW"
-  ],
-  "title": "Maria Elvira Salazar (Chambre, FL27) vend GLW"
- },
- {
-  "amount_max": 30000.0,
-  "amount_min": 2002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-09T16:55:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "FL27",
-   "elu": "Maria Elvira Salazar",
-   "lecture_complete": true,
-   "nom_sec": "GE HealthCare Technologies Inc.",
-   "rapport": "20037940",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "GE HealthCare Technologies Inc. - Common Stock (GEHC) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-05",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "GE HealthCare Technologies Inc. - Common Stock (GEHC) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-05",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Maria Elvira Salazar",
-   "GE HealthCare Technologies Inc."
-  ],
-  "id": "chambre_ptr:20037940:GEHC:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-05",
-  "official_id": "20037940:GEHC:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-08",
-  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
-  "source": "chambre_ptr",
-  "tickers": [
-   "GEHC"
-  ],
-  "title": "Maria Elvira Salazar (Chambre, FL27) achète GEHC (2 transactions)"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-09T16:55:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "FL27",
-   "elu": "Maria Elvira Salazar",
-   "lecture_complete": true,
-   "nom_sec": "Brookfield Renewable Partners L.P.",
-   "rapport": "20037940",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Brookfield Renewable Partners L.P. Limited Partnership Units (BEP) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-30",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Maria Elvira Salazar",
-   "Brookfield Renewable Partners L.P."
-  ],
-  "id": "chambre_ptr:20037940:BEP:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-30",
-  "official_id": "20037940:BEP:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-08",
-  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
-  "source": "chambre_ptr",
-  "tickers": [
-   "BEP"
-  ],
-  "title": "Maria Elvira Salazar (Chambre, FL27) achète BEP"
- },
- {
-  "amount_max": 30000.0,
-  "amount_min": 2002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-09T16:55:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "FL27",
-   "elu": "Maria Elvira Salazar",
-   "lecture_complete": true,
-   "nom_sec": "AMAZON COM INC",
-   "rapport": "20037940",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-05",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-05",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Maria Elvira Salazar",
-   "AMAZON COM INC"
-  ],
-  "id": "chambre_ptr:20037940:AMZN:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-05",
-  "official_id": "20037940:AMZN:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-08",
-  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
-  "source": "chambre_ptr",
-  "tickers": [
-   "AMZN"
-  ],
-  "title": "Maria Elvira Salazar (Chambre, FL27) achète AMZN (2 transactions)"
- },
- {
-  "amount_max": 30000.0,
-  "amount_min": 2002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-09T16:55:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "FL27",
-   "elu": "Maria Elvira Salazar",
-   "lecture_complete": true,
-   "nom_sec": "Apple Inc.",
-   "rapport": "20037940",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Apple Inc. - Common Stock (AAPL) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-05",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "Apple Inc. - Common Stock (AAPL) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-05",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Maria Elvira Salazar",
-   "Apple Inc."
-  ],
-  "id": "chambre_ptr:20037940:AAPL:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-05",
-  "official_id": "20037940:AAPL:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-08",
-  "sha256": "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1",
-  "source": "chambre_ptr",
-  "tickers": [
-   "AAPL"
-  ],
-  "title": "Maria Elvira Salazar (Chambre, FL27) achète AAPL (2 transactions)"
- },
- {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -43053,282 +44094,6 @@
   "title": "Contrat fédéral américain de 1,12 G$ : MCKESSON CORPORATION (Anciens combattants)"
  },
  {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-08T22:19:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WV01",
-   "elu": "Carol Devine Miller",
-   "lecture_complete": true,
-   "nom_sec": "S&P Global Inc.",
-   "rapport": "20037987",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "S&P Global Inc. Common Stock (SPGI) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-02",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Carol Devine Miller",
-   "S&P Global Inc."
-  ],
-  "id": "chambre_ptr:20037987:SPGI:P",
-  "kind": "achat_elu",
-  "notes": [],
-  "occurred_on": "2026-11-02",
-  "official_id": "20037987:SPGI:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-07",
-  "sha256": "943d90e1a1e9e3cb4838cdec663fa5f4e0cf2c2b47bb6ad146c21f1148ef29bc",
-  "source": "chambre_ptr",
-  "tickers": [
-   "SPGI"
-  ],
-  "title": "Carol Devine Miller (Chambre, WV01) achète SPGI — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-08T22:19:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WV01",
-   "elu": "Carol Devine Miller",
-   "lecture_complete": true,
-   "nom_sec": "EOG RESOURCES INC",
-   "rapport": "20037987",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "EOG Resources, Inc. Common Stock (EOG) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-02",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Carol Devine Miller",
-   "EOG RESOURCES INC"
-  ],
-  "id": "chambre_ptr:20037987:EOG:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-02",
-  "official_id": "20037987:EOG:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-07",
-  "sha256": "943d90e1a1e9e3cb4838cdec663fa5f4e0cf2c2b47bb6ad146c21f1148ef29bc",
-  "source": "chambre_ptr",
-  "tickers": [
-   "EOG"
-  ],
-  "title": "Carol Devine Miller (Chambre, WV01) vend EOG — conjoint·e"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-08T22:19:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "WV01",
-   "elu": "Carol Devine Miller",
-   "lecture_complete": true,
-   "nom_sec": "CHEVRON CORP",
-   "rapport": "20037987",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Chevron Corporation Common Stock (CVX) [ST]",
-     "avis": "2026-12-01",
-     "date": "2026-11-02",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Carol Devine Miller",
-   "CHEVRON CORP"
-  ],
-  "id": "chambre_ptr:20037987:CVX:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-02",
-  "official_id": "20037987:CVX:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-07",
-  "sha256": "943d90e1a1e9e3cb4838cdec663fa5f4e0cf2c2b47bb6ad146c21f1148ef29bc",
-  "source": "chambre_ptr",
-  "tickers": [
-   "CVX"
-  ],
-  "title": "Carol Devine Miller (Chambre, WV01) vend CVX — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-08T22:19:28+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "NY10",
-   "elu": "Daniel Goldman",
-   "lecture_complete": true,
-   "nom_sec": "Taboola.com Ltd.",
-   "rapport": "20037942",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Taboola.com Ltd. - Ordinary Shares (TBLA) [ST]",
-     "avis": "2026-12-02",
-     "date": "2026-11-16",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Daniel Goldman",
-   "Taboola.com Ltd."
-  ],
-  "id": "chambre_ptr:20037942:TBLA:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-11-16",
-  "official_id": "20037942:TBLA:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-07",
-  "sha256": "7958e91dc0063e359ab9f67775bda071f9f37deb673e4d66d6ba8b0a9781625b",
-  "source": "chambre_ptr",
-  "tickers": [
-   "TBLA"
-  ],
-  "title": "Daniel Goldman (Chambre, NY10) vend TBLA"
- },
- {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -43534,681 +44299,6 @@
   "source": "sanctions_us",
   "tickers": [],
   "title": "Sanctions américaines (OFAC) : Designations Updates; Designations Removals"
- },
- {
-  "amount_max": 250000.0,
-  "amount_min": 100001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "declarant_concorde": true,
-   "document_pdf": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "poste_publie_sans_201": true,
-   "sans_formulaire_201": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true,
-   "type_reconnu": true
-  },
-  "collected_at": "2026-12-05T12:08:33+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Council of Economic Advisers",
-   "ajoute_le": "2026-12-05",
-   "declarant_concorde": true,
-   "lecture_complete": true,
-   "niveau": "Level II",
-   "nom": "Phelan, Christopher",
-   "nom_sec": "ExxonMobil Holdings Corp",
-   "pdf_valide": true,
-   "rapport": "D869D7D6B10C88DB85258EC400333DAD",
-   "signe_le": "2026-10-22",
-   "taille": 5420,
-   "titre": "Member & Chairman",
-   "transactions": [
-    {
-     "avis": "No",
-     "date": "2026-10-07",
-     "description": "Exxon Mobil Corp. (XOM)",
-     "montant": "$100,001 - $250,000",
-     "n": "2",
-     "note": null,
-     "symbole": "XOM",
-     "type": "Sale"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Christopher Phelan",
-   "ExxonMobil Holdings Corp"
-  ],
-  "id": "oge_278t:D869D7D6B10C88DB85258EC400333DAD:XOM:S",
-  "kind": "vente_cabinet",
-  "notes": [],
-  "occurred_on": "2026-10-07",
-  "official_id": "D869D7D6B10C88DB85258EC400333DAD:XOM:S",
-  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
-  "parser_version": "oge-3",
-  "published_on": "2026-12-05",
-  "sha256": "c8313d631f4fe94f67cfe4f0f8794f24f9ffdc7af508e1f729785b5a2810fef2",
-  "source": "oge_278t",
-  "tickers": [
-   "XOM"
-  ],
-  "title": "Christopher Phelan (Member & Chairman, Council of Economic Advisers, niveau II) vend XOM"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "declarant_concorde": true,
-   "document_pdf": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "poste_publie_sans_201": true,
-   "sans_formulaire_201": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true,
-   "type_reconnu": true
-  },
-  "collected_at": "2026-12-05T12:08:33+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Council of Economic Advisers",
-   "ajoute_le": "2026-12-05",
-   "declarant_concorde": true,
-   "lecture_complete": true,
-   "niveau": "Level II",
-   "nom": "Phelan, Christopher",
-   "nom_sec": "ENTERPRISE PRODUCTS PARTNERS L.P.",
-   "pdf_valide": true,
-   "rapport": "D869D7D6B10C88DB85258EC400333DAD",
-   "signe_le": "2026-10-22",
-   "taille": 5420,
-   "titre": "Member & Chairman",
-   "transactions": [
-    {
-     "avis": "No",
-     "date": "2026-10-07",
-     "description": "Enterprise Products Partners L.P. Common Stock (EPD)",
-     "montant": "$15,001 - $50,000",
-     "n": "3",
-     "note": null,
-     "symbole": "EPD",
-     "type": "Sale"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Christopher Phelan",
-   "ENTERPRISE PRODUCTS PARTNERS L.P."
-  ],
-  "id": "oge_278t:D869D7D6B10C88DB85258EC400333DAD:EPD:S",
-  "kind": "vente_cabinet",
-  "notes": [],
-  "occurred_on": "2026-10-07",
-  "official_id": "D869D7D6B10C88DB85258EC400333DAD:EPD:S",
-  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
-  "parser_version": "oge-3",
-  "published_on": "2026-12-05",
-  "sha256": "c8313d631f4fe94f67cfe4f0f8794f24f9ffdc7af508e1f729785b5a2810fef2",
-  "source": "oge_278t",
-  "tickers": [
-   "EPD"
-  ],
-  "title": "Christopher Phelan (Member & Chairman, Council of Economic Advisers, niveau II) vend EPD"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "declarant_concorde": true,
-   "document_pdf": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "poste_publie_sans_201": true,
-   "sans_formulaire_201": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true,
-   "type_reconnu": true
-  },
-  "collected_at": "2026-12-05T12:08:33+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Council of Economic Advisers",
-   "ajoute_le": "2026-12-05",
-   "declarant_concorde": true,
-   "lecture_complete": true,
-   "niveau": "Level II",
-   "nom": "Phelan, Christopher",
-   "nom_sec": "Apple Inc.",
-   "pdf_valide": true,
-   "rapport": "D869D7D6B10C88DB85258EC400333DAD",
-   "signe_le": "2026-10-22",
-   "taille": 5420,
-   "titre": "Member & Chairman",
-   "transactions": [
-    {
-     "avis": "No",
-     "date": "2026-10-07",
-     "description": "Apple, Inc. (AAPL)",
-     "montant": "$15,001 - $50,000",
-     "n": "1",
-     "note": null,
-     "symbole": "AAPL",
-     "type": "Sale"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Christopher Phelan",
-   "Apple Inc."
-  ],
-  "id": "oge_278t:D869D7D6B10C88DB85258EC400333DAD:AAPL:S",
-  "kind": "vente_cabinet",
-  "notes": [],
-  "occurred_on": "2026-10-07",
-  "official_id": "D869D7D6B10C88DB85258EC400333DAD:AAPL:S",
-  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
-  "parser_version": "oge-3",
-  "published_on": "2026-12-05",
-  "sha256": "c8313d631f4fe94f67cfe4f0f8794f24f9ffdc7af508e1f729785b5a2810fef2",
-  "source": "oge_278t",
-  "tickers": [
-   "AAPL"
-  ],
-  "title": "Christopher Phelan (Member & Chairman, Council of Economic Advisers, niveau II) vend AAPL"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "declarant_concorde": true,
-   "document_pdf": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montants_officiels": true,
-   "poste_publie_sans_201": true,
-   "sans_formulaire_201": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "type_reconnu": true
-  },
-  "collected_at": "2026-12-05T12:08:33+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Council of Economic Advisers",
-   "ajoute_le": "2026-12-05",
-   "declarant_concorde": true,
-   "lecture_complete": true,
-   "modifie_le": null,
-   "niveau": "Level II",
-   "nom": "Phelan, Christopher",
-   "pdf_valide": true,
-   "signe_le": "2026-10-22",
-   "taille": 5420,
-   "titre": "Member & Chairman",
-   "transactions": [
-    {
-     "avis": "No",
-     "date": "2026-10-07",
-     "description": "Apple, Inc. (AAPL)",
-     "montant": "$15,001 - $50,000",
-     "n": "1",
-     "note": null,
-     "symbole": "AAPL",
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-07",
-     "description": "Exxon Mobil Corp. (XOM)",
-     "montant": "$100,001 - $250,000",
-     "n": "2",
-     "note": null,
-     "symbole": "XOM",
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-07",
-     "description": "Enterprise Products Partners L.P. Common Stock (EPD)",
-     "montant": "$15,001 - $50,000",
-     "n": "3",
-     "note": null,
-     "symbole": "EPD",
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-09-28",
-     "description": "Vivmark Residential REIT",
-     "montant": "$15,001 - $50,000",
-     "n": "4",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    }
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Christopher Phelan",
-   "Council of Economic Advisers"
-  ],
-  "id": "oge_278t:D869D7D6B10C88DB85258EC400333DAD",
-  "kind": "rapport_278t",
-  "notes": [
-   "4 lignes lues : 3 reliées à une action cotée à la SEC ; les autres sont des fonds, des obligations, des placements privés ou un symbole introuvable à la SEC."
-  ],
-  "occurred_on": "2026-12-05",
-  "official_id": "D869D7D6B10C88DB85258EC400333DAD",
-  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
-  "parser_version": "oge-3",
-  "published_on": "2026-12-05",
-  "sha256": "c8313d631f4fe94f67cfe4f0f8794f24f9ffdc7af508e1f729785b5a2810fef2",
-  "source": "oge_278t",
-  "tickers": [],
-  "title": "Christopher Phelan (Member & Chairman, Council of Economic Advisers, niveau II) : rapport de transactions (278-T), 4 transactions"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "declarant_concorde": true,
-   "document_pdf": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montants_officiels": true,
-   "poste_publie_sans_201": true,
-   "sans_formulaire_201": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "type_reconnu": true
-  },
-  "collected_at": "2026-12-05T12:08:33+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Office of Science and Technology Policy",
-   "ajoute_le": "2026-12-05",
-   "declarant_concorde": true,
-   "lecture_complete": true,
-   "modifie_le": null,
-   "niveau": "Level II",
-   "nom": "Kratsios, Michael J",
-   "pdf_valide": true,
-   "signe_le": "2026-10-24",
-   "taille": 5397,
-   "titre": "Director",
-   "transactions": [
-    {
-     "avis": "No",
-     "date": "2026-10-01",
-     "description": "iShares National Muni Bond ETF (MUB)",
-     "montant": "$1,001 - $15,000",
-     "n": "1",
-     "note": null,
-     "symbole": null,
-     "type": "Purchase"
-    },
-    {
-     "avis": "No",
-     "date": "2026-09-30",
-     "description": "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
-     "montant": "$1,001 - $15,000",
-     "n": "2",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-09-30",
-     "description": "iShares National Muni Bond ETF (MUB)",
-     "montant": "$1,001 - $15,000",
-     "n": "3",
-     "note": null,
-     "symbole": null,
-     "type": "Purchase"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-06",
-     "description": "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
-     "montant": "$1,001 - $15,000",
-     "n": "4",
-     "note": null,
-     "symbole": null,
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-10-06",
-     "description": "iShares National Muni Bond ETF (MUB)",
-     "montant": "$1,001 - $15,000",
-     "n": "5",
-     "note": null,
-     "symbole": null,
-     "type": "Purchase"
-    }
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Michael J Kratsios",
-   "Office of Science and Technology Policy"
-  ],
-  "id": "oge_278t:D54EAB6900BFD8F185258EC400333084",
-  "kind": "rapport_278t",
-  "notes": [
-   "5 lignes lues : aucune action cotée à la SEC (des fonds, des obligations, des placements privés ou un symbole introuvable à la SEC : voir les lignes)."
-  ],
-  "occurred_on": "2026-12-05",
-  "official_id": "D54EAB6900BFD8F185258EC400333084",
-  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
-  "parser_version": "oge-3",
-  "published_on": "2026-12-05",
-  "sha256": "ae16219e0c6bdf62ffeddd6ac95739309495757676082cf1de98b8516680c517",
-  "source": "oge_278t",
-  "tickers": [],
-  "title": "Michael J Kratsios (Director, Office of Science and Technology Policy, niveau II) : rapport de transactions (278-T), 5 transactions"
- },
- {
-  "amount_max": 26000000.0,
-  "amount_min": 5500002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "declarant_concorde": true,
-   "document_pdf": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "poste_publie_sans_201": true,
-   "sans_formulaire_201": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true,
-   "type_reconnu": true
-  },
-  "collected_at": "2026-12-05T12:08:32+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Office of Personnel Management",
-   "ajoute_le": "2026-12-05",
-   "declarant_concorde": true,
-   "lecture_complete": true,
-   "niveau": "Level II",
-   "nom": "Kupor, Scott A",
-   "nom_sec": "Meta Platforms, Inc.",
-   "pdf_valide": true,
-   "rapport": "7B79B0EF77EDFCBC85258EC400333100",
-   "signe_le": "2026-10-23",
-   "taille": 5387,
-   "titre": "Director",
-   "transactions": [
-    {
-     "avis": "No",
-     "date": "2026-09-24",
-     "description": "Meta Platforms Inc. Class A Common Stock (META)",
-     "montant": "$500,001 - $1,000,000",
-     "n": "1",
-     "note": "Required divestiture from OGE for Descendant's",
-     "symbole": "META",
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-09-24",
-     "description": "Meta Platforms Inc. Class A Common Stock (META)",
-     "montant": "$5,000,001 - $25,000,000",
-     "n": "2",
-     "note": "Required divestiture per OGE",
-     "symbole": "META",
-     "type": "Sale"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Scott A Kupor",
-   "Meta Platforms, Inc."
-  ],
-  "id": "oge_278t:7B79B0EF77EDFCBC85258EC400333100:META:S",
-  "kind": "vente_cabinet",
-  "notes": [
-   "Note du déclarant (ligne 1) : « Required divestiture from OGE for Descendant's »",
-   "Note du déclarant (ligne 2) : « Required divestiture per OGE »"
-  ],
-  "occurred_on": "2026-09-24",
-  "official_id": "7B79B0EF77EDFCBC85258EC400333100:META:S",
-  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
-  "parser_version": "oge-3",
-  "published_on": "2026-12-05",
-  "sha256": "cead04672b2adba736581b804b2b27d14409c781cdf6c1fb3d7c5b6399856e67",
-  "source": "oge_278t",
-  "tickers": [
-   "META"
-  ],
-  "title": "Scott A Kupor (Director, Office of Personnel Management, niveau II) vend META (2 transactions)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "declarant_concorde": true,
-   "document_pdf": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montants_officiels": true,
-   "poste_publie_sans_201": true,
-   "sans_formulaire_201": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "type_reconnu": true
-  },
-  "collected_at": "2026-12-05T12:08:32+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Office of Personnel Management",
-   "ajoute_le": "2026-12-05",
-   "declarant_concorde": true,
-   "lecture_complete": true,
-   "modifie_le": null,
-   "niveau": "Level II",
-   "nom": "Kupor, Scott A",
-   "pdf_valide": true,
-   "signe_le": "2026-10-23",
-   "taille": 5387,
-   "titre": "Director",
-   "transactions": [
-    {
-     "avis": "No",
-     "date": "2026-09-24",
-     "description": "Meta Platforms Inc. Class A Common Stock (META)",
-     "montant": "$500,001 - $1,000,000",
-     "n": "1",
-     "note": "Required divestiture from OGE for Descendant's",
-     "symbole": "META",
-     "type": "Sale"
-    },
-    {
-     "avis": "No",
-     "date": "2026-09-24",
-     "description": "Meta Platforms Inc. Class A Common Stock (META)",
-     "montant": "$5,000,001 - $25,000,000",
-     "n": "2",
-     "note": "Required divestiture per OGE",
-     "symbole": "META",
-     "type": "Sale"
-    }
-   ]
-  },
-  "direction": 0,
-  "entities": [
-   "Scott A Kupor",
-   "Office of Personnel Management"
-  ],
-  "id": "oge_278t:7B79B0EF77EDFCBC85258EC400333100",
-  "kind": "rapport_278t",
-  "notes": [
-   "2 lignes lues : toutes reliées à une action cotée à la SEC."
-  ],
-  "occurred_on": "2026-12-05",
-  "official_id": "7B79B0EF77EDFCBC85258EC400333100",
-  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
-  "parser_version": "oge-3",
-  "published_on": "2026-12-05",
-  "sha256": "cead04672b2adba736581b804b2b27d14409c781cdf6c1fb3d7c5b6399856e67",
-  "source": "oge_278t",
-  "tickers": [],
-  "title": "Scott A Kupor (Director, Office of Personnel Management, niveau II) : rapport de transactions (278-T), 2 transactions"
- },
- {
-  "amount_max": 500000.0,
-  "amount_min": 250001.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "declarant_concorde": true,
-   "document_pdf": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "poste_publie_sans_201": true,
-   "sans_formulaire_201": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true,
-   "type_reconnu": true
-  },
-  "collected_at": "2026-12-05T12:08:32+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agence": "Office of Personnel Management",
-   "ajoute_le": "2026-12-05",
-   "declarant_concorde": true,
-   "lecture_complete": true,
-   "niveau": "Level II",
-   "nom": "Kupor, Scott A",
-   "nom_sec": "Okta, Inc.",
-   "pdf_valide": true,
-   "rapport": "5B635410EE6E3F5B85258EC400333105",
-   "signe_le": "2026-10-19",
-   "taille": 5165,
-   "titre": "Director",
-   "transactions": [
-    {
-     "avis": "No",
-     "date": "2026-10-16",
-     "description": "Okta, Inc. (OKTA)",
-     "montant": "$250,001 - $500,000",
-     "n": "1",
-     "note": "Exercise of covered call option",
-     "symbole": "OKTA",
-     "type": "Sale"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Scott A Kupor",
-   "Okta, Inc."
-  ],
-  "id": "oge_278t:5B635410EE6E3F5B85258EC400333105:OKTA:S",
-  "kind": "vente_cabinet",
-  "notes": [
-   "Note du déclarant (ligne 1) : « Exercise of covered call option »"
-  ],
-  "occurred_on": "2026-10-16",
-  "official_id": "5B635410EE6E3F5B85258EC400333105:OKTA:S",
-  "official_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf",
-  "parser_version": "oge-3",
-  "published_on": "2026-12-05",
-  "sha256": "e0a3cf2aea105d3a2f68725746dcb7ef58a408ce96fb5f46a2d80f0a7b2dfefc",
-  "source": "oge_278t",
-  "tickers": [
-   "OKTA"
-  ],
-  "title": "Scott A Kupor (Director, Office of Personnel Management, niveau II) vend OKTA"
  },
  {
   "amount_max": null,
@@ -49261,86 +49351,6 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_dans_l_ordre": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "industrie_scian": true,
-   "parties_lues": true,
-   "resultat_officiel_connu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-02T08:53:42+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "acquereur": "Birch Hill Equity Partners Management Inc",
-   "cibles": [
-    "Rogers Communications Inc",
-    "Rogers Communications Canada Inc"
-   ],
-   "code": "en cours",
-   "conclusion": "en cours",
-   "debut": "2026-11-27",
-   "details": [
-    [
-     "Acquéreur",
-     "Birch Hill Equity Partners Management Inc"
-    ],
-    [
-     "Visé(s)",
-     "Rogers Communications Inc, Rogers Communications Canada Inc"
-    ],
-    [
-     "Examen ouvert le",
-     "2026-11-27"
-    ],
-    [
-     "Résultat",
-     "en cours"
-    ],
-    [
-     "Industrie (SCIAN)",
-     "5171"
-    ]
-   ],
-   "page_modifiee_le": "2026-12-01",
-   "parties": "Birch Hill Equity Partners Management Inc / Rogers Communications Inc et Rogers Communications Canada Inc",
-   "resultat": "",
-   "scian": "5171"
-  },
-  "direction": 0,
-  "entities": [
-   "Birch Hill Equity Partners Management Inc",
-   "Rogers Communications Inc",
-   "Rogers Communications Canada Inc"
-  ],
-  "id": "concurrence_ca:2026-11-27:birch-hill-equity-partners-management-inc-rogers-communications-inc-et-rogers-co:ouvert",
-  "kind": "fusion_examen_ouvert",
-  "notes": [
-   "Date de publication : la date de mise à jour de la page officielle (le rapport est mis à jour chaque semaine)."
-  ],
-  "occurred_on": "2026-11-27",
-  "official_id": "2026-11-27:birch-hill-equity-partners-management-inc-rogers-communications-inc-et-rogers-co:ouvert",
-  "official_url": "https://bureau-concurrence.canada.ca/fr/fusions-acquisitions/rapport-examens-fusions-termines",
-  "parser_version": "concurrence-1",
-  "published_on": "2026-12-01",
-  "sha256": "92ab6ff2f3d05c37ed03b0a83b8db1ec88699f3f076a26dc0c59e3ba8181d875",
-  "source": "concurrence_ca",
-  "tickers": [
-   "RCI"
-  ],
-  "title": "Bureau de la concurrence : examen de fusion ouvert, Birch Hill Equity Partners Management Inc / Rogers Communications Inc et Rogers Communications Canada Inc"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
   "category": "gouvernement",
   "checks": {
    "champs_requis": true,
@@ -49923,6 +49933,61 @@
   "badge": "officiel",
   "category": "gouvernement",
   "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-22T17:56:55+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "anciennes_empreintes": [
+    "04eea8a9b41ddab1729ac029bd94e11cddb7378961d8ea451a47429c3f4e9507"
+   ],
+   "campagne": "26S86",
+   "composant": "ENGINE AND ENGINE COOLING",
+   "consequence": "Engine oil leaking onto hot engine surfaces can increase the risk of an engine underhood fire. Additionally, a broken connecting rod can cause a loss of drive power, increasing the risk of a crash.",
+   "constructeur": "Ford Motor Company",
+   "defaut": "Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces.",
+   "numero": "26V781000",
+   "sorte": "Vehicle",
+   "sujet": "Connecting Rod May Break and Cause Engine Failure",
+   "unites": 56384
+  },
+  "direction": -1,
+  "entities": [
+   "Ford Motor Company"
+  ],
+  "id": "nhtsa:26V781000",
+  "kind": "rappel",
+  "notes": [
+   "Document modifié à la source depuis la 1re lecture."
+  ],
+  "occurred_on": "2026-11-24",
+  "official_id": "26V781000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V781000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-11-24",
+  "sha256": "68aba63ef7b892113a9262e79966899531e035f6f9c77d7aa42e6ac3ce853307",
+  "source": "nhtsa",
+  "tickers": [
+   "F"
+  ],
+  "title": "Rappel de Ford Motor Company : 56 384 véhicules — « Connecting Rod May Break and Cause Engine Failure »"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
    "approbation_originale": true,
    "champs_requis": true,
    "dates_coherentes": true,
@@ -50092,56 +50157,6 @@
    "F"
   ],
   "title": "Rappel de Ford Motor Company : 15 356 véhicules — « Low Beam Headlight Failure/FMVSS 108 »"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_rappel": true,
-   "nombre_plausible": true,
-   "numero_de_rappel_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-05T12:08:04+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "campagne": "26S86",
-   "composant": "ENGINE AND ENGINE COOLING",
-   "consequence": "Engine oil leaking onto hot engine surfaces can increase the risk of an engine underhood fire. Additionally, a broken connecting rod can cause a loss of drive power, increasing the risk of a crash.",
-   "constructeur": "Ford Motor Company",
-   "defaut": "Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces.",
-   "numero": "26V781000",
-   "sorte": "Vehicle",
-   "sujet": "Connecting Rod May Break and Cause Engine Failure",
-   "unites": 56384
-  },
-  "direction": -1,
-  "entities": [
-   "Ford Motor Company"
-  ],
-  "id": "nhtsa:26V781000",
-  "kind": "rappel",
-  "notes": [],
-  "occurred_on": "2026-11-24",
-  "official_id": "26V781000",
-  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V781000",
-  "parser_version": "nhtsa-1",
-  "published_on": "2026-11-24",
-  "sha256": "04eea8a9b41ddab1729ac029bd94e11cddb7378961d8ea451a47429c3f4e9507",
-  "source": "nhtsa",
-  "tickers": [
-   "F"
-  ],
-  "title": "Rappel de Ford Motor Company : 56 384 véhicules — « Connecting Rod May Break and Cause Engine Failure »"
  },
  {
   "amount_max": null,
@@ -54584,57 +54599,6 @@
   "parser_version": "registre-4",
   "published_on": "2026-11-09",
   "sha256": "1bc21d2dc4d25613cfc760554c8bfe8a552b4f1d3d4f717e6e06f7f9ce468b15",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-11-09T21:24:41+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Foreign Assets Control Office"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-22862",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-11-10",
-   "sorte": "sanctions",
-   "sous_type": null,
-   "titre_officiel": "Sanctions Action",
-   "type": "Notice"
-  },
-  "direction": 0,
-  "entities": [
-   "Foreign Assets Control Office"
-  ],
-  "id": "registre_federal:2026-22862",
-  "kind": "sanctions",
-  "notes": [],
-  "occurred_on": "2026-11-09",
-  "official_id": "2026-22862",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-22862/sanctions-action",
-  "parser_version": "registre-4",
-  "published_on": "2026-11-09",
-  "sha256": "b7f5f43ee5974a3a4bdb9b9d449675336bdc4a73d16dfc9481be61e1e02e404a",
   "source": "registre_federal",
   "tickers": [],
   "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
