@@ -1,5 +1,1025 @@
 [
  {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "a_verifier",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": false,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-23T17:51:36+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "GA07",
+   "elu": "Lucia Kay Ms McBath",
+   "lecture_complete": true,
+   "nom_sec": "SBA COMMUNICATIONS CORP",
+   "rapport": "20035402",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "SBA Communications Corporation - Class A Common Stock (SBAC) [ST]",
+     "avis": "2023-02-28",
+     "date": "2028-02-23",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "SBA Communications Corporation - Class A Common Stock (SBAC) [ST]",
+     "avis": "2022-04-30",
+     "date": "2022-04-19",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Lucia Kay Ms McBath",
+   "SBA COMMUNICATIONS CORP"
+  ],
+  "id": "chambre_ptr:20035402:SBAC:P",
+  "kind": "achat_elu",
+  "notes": [
+   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
+  ],
+  "occurred_on": "2022-04-19",
+  "official_id": "20035402:SBAC:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-22",
+  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "SBAC"
+  ],
+  "title": "Lucia Kay Ms McBath (Chambre, GA07) achète SBAC (2 transactions) — conjoint·e, l'élu·e"
+ },
+ {
+  "amount_max": 105000.0,
+  "amount_min": 7007.0,
+  "badge": "a_verifier",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": false,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-23T17:51:36+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "GA07",
+   "elu": "Lucia Kay Ms McBath",
+   "lecture_complete": true,
+   "nom_sec": "PG&E Corp",
+   "rapport": "20035402",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Pacific Gas & Electric Co. Common Stock (PCG) [ST]",
+     "avis": "2025-02-21",
+     "date": "2025-02-28",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "Pacific Gas & Electric Co. Common Stock (PCG) [ST]",
+     "avis": "2025-03-31",
+     "date": "2025-03-04",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "Pacific Gas & Electric Co. Common Stock (PCG) [ST]",
+     "avis": "2025-03-31",
+     "date": "2025-03-14",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "Pacific Gas & Electric Co. Common Stock (PCG) [ST]",
+     "avis": "2025-07-31",
+     "date": "2025-07-03",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "Pacific Gas & Electric Co. Common Stock (PCG) [ST]",
+     "avis": "2025-08-31",
+     "date": "2025-08-07",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "Pacific Gas & Electric Co. Common Stock (PCG) [ST]",
+     "avis": "2026-11-30",
+     "date": "2026-11-12",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "Pacific Gas & Electric Co. Common Stock (PCG) [ST]",
+     "avis": "2026-06-30",
+     "date": "2026-06-09",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Lucia Kay Ms McBath",
+   "PG&E Corp"
+  ],
+  "id": "chambre_ptr:20035402:PCG:S",
+  "kind": "vente_elu",
+  "notes": [
+   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
+  ],
+  "occurred_on": "2025-02-28",
+  "official_id": "20035402:PCG:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-22",
+  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "PCG"
+  ],
+  "title": "Lucia Kay Ms McBath (Chambre, GA07) vend PCG (7 transactions) — conjoint·e"
+ },
+ {
+  "amount_max": 60000.0,
+  "amount_min": 4004.0,
+  "badge": "a_verifier",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": false,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-23T17:51:36+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "GA07",
+   "elu": "Lucia Kay Ms McBath",
+   "lecture_complete": true,
+   "nom_sec": "PG&E Corp",
+   "rapport": "20035402",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Pacific Gas & Electric Co. Common Stock (PCG) [ST]",
+     "avis": "2023-09-30",
+     "date": "2023-09-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Pacific Gas & Electric Co. Common Stock (PCG) [ST]",
+     "avis": "2023-06-30",
+     "date": "2023-06-30",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Pacific Gas & Electric Co. Common Stock (PCG) [ST]",
+     "avis": "2022-03-31",
+     "date": "2022-03-14",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Pacific Gas & Electric Co. Common Stock (PCG) [ST]",
+     "avis": "2025-01-31",
+     "date": "2025-01-09",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Lucia Kay Ms McBath",
+   "PG&E Corp"
+  ],
+  "id": "chambre_ptr:20035402:PCG:P",
+  "kind": "achat_elu",
+  "notes": [
+   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
+  ],
+  "occurred_on": "2022-03-14",
+  "official_id": "20035402:PCG:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-22",
+  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "PCG"
+  ],
+  "title": "Lucia Kay Ms McBath (Chambre, GA07) achète PCG (4 transactions) — conjoint·e, l'élu·e"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "a_verifier",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": false,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-23T17:51:36+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "GA07",
+   "elu": "Lucia Kay Ms McBath",
+   "lecture_complete": true,
+   "nom_sec": "MARSH & MCLENNAN COMPANIES, INC.",
+   "rapport": "20035402",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Marsh Common Stock (MRSH) [ST]",
+     "avis": "2026-05-31",
+     "date": "2026-05-14",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "Marsh Common Stock (MRSH) [ST]",
+     "avis": "2026-04-30",
+     "date": "2026-04-24",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Lucia Kay Ms McBath",
+   "MARSH & MCLENNAN COMPANIES, INC."
+  ],
+  "id": "chambre_ptr:20035402:MRSH:S",
+  "kind": "vente_elu",
+  "notes": [
+   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
+  ],
+  "occurred_on": "2026-04-24",
+  "official_id": "20035402:MRSH:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-22",
+  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "MRSH"
+  ],
+  "title": "Lucia Kay Ms McBath (Chambre, GA07) vend MRSH (2 transactions) — conjoint·e"
+ },
+ {
+  "amount_max": 240000.0,
+  "amount_min": 16016.0,
+  "badge": "a_verifier",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": false,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-23T17:51:36+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "GA07",
+   "elu": "Lucia Kay Ms McBath",
+   "lecture_complete": true,
+   "nom_sec": "GENERAL ELECTRIC CO",
+   "rapport": "20035402",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2025-06-30",
+     "date": "2025-06-04",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2025-06-30",
+     "date": "2025-06-23",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2025-05-31",
+     "date": "2025-05-07",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2025-05-31",
+     "date": "2025-05-21",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2026-01-31",
+     "date": "2026-01-26",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2025-07-31",
+     "date": "2025-07-14",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2025-07-31",
+     "date": "2025-07-25",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2025-08-31",
+     "date": "2025-08-07",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2025-08-31",
+     "date": "2025-08-19",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2025-02-28",
+     "date": "2025-02-06",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2025-02-28",
+     "date": "2025-02-21",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2025-11-30",
+     "date": "2025-11-12",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2024-10-31",
+     "date": "2024-10-07",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2024-04-30",
+     "date": "2024-04-29",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2026-03-31",
+     "date": "2026-03-31",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2026-07-31",
+     "date": "2026-07-07",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Lucia Kay Ms McBath",
+   "GENERAL ELECTRIC CO"
+  ],
+  "id": "chambre_ptr:20035402:GE:S",
+  "kind": "vente_elu",
+  "notes": [
+   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
+  ],
+  "occurred_on": "2024-04-29",
+  "official_id": "20035402:GE:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-22",
+  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "GE"
+  ],
+  "title": "Lucia Kay Ms McBath (Chambre, GA07) vend GE (16 transactions) — conjoint·e"
+ },
+ {
+  "amount_max": 45000.0,
+  "amount_min": 3003.0,
+  "badge": "a_verifier",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": false,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-23T17:51:36+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "GA07",
+   "elu": "Lucia Kay Ms McBath",
+   "lecture_complete": true,
+   "nom_sec": "GENERAL ELECTRIC CO",
+   "rapport": "20035402",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2023-09-30",
+     "date": "2023-09-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2022-03-31",
+     "date": "2022-03-14",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "GE Aerospace Common Stock (GE) [ST]",
+     "avis": "2023-02-28",
+     "date": "2023-02-23",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Lucia Kay Ms McBath",
+   "GENERAL ELECTRIC CO"
+  ],
+  "id": "chambre_ptr:20035402:GE:P",
+  "kind": "achat_elu",
+  "notes": [
+   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
+  ],
+  "occurred_on": "2022-03-14",
+  "official_id": "20035402:GE:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-22",
+  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "GE"
+  ],
+  "title": "Lucia Kay Ms McBath (Chambre, GA07) achète GE (3 transactions) — conjoint·e, l'élu·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "a_verifier",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": false,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-23T17:51:36+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "GA07",
+   "elu": "Lucia Kay Ms McBath",
+   "lecture_complete": true,
+   "nom_sec": "CRH PUBLIC LTD CO",
+   "rapport": "20035402",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "CRH PLC Ordinary Shares (CRH) [ST]",
+     "avis": "2026-05-31",
+     "date": "2026-05-14",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": true,
+     "proprietaire": "SP",
+     "type_officiel": "S (partial)"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Lucia Kay Ms McBath",
+   "CRH PUBLIC LTD CO"
+  ],
+  "id": "chambre_ptr:20035402:CRH:S",
+  "kind": "vente_elu",
+  "notes": [
+   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
+  ],
+  "occurred_on": "2026-05-14",
+  "official_id": "20035402:CRH:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-22",
+  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "CRH"
+  ],
+  "title": "Lucia Kay Ms McBath (Chambre, GA07) vend CRH — conjoint·e"
+ },
+ {
+  "amount_max": 45000.0,
+  "amount_min": 3003.0,
+  "badge": "a_verifier",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": false,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-23T17:51:36+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "GA07",
+   "elu": "Lucia Kay Ms McBath",
+   "lecture_complete": true,
+   "nom_sec": "CRH PUBLIC LTD CO",
+   "rapport": "20035402",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "CRH PLC Ordinary Shares (CRH) [ST]",
+     "avis": "2024-12-31",
+     "date": "2024-12-09",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "CRH PLC Ordinary Shares (CRH) [ST]",
+     "avis": "2024-11-30",
+     "date": "2024-11-13",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "CRH PLC Ordinary Shares (CRH) [ST]",
+     "avis": "2024-11-30",
+     "date": "2024-11-08",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Lucia Kay Ms McBath",
+   "CRH PUBLIC LTD CO"
+  ],
+  "id": "chambre_ptr:20035402:CRH:P",
+  "kind": "achat_elu",
+  "notes": [
+   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
+  ],
+  "occurred_on": "2024-11-08",
+  "official_id": "20035402:CRH:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-22",
+  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "CRH"
+  ],
+  "title": "Lucia Kay Ms McBath (Chambre, GA07) achète CRH (3 transactions) — conjoint·e, l'élu·e"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "a_verifier",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": false,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-23T17:51:36+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "GA07",
+   "elu": "Lucia Kay Ms McBath",
+   "lecture_complete": true,
+   "nom_sec": "ACUITY INC. (DE)",
+   "rapport": "20035402",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Acuity Inc. Common Stock (AYI) [ST]",
+     "avis": "2025-03-31",
+     "date": "2025-03-14",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Lucia Kay Ms McBath",
+   "ACUITY INC. (DE)"
+  ],
+  "id": "chambre_ptr:20035402:AYI:S",
+  "kind": "vente_elu",
+  "notes": [
+   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
+  ],
+  "occurred_on": "2025-03-14",
+  "official_id": "20035402:AYI:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-22",
+  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AYI"
+  ],
+  "title": "Lucia Kay Ms McBath (Chambre, GA07) vend AYI — conjoint·e"
+ },
+ {
+  "amount_max": 30000.0,
+  "amount_min": 2002.0,
+  "badge": "a_verifier",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": false,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-23T17:51:36+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "GA07",
+   "elu": "Lucia Kay Ms McBath",
+   "lecture_complete": true,
+   "nom_sec": "ACUITY INC. (DE)",
+   "rapport": "20035402",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Acuity Inc. Common Stock (AYI) [ST]",
+     "avis": "2023-02-28",
+     "date": "2023-02-23",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    },
+    {
+     "actif": "Acuity Inc. Common Stock (AYI) [ST]",
+     "avis": "2026-04-30",
+     "date": "2026-04-14",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "SP",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Lucia Kay Ms McBath",
+   "ACUITY INC. (DE)"
+  ],
+  "id": "chambre_ptr:20035402:AYI:P",
+  "kind": "achat_elu",
+  "notes": [
+   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
+  ],
+  "occurred_on": "2023-02-23",
+  "official_id": "20035402:AYI:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-22",
+  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
+  "source": "chambre_ptr",
+  "tickers": [
+   "AYI"
+  ],
+  "title": "Lucia Kay Ms McBath (Chambre, GA07) achète AYI (2 transactions) — conjoint·e"
+ },
+ {
   "amount_max": 112680000.0,
   "amount_min": 112680000.0,
   "badge": "a_verifier",
@@ -7682,705 +8702,5 @@
    "NVDA"
   ],
   "title": "Pete Sessions (Chambre, TX17) vend NVDA — conjoint·e"
- },
- {
-  "amount_max": 500000.0,
-  "amount_min": 250001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "MICROSOFT CORP",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Microsoft Corporation - Common Stock (MSFT) [ST]",
-     "avis": "2026-10-05",
-     "date": "2026-10-02",
-     "description": null,
-     "montant": "$250,001 - $500,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "MICROSOFT CORP"
-  ],
-  "id": "chambre_ptr:20035563:MSFT:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-02",
-  "official_id": "20035563:MSFT:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MSFT"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend MSFT — conjoint·e"
- },
- {
-  "amount_max": 65000.0,
-  "amount_min": 16002.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "MCDONALDS CORP",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "McDonald's Corporation Common Stock (MCD) [ST]",
-     "avis": "2026-10-05",
-     "date": "2026-10-02",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    },
-    {
-     "actif": "McDonald's Corporation Common Stock (MCD) [ST]",
-     "avis": "2026-10-27",
-     "date": "2026-10-27",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "MCDONALDS CORP"
-  ],
-  "id": "chambre_ptr:20035563:MCD:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-02",
-  "official_id": "20035563:MCD:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MCD"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend MCD (2 transactions) — conjoint·e"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "Mastercard Inc",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Mastercard Incorporated Common Stock (MA) [ST]",
-     "avis": "2026-10-05",
-     "date": "2026-10-02",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "Mastercard Inc"
-  ],
-  "id": "chambre_ptr:20035563:MA:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-02",
-  "official_id": "20035563:MA:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "MA"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend MA — conjoint·e"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "LOWES COMPANIES INC",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Lowe's Companies, Inc. Common Stock (LOW) [ST]",
-     "avis": "2026-10-22",
-     "date": "2026-10-22",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "LOWES COMPANIES INC"
-  ],
-  "id": "chambre_ptr:20035563:LOW:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-22",
-  "official_id": "20035563:LOW:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "LOW"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend LOW"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "INTERNATIONAL BUSINESS MACHINES CORP",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "International Business Machines Corporation Common Stock (IBM) [ST]",
-     "avis": "2026-10-21",
-     "date": "2026-10-20",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "INTERNATIONAL BUSINESS MACHINES CORP"
-  ],
-  "id": "chambre_ptr:20035563:IBM:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-20",
-  "official_id": "20035563:IBM:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "IBM"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend IBM"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "HONEYWELL INTERNATIONAL INC",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Honeywell International Inc. (HON) [ST]",
-     "avis": "2026-10-02",
-     "date": "2026-10-01",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "HONEYWELL INTERNATIONAL INC"
-  ],
-  "id": "chambre_ptr:20035563:HON:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-01",
-  "official_id": "20035563:HON:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "HON"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend HON"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "HOME DEPOT, INC.",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Home Depot, Inc. (HD) [ST]",
-     "avis": "2026-10-22",
-     "date": "2026-10-22",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "HOME DEPOT, INC."
-  ],
-  "id": "chambre_ptr:20035563:HD:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-22",
-  "official_id": "20035563:HD:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "HD"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend HD"
- },
- {
-  "amount_max": 250000.0,
-  "amount_min": 100001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "Alphabet Inc.",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Alphabet Inc. - Class C Capital Stock (GOOG) [ST]",
-     "avis": "2026-10-05",
-     "date": "2026-10-02",
-     "description": null,
-     "montant": "$100,001 - $250,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "Alphabet Inc."
-  ],
-  "id": "chambre_ptr:20035563:GOOG:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-02",
-  "official_id": "20035563:GOOG:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "GOOG"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend GOOG — conjoint·e"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": false,
-   "dates_transactions_valides": false,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "Walt Disney Co",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Walt Disney Company (DIS) [ST]",
-     "avis": "2026-10-28",
-     "date": "2026-10-28",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "Walt Disney Co"
-  ],
-  "id": "chambre_ptr:20035563:DIS:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-28",
-  "official_id": "20035563:DIS:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "DIS"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend DIS"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "CHEVRON CORP",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Chevron Corporation Common Stock (CVX) [ST]",
-     "avis": "2026-10-14",
-     "date": "2026-10-14",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "CHEVRON CORP"
-  ],
-  "id": "chambre_ptr:20035563:CVX:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-14",
-  "official_id": "20035563:CVX:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "CVX"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend CVX"
  }
 ]
