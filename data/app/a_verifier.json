@@ -1,5 +1,82 @@
 [
  {
+  "amount_max": 112680000.0,
+  "amount_min": 112680000.0,
+  "badge": "a_verifier",
+  "category": "compagnies",
+  "checks": {
+   "champs_requis": true,
+   "code_achat_ou_vente_reel": true,
+   "dates_coherentes": true,
+   "dates_transaction_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "montant_coherent": true,
+   "montant_plausible": true,
+   "montant_recalcule": true,
+   "prix_et_actions_positifs": true,
+   "prix_plausible": false,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_conforme_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-23T10:15:36+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "actions": 2000.0,
+   "automatique": null,
+   "bourse": "Nasdaq",
+   "cik_emetteur": "0001386716",
+   "hors_bourse": null,
+   "plan_10b5_1": false,
+   "prix_moyen": 56340.0,
+   "proprietaires_cik": [
+    "2011929"
+   ],
+   "roles": [
+    "administrateur"
+   ],
+   "symbole_declare": "SBLK",
+   "symboles_sec": [
+    "SBLK"
+   ],
+   "transactions": [
+    {
+     "acquis_cede": "D",
+     "actions": 2000.0,
+     "apres": 7580.0,
+     "automatique": null,
+     "code": "S",
+     "date": "2026-12-21",
+     "hors_bourse": null,
+     "prix": 56340.0,
+     "titre_valeur": "Common shares, par value $0.01 per share"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Karellis Nikolaos",
+   "Star Bulk Carriers Corp."
+  ],
+  "id": "sec_form4:0002011929-26-000011:S",
+  "kind": "vente_initie",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "0002011929-26-000011:S",
+  "official_url": "https://www.sec.gov/Archives/edgar/data/1386716/000201192926000011/0002011929-26-000011-index.htm",
+  "parser_version": "sec-8",
+  "published_on": "2026-12-22",
+  "sha256": "eb24dded9e4459ab27c0dffd4056c5f5f4dc12377e5e54bd813dbdd62aedeb00",
+  "source": "sec_form4",
+  "tickers": [
+   "SBLK"
+  ],
+  "title": "Karellis Nikolaos (administrateur) vend 2 000 actions de Star Bulk Carriers Corp."
+ },
+ {
   "amount_max": 60000000.0,
   "amount_min": 60000000.0,
   "badge": "a_verifier",
@@ -8305,84 +8382,5 @@
    "CVX"
   ],
   "title": "Pete Sessions (Chambre, TX17) vend CVX"
- },
- {
-  "amount_max": 750000.0,
-  "amount_min": 350002.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "COSTCO WHOLESALE CORP /NEW",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Costco Wholesale Corporation - Common Stock (COST) [ST]",
-     "avis": "2026-10-05",
-     "date": "2026-10-02",
-     "description": null,
-     "montant": "$250,001 - $500,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    },
-    {
-     "actif": "Costco Wholesale Corporation - Common Stock (COST) [ST]",
-     "avis": "2026-10-13",
-     "date": "2026-10-13",
-     "description": null,
-     "montant": "$100,001 - $250,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "COSTCO WHOLESALE CORP /NEW"
-  ],
-  "id": "chambre_ptr:20035563:COST:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-02",
-  "official_id": "20035563:COST:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "COST"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend COST (2 transactions) — conjoint·e, l'élu·e"
  }
 ]
