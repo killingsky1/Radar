@@ -1,5 +1,52 @@
 [
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "categorie_officielle_reconnue": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_d_une_action_presidentielle": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_officiel_lu": true
+  },
+  "collected_at": "2026-12-24T17:39:31+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "categories": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "guid": "",
+   "resume": "THE SECRETARY OF LABOR THE DIRECTOR OF THE OFFICE OF MANAGEMENT AND BUDGET THE ASSISTANT TO THE PRESIDENT FOR DOMESTIC POLICY THE ASSISTANT TO THE PRESIDENT FOR ECONOMIC POLICY THE CHAIRMAN OF THE COUNCIL OF ECONOMIC ADVISERS SUBJECT: Protecting American Workers from the Corporate Offshoring of White-Collar Jobs By the authority vested in me as President by the Constitution and the laws of the United States of America, I hereby direct: Section 1. Purpose and Policy. For decades, misguided trade and economic policies encouraged companies to shutter American factories, abandon American communiti",
+   "sorte": "memorandum",
+   "titre_officiel": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs"
+  },
+  "direction": 0,
+  "entities": [
+   "The White House"
+  ],
+  "id": "maison_blanche:2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
+  "kind": "memorandum",
+  "notes": [],
+  "occurred_on": "2026-12-24",
+  "official_id": "2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
+  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+  "parser_version": "maison-blanche-1",
+  "published_on": "2026-12-24",
+  "sha256": "5c1babbefed2f04354c5c7ee20757635b44b71bdf5f4631e1c54126a6a83fadd",
+  "source": "maison_blanche",
+  "tickers": [],
+  "title": "Mémorandum présidentiel : Protecting American Workers from the Corporate Offshoring of White-Collar Jobs"
+ },
+ {
   "amount_max": 123781000.0,
   "amount_min": 123781000.0,
   "badge": "officiel",
@@ -410,6 +457,75 @@
    "RTX"
   ],
   "title": "Contrat fédéral américain de 342,3 M$ : RAYTHEON COMPANY (Défense)"
+ },
+ {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-24T17:39:42+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "PA03",
+   "elu": "Dwight Evans",
+   "lecture_complete": true,
+   "nom_sec": "NVIDIA CORP",
+   "rapport": "20038106",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+     "avis": "2026-12-14",
+     "date": "2026-12-11",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "S"
+    }
+   ]
+  },
+  "direction": -1,
+  "entities": [
+   "Dwight Evans",
+   "NVIDIA CORP"
+  ],
+  "id": "chambre_ptr:20038106:NVDA:S",
+  "kind": "vente_elu",
+  "notes": [],
+  "occurred_on": "2026-12-11",
+  "official_id": "20038106:NVDA:S",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-23",
+  "sha256": "8adbdd0ef34597fabbb1eb33649316c8ee13f19d4b0fe0e01fe7f13492e6559d",
+  "source": "chambre_ptr",
+  "tickers": [
+   "NVDA"
+  ],
+  "title": "Dwight Evans (Chambre, PA03) vend NVDA"
  },
  {
   "amount_max": null,
@@ -29916,127 +30032,6 @@
   "title": "Lucia Kay Ms McBath (Chambre, GA07) vend T (2 transactions) — conjoint·e"
  },
  {
-  "amount_max": 90000.0,
-  "amount_min": 6006.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-23T17:51:36+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "GA07",
-   "elu": "Lucia Kay Ms McBath",
-   "lecture_complete": true,
-   "nom_sec": "AT&T INC.",
-   "rapport": "20035402",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "AT&T Inc. (T) [ST]",
-     "avis": "2019-08-31",
-     "date": "2019-08-23",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "AT&T Inc. (T) [ST]",
-     "avis": "2020-05-31",
-     "date": "2020-05-19",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "AT&T Inc. (T) [ST]",
-     "avis": "2023-08-31",
-     "date": "2023-08-21",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "AT&T Inc. (T) [ST]",
-     "avis": "2022-10-31",
-     "date": "2022-10-05",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "AT&T Inc. (T) [ST]",
-     "avis": "2021-11-30",
-     "date": "2021-11-23",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    },
-    {
-     "actif": "AT&T Inc. (T) [ST]",
-     "avis": "2026-05-31",
-     "date": "2026-05-14",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "P"
-    }
-   ]
-  },
-  "direction": 1,
-  "entities": [
-   "Lucia Kay Ms McBath",
-   "AT&T INC."
-  ],
-  "id": "chambre_ptr:20035402:T:P",
-  "kind": "achat_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2019-08-23",
-  "official_id": "20035402:T:P",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-22",
-  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "T"
-  ],
-  "title": "Lucia Kay Ms McBath (Chambre, GA07) achète T (6 transactions) — conjoint·e"
- },
- {
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
@@ -39849,6 +39844,54 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_rappel": true,
+   "nombre_plausible": true,
+   "numero_de_rappel_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-24T17:39:34+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "campagne": "D178",
+   "composant": "SUSPENSION",
+   "consequence": "Improperly heat-treated rear toe links that bend or break while driving can cause a sudden change in rear wheel alignment and a loss of vehicle control, increasing the risk of a crash.",
+   "constructeur": "Jaguar Land Rover North America, LLC",
+   "defaut": "Jaguar Land Rover North America, LLC (Land Rover) is recalling certain 2027 Land Rover Range Rover and Land Rover Range Rover Sport vehicles. The rear suspension toe links may have been improperly heat-treated during manufacturing, possibly allowing them to bend or break.",
+   "numero": "26V830000",
+   "sorte": "Vehicle",
+   "sujet": "Improperly Heat-Treated Rear Toe Links",
+   "unites": 15107
+  },
+  "direction": -1,
+  "entities": [
+   "Jaguar Land Rover North America, LLC"
+  ],
+  "id": "nhtsa:26V830000",
+  "kind": "rappel",
+  "notes": [],
+  "occurred_on": "2026-12-17",
+  "official_id": "26V830000",
+  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26V830000",
+  "parser_version": "nhtsa-1",
+  "published_on": "2026-12-17",
+  "sha256": "8b6ac2186ebaec8b5a7cbcc379fc6d4067671e1a3867087835f7094ddfa51756",
+  "source": "nhtsa",
+  "tickers": [],
+  "title": "Rappel de Jaguar Land Rover North America, LLC : 15 107 véhicules — « Improperly Heat-Treated Rear Toe Links »"
  },
  {
   "amount_max": null,
@@ -58551,105 +58594,6 @@
   "source": "tarifs",
   "tickers": [],
   "title": "Douane américaine : Section 232 Duties on Imports of Polysilicon and Polysilicon Derivatives in the Certification (CERT) Testing Environment"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-11-12T18:49:50+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Executive Office of the President"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-23233",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-11-13",
-   "sorte": "presidentiel",
-   "sous_type": null,
-   "titre_officiel": "National Defense Authorization Act for Fiscal Year 2012; Presidential Determination Pursuant to Section 1245(d)(4)(B) and (C) (Presidential Determination No. 2027-02 of October 28, 2026)",
-   "type": "Presidential Document"
-  },
-  "direction": 0,
-  "entities": [
-   "Executive Office of the President"
-  ],
-  "id": "registre_federal:2026-23233",
-  "kind": "presidentiel",
-  "notes": [],
-  "occurred_on": "2026-11-12",
-  "official_id": "2026-23233",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-23233/national-defense-authorization-act-for-fiscal-year-2012-presidential-determination-pursuant-to",
-  "parser_version": "registre-4",
-  "published_on": "2026-11-12",
-  "sha256": "c0c65bebe226717d5b05793effc51899c38a54afb7c9d20ae4a20e9841472d0d",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Détermination présidentielle : National Defense Authorization Act for Fiscal Year 2012; Presidential Determination Pursuant to Section 1245(d)(4)(B) and (C) (Presidential Determination No. 2027-02 of October 28, 2026)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_rappel": true,
-   "nombre_plausible": true,
-   "numero_de_rappel_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-14T10:45:16+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "campagne": "HTRUCK 2026-01",
-   "composant": "SUSPENSION",
-   "consequence": "The huck pins may come loose and become a road hazard for other vehicles, increasing the risk of a crash.",
-   "constructeur": "Hendrickson USA. L.L.C.",
-   "defaut": "Hendrickson USA. L.L.C. (Hendrickson) is recalling certain STEERTEK NXT front steer axle assemblies. The huck collars may not have been properly connected to the mating pins.",
-   "numero": "26E078000",
-   "sorte": "Equipment",
-   "sujet": "Front Steer Axle Huck Pins May Detach",
-   "unites": 14238
-  },
-  "direction": -1,
-  "entities": [
-   "Hendrickson USA. L.L.C."
-  ],
-  "id": "nhtsa:26E078000",
-  "kind": "rappel",
-  "notes": [],
-  "occurred_on": "2026-11-11",
-  "official_id": "26E078000",
-  "official_url": "https://www.nhtsa.gov/recalls?nhtsaId=26E078000",
-  "parser_version": "nhtsa-1",
-  "published_on": "2026-11-11",
-  "sha256": "3e809ac8e93d1f8e27181813f157514fe1013f5913d24294d6060faf5535ab48",
-  "source": "nhtsa",
-  "tickers": [],
-  "title": "Rappel de Hendrickson USA. L.L.C. : 14 238 équipements — « Front Steer Axle Huck Pins May Detach »"
  },
  {
   "amount_max": null,
