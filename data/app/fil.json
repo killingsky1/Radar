@@ -1,5 +1,125 @@
 [
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "date_d_envoi_lue": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_message": true,
+   "numero_csms": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "sujet_surtaxes": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-28T21:28:55+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "codes_9903": [
+    "9903.89.01"
+   ],
+   "details": [
+    [
+     "Message",
+     "CSMS # 70770148"
+    ],
+    [
+     "Envoyé",
+     "28 décembre 2026 à 16 h 19 (heure de New York)"
+    ],
+    [
+     "Numéros du tarif cités (chapitre 99)",
+     "9903.89.01"
+    ],
+    [
+     "Extrait",
+     "This message provides guidance on the implementation of additional duties on certain products of Nicaragua, as announced by the Office of the U.S. Trade Representative (USTR). […]"
+    ]
+   ],
+   "envoye_le": "2026-12-28T16:19:28-05:00",
+   "extrait": "This message provides guidance on the implementation of additional duties on certain products of Nicaragua, as announced by the Office of the U.S. Trade Representative (USTR). […]",
+   "guid": "70770148",
+   "numero": "70770148",
+   "proclamations": [],
+   "titre_officiel": "GUIDANCE: Implementation of Section 301 Additional Duties on Products of Nicaragua"
+  },
+  "direction": 0,
+  "entities": [
+   "U.S. Customs and Border Protection"
+  ],
+  "id": "tarifs:70770148",
+  "kind": "directive_douane",
+  "notes": [
+   "Directive de la douane : elle applique une décision officielle (proclamation, avis au Registre fédéral) sans la remplacer."
+  ],
+  "occurred_on": "2026-12-28",
+  "official_id": "70770148",
+  "official_url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437dde4",
+  "parser_version": "douane-1",
+  "published_on": "2026-12-28",
+  "sha256": "de84bc19d174bfd64922751a21bc453029379856e826078d554a544b572cdc92",
+  "source": "tarifs",
+  "tickers": [],
+  "title": "Douane américaine : GUIDANCE: Implementation of Section 301 Additional Duties on Products of Nicaragua"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_meme_document": true,
+   "non_retire": true,
+   "numero_officiel": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_du_meme_document": true
+  },
+  "collected_at": "2026-12-28T21:28:37+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "agences": [
+    "Foreign Assets Control Office"
+   ],
+   "etape": "inspection_publique",
+   "numero": "2026-26457",
+   "numero_dans_le_texte": true,
+   "parution_prevue": "2026-12-29",
+   "sorte": "sanctions",
+   "sous_type": null,
+   "titre_officiel": "Sanctions Action",
+   "type": "Notice"
+  },
+  "direction": 0,
+  "entities": [
+   "Foreign Assets Control Office"
+  ],
+  "id": "registre_federal:2026-26457",
+  "kind": "sanctions",
+  "notes": [],
+  "occurred_on": "2026-12-28",
+  "official_id": "2026-26457",
+  "official_url": "https://www.federalregister.gov/public-inspection/2026-26457/sanctions-action",
+  "parser_version": "registre-4",
+  "published_on": "2026-12-28",
+  "sha256": "da30c2c2123cf18a202ba361bd96ba4bff48efb6c10a7c34fc655d3df755f414",
+  "source": "registre_federal",
+  "tickers": [],
+  "title": "Sanctions (Trésor, OFAC) : Sanctions Action"
+ },
+ {
   "amount_max": 113519683.37,
   "amount_min": 113519683.37,
   "badge": "officiel",
@@ -59370,108 +59490,6 @@
   "source": "registre_federal",
   "tickers": [],
   "title": "Document présidentiel : Special Observances: Veterans Day (Proc. 11081)"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lien_du_meme_document": true,
-   "non_retire": true,
-   "numero_officiel": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "texte_du_meme_document": true
-  },
-  "collected_at": "2026-11-13T18:30:00+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "agences": [
-    "Foreign Assets Control Office"
-   ],
-   "etape": "inspection_publique",
-   "numero": "2026-23208",
-   "numero_dans_le_texte": true,
-   "parution_prevue": "2026-11-16",
-   "sorte": "sanctions",
-   "sous_type": null,
-   "titre_officiel": "Sanctions Actions",
-   "type": "Notice"
-  },
-  "direction": 0,
-  "entities": [
-   "Foreign Assets Control Office"
-  ],
-  "id": "registre_federal:2026-23208",
-  "kind": "sanctions",
-  "notes": [],
-  "occurred_on": "2026-11-13",
-  "official_id": "2026-23208",
-  "official_url": "https://www.federalregister.gov/public-inspection/2026-23208/sanctions-actions",
-  "parser_version": "registre-4",
-  "published_on": "2026-11-13",
-  "sha256": "3891a4de66575b12626c3d5d60795ed55616441a1e487f1a483d285828f76fa1",
-  "source": "registre_federal",
-  "tickers": [],
-  "title": "Sanctions (Trésor, OFAC) : Sanctions Actions"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "action_officielle": true,
-   "champs_requis": true,
-   "date_de_l_adresse_concorde": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "liste_sdn_lue": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "titre_et_liste_concordent": true
-  },
-  "collected_at": "2026-11-13T18:29:51+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "ajouts": {
-    "entités": 2
-   },
-   "communiques": [
-    "Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels",
-    "Foreign Terrorist Designations of Guatemalan Groups"
-   ],
-   "retraits": 0,
-   "titre_officiel": "Counter Narcotics and Counter Terrorism Designations"
-  },
-  "direction": 0,
-  "entities": [],
-  "id": "sanctions_us:20261113",
-  "kind": "sanctions",
-  "notes": [
-   "Communiqué du Trésor : Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels",
-   "Communiqué du Trésor : Foreign Terrorist Designations of Guatemalan Groups",
-   "Ajoutés à la liste des sanctions (SDN) : 2 entités."
-  ],
-  "occurred_on": "2026-11-13",
-  "official_id": "20261113",
-  "official_url": "https://ofac.treasury.gov/recent-actions/20261113",
-  "parser_version": "ofac-1",
-  "published_on": "2026-11-13",
-  "sha256": "58b898b554aed2fe72de772a6d530915dfaffb3348060416c9d3ad5843057741",
-  "source": "sanctions_us",
-  "tickers": [],
-  "title": "Sanctions américaines (OFAC) : Counter Narcotics and Counter Terrorism Designations"
  },
  {
   "amount_max": null,
