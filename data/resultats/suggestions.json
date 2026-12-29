@@ -6620,6 +6620,75 @@
    "symbole": "RAVE",
    "taille": "petite",
    "vue": "2026-12-28"
+  },
+  {
+   "entree": "2026-12-29T04:15:16+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "BNB Standard Corp",
+   "note10": 8.8,
+   "note10_sans_bonus": 8.8,
+   "note10_sans_taille": 7.5,
+   "sens": "hausse",
+   "signaux": [
+    {
+     "facteurs": [
+      "Groupe d'achats",
+      "Petite compagnie"
+     ],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    }
+   ],
+   "symbole": "BNC",
+   "taille": "petite",
+   "vue": "2026-12-28"
+  },
+  {
+   "entree": "2026-12-29T04:15:16+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "Abacus Global Management, Inc.",
+   "note10": 0.8,
+   "note10_sans_bonus": 0.8,
+   "note10_sans_taille": 0.8,
+   "sens": "baisse",
+   "signaux": [
+    {
+     "facteurs": [],
+     "famille": "compagnie",
+     "regle": "etats_financiers",
+     "sens": -1
+    }
+   ],
+   "symbole": "ABX",
+   "taille": "petite",
+   "vue": "2026-12-28"
+  },
+  {
+   "entree": "2026-12-29T04:15:16+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "methode": "score-9",
+   "nom": "CID Holdco, Inc.",
+   "note10": 0.8,
+   "note10_sans_bonus": 0.8,
+   "note10_sans_taille": 0.8,
+   "sens": "baisse",
+   "signaux": [
+    {
+     "facteurs": [],
+     "famille": "compagnie",
+     "regle": "faillite",
+     "sens": -1
+    }
+   ],
+   "symbole": "DAIC",
+   "taille": "petite",
+   "vue": "2026-12-28"
   }
  ]
 }

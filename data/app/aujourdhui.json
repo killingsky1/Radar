@@ -7,6 +7,140 @@
    },
    "contexte": [
     {
+     "id": "sec_13dg:0001172661-26-005509",
+     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
+    },
+    {
+     "id": "sec_8k:0001628280-26-076124",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    }
+   ],
+   "depot_recent": "2026-12-28",
+   "depuis": "2026-12-29T04:15:16+00:00",
+   "derniere_info": "2026-12-28",
+   "groupes": [
+    {
+     "famille": "compagnie",
+     "infos": [
+      {
+       "age": 0,
+       "base": -5.0,
+       "compte": true,
+       "facteurs": [],
+       "id": "sec_8k:0001628280-26-081217",
+       "points": -5.0,
+       "regle": "etats_financiers",
+       "temps": 1.0
+      }
+     ],
+     "points": -5.0,
+     "sens": -1
+    }
+   ],
+   "moins": -5.0,
+   "nom": "Abacus Global Management, Inc.",
+   "note10": 0.8,
+   "note10_sans_bonus": 0.8,
+   "note10_sans_taille": 0.8,
+   "plus": 0.0,
+   "recent": true,
+   "score": -5.0,
+   "symbole": "ABX",
+   "taille": {
+    "actions": [
+     97792249,
+     "2026-07-30"
+    ],
+    "prix": [
+     "20261130",
+     6.95
+    ],
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 679.7
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [
+    {
+     "id": "sec_8k:0001213900-26-110296",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
+     "id": "sec_8k:0001213900-26-109108",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    }
+   ],
+   "depot_recent": "2026-12-28",
+   "depuis": "2026-12-29T04:15:16+00:00",
+   "derniere_info": "2026-12-28",
+   "groupes": [
+    {
+     "famille": "compagnie",
+     "infos": [
+      {
+       "age": 0,
+       "base": -5.0,
+       "compte": true,
+       "facteurs": [],
+       "id": "sec_8k:0001213900-26-132781",
+       "points": -5.0,
+       "regle": "faillite",
+       "temps": 1.0
+      }
+     ],
+     "points": -5.0,
+     "sens": -1
+    }
+   ],
+   "moins": -5.0,
+   "nom": "CID Holdco, Inc.",
+   "note10": 0.8,
+   "note10_sans_bonus": 0.8,
+   "note10_sans_taille": 0.8,
+   "plus": 0.0,
+   "recent": true,
+   "score": -5.0,
+   "symbole": "DAIC",
+   "taille": {
+    "actions": [
+     5386816,
+     "2026-11-20"
+    ],
+    "prix": [
+     "20261130",
+     0.66
+    ],
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 3.6
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [
+    {
+     "id": "sec_8k:0001493152-26-058494",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
+    {
      "id": "sec_8k:0001493152-26-053479",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     },
@@ -20,10 +154,6 @@
     },
     {
      "id": "sec_8k:0001493152-26-049788",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_8k:0001493152-26-048802",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     }
    ],
@@ -259,6 +389,10 @@
     "plus": 1.0
    },
    "contexte": [
+    {
+     "id": "sec_8k:0001213900-26-133097",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    },
     {
      "id": "sec_8k:0001213900-26-132461",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
@@ -634,7 +768,7 @@
    }
   }
  ],
- "compagnies_notees": 1550,
+ "compagnies_notees": 1563,
  "ecartees": [
   {
    "bonus": {
@@ -2411,6 +2545,147 @@
    },
    "contexte": [
     {
+     "id": "sec_13dg:0000921895-26-003360",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    }
+   ],
+   "depot_recent": "2026-12-28",
+   "depuis": "2026-12-23T10:14:54+00:00",
+   "derniere_info": "2026-12-28",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001214659-26-015849:P",
+       "points": 3.0,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 6,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001214659-26-015707:P",
+       "points": 2.61,
+       "regle": "achat_dirigeant",
+       "temps": 0.871
+      },
+      {
+       "age": 10,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001214659-26-015640:P",
+       "points": 2.38,
+       "regle": "achat_dirigeant",
+       "temps": 0.794
+      },
+      {
+       "age": 12,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001214659-26-015519:P",
+       "points": 2.27,
+       "regle": "achat_dirigeant",
+       "temps": 0.758
+      },
+      {
+       "age": 24,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001214659-26-015106:P",
+       "points": 1.72,
+       "regle": "achat_dirigeant",
+       "temps": 0.574
+      },
+      {
+       "age": 28,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001214659-26-014877:P",
+       "points": 1.57,
+       "regle": "achat_dirigeant",
+       "temps": 0.524
+      }
+     ],
+     "points": 3.0,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "DeFi Capital Markets, Inc.",
+   "note10": 7.5,
+   "note10_sans_bonus": 7.5,
+   "note10_sans_taille": 6.7,
+   "plus": 3.0,
+   "recent": true,
+   "score": 3.0,
+   "symbole": "DCM",
+   "taille": {
+    "actions": [
+     3028463,
+     "2026-11-20"
+    ],
+    "prix": [
+     "20261112",
+     3.23
+    ],
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 9.8
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [
+    {
      "id": "sec_13dg:0002097390-26-000010",
      "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
     },
@@ -2623,132 +2898,6 @@
     "source_actions": "frames",
     "taille": "petite",
     "valeur_m": 94.2
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [
-    {
-     "id": "sec_13dg:0000921895-26-003360",
-     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    }
-   ],
-   "depot_recent": "2026-12-22",
-   "depuis": "2026-12-23T10:14:54+00:00",
-   "derniere_info": "2026-12-22",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 6,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001214659-26-015707:P",
-       "points": 2.61,
-       "regle": "achat_dirigeant",
-       "temps": 0.871
-      },
-      {
-       "age": 10,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001214659-26-015640:P",
-       "points": 2.38,
-       "regle": "achat_dirigeant",
-       "temps": 0.794
-      },
-      {
-       "age": 12,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001214659-26-015519:P",
-       "points": 2.27,
-       "regle": "achat_dirigeant",
-       "temps": 0.758
-      },
-      {
-       "age": 24,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001214659-26-015106:P",
-       "points": 1.72,
-       "regle": "achat_dirigeant",
-       "temps": 0.574
-      },
-      {
-       "age": 28,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001214659-26-014877:P",
-       "points": 1.57,
-       "regle": "achat_dirigeant",
-       "temps": 0.524
-      }
-     ],
-     "points": 2.61,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "DeFi Capital Markets, Inc.",
-   "note10": 7.2,
-   "note10_sans_bonus": 7.2,
-   "note10_sans_taille": 6.5,
-   "plus": 2.61,
-   "recent": false,
-   "score": 2.61,
-   "symbole": "DCM",
-   "taille": {
-    "actions": [
-     3028463,
-     "2026-11-20"
-    ],
-    "prix": [
-     "20261112",
-     3.23
-    ],
-    "seuils": {
-     "mois": "202610",
-     "p30": 1918.79,
-     "p70": 12224.06
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 9.8
    }
   },
   {
@@ -4515,6 +4664,65 @@
    ],
    "title": "Fisher Adam passe sous 5 % de Innventure, Inc. : il en détient maintenant 4,1 % (13D, intentions actives, mise à jour n° 1)"
   },
+  "sec_13dg:0000921895-26-003354": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-22T03:25:36+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 9749745.0,
+    "amendement": "6",
+    "bourse": "Nasdaq",
+    "but_sous_evalue": false,
+    "cik_emetteur": "0001482541",
+    "cik_sujet_entete": "0001482541",
+    "date_evenement": "2026-12-17",
+    "declarant": "YZILabs Management Ltd.",
+    "extrait_but": "Item 4 is hereby amended to add the following: On December 17, 2026, YZi Labs received a Notice of Consent (the \"Notice of Consent\") from the Issuer pursuant to which the Board consented under Section 4(a) of the Cooperation Agreement to purchases by YZi Labs of up to 487,744 shares of the Issuer's",
+    "nb_personnes": 2,
+    "nom_emetteur": "BNB Standard Corp",
+    "pourcentage": 19.99,
+    "type": "SCHEDULE 13D/A",
+    "types_declarants": [
+     "CO",
+     "HC",
+     "IN"
+    ]
+   },
+   "direction": 0,
+   "entities": [
+    "YZILabs Management Ltd.",
+    "BNB Standard Corp"
+   ],
+   "id": "sec_13dg:0000921895-26-003354",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-12-17",
+   "official_id": "0000921895-26-003354",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1482541/000092189526003354/0000921895-26-003354-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-21",
+   "sha256": "ca316d04bb317fe36e95f5e9ef327eef58e300c35e9bc24046b8a59b321295eb",
+   "source": "sec_13dg",
+   "tickers": [
+    "BNC"
+   ],
+   "title": "YZILabs Management Ltd. détient 19,99 % de BNB Standard Corp (13D, intentions actives, mise à jour n° 6)"
+  },
   "sec_13dg:0000921895-26-003360": {
    "amount_max": null,
    "amount_min": null,
@@ -5104,6 +5312,66 @@
     "DTI"
    ],
    "title": "PRIVATE MANAGEMENT GROUP INC détient 8,2 % de Drilling Tools International Corp (13G, placement passif)"
+  },
+  "sec_13dg:0001172661-26-005509": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "baleines",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "emetteur_coherent": true,
+    "empreinte": true,
+    "pourcentage_valide": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-29T04:17:36+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 5670212.0,
+    "amendement": null,
+    "bourse": "NYSE",
+    "but_sous_evalue": null,
+    "cik_emetteur": "0001814287",
+    "cik_sujet_entete": "0001814287",
+    "date_evenement": "2026-12-17",
+    "declarant": "Pedro Escudero",
+    "extrait_but": null,
+    "nb_personnes": 6,
+    "nom_emetteur": "Abacus Global Management, Inc.",
+    "pourcentage": 5.8,
+    "type": "SCHEDULE 13G",
+    "types_declarants": [
+     "IA",
+     "IN",
+     "OO",
+     "PN"
+    ]
+   },
+   "direction": 0,
+   "entities": [
+    "Pedro Escudero",
+    "Abacus Global Management, Inc."
+   ],
+   "id": "sec_13dg:0001172661-26-005509",
+   "kind": "plus_5_pourcent",
+   "notes": [],
+   "occurred_on": "2026-12-17",
+   "official_id": "0001172661-26-005509",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1814287/000117266126005509/0001172661-26-005509-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-28",
+   "sha256": "9ca870a44f51ee6c5d3b5deda540ea642a71bcb8945dcbaaa3e788fdb509d4fc",
+   "source": "sec_13dg",
+   "tickers": [
+    "ABX"
+   ],
+   "title": "Pedro Escudero détient 5,8 % de Abacus Global Management, Inc. (13G, placement passif)"
   },
   "sec_13dg:0001193125-26-458595": {
    "amount_max": null,
@@ -6703,6 +6971,120 @@
    ],
    "title": "OS Therapies Inc : contrat important signé"
   },
+  "sec_8k:0001213900-26-109108": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-10-14T08:51:26+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0002033770",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     },
+     {
+      "direction": 0,
+      "item": "2.01",
+      "libelle": "acquisition ou vente d'actifs complétée",
+      "officiel": "Completion of Acquisition or Disposition of Assets"
+     },
+     {
+      "direction": -1,
+      "item": "3.01",
+      "libelle": "avis de retrait de la bourse",
+      "officiel": "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "CID Holdco, Inc."
+   ],
+   "id": "sec_8k:0001213900-26-109108",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-10-09",
+   "official_id": "0001213900-26-109108",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/0001213900-26-109108-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-10-13",
+   "sha256": "4f27097abdc8410f672da093c80fd6978edd7c6e8f60b19edfcab2c443d86fea",
+   "source": "sec_8k",
+   "tickers": [
+    "DAIC"
+   ],
+   "title": "CID Holdco, Inc. : contrat important signé + acquisition ou vente d'actifs complétée + avis de retrait de la bourse"
+  },
+  "sec_8k:0001213900-26-110296": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-10-17T07:55:07+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0002033770",
+    "items": [
+     {
+      "direction": -1,
+      "item": "1.02",
+      "libelle": "contrat important résilié",
+      "officiel": "Termination of a Material Definitive Agreement"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "CID Holdco, Inc."
+   ],
+   "id": "sec_8k:0001213900-26-110296",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-10-09",
+   "official_id": "0001213900-26-110296",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026110296/0001213900-26-110296-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-10-16",
+   "sha256": "abbb27eefbb4a42827f00cc74975523667720c79d3a4837266efc776ab6d1a07",
+   "source": "sec_8k",
+   "tickers": [
+    "DAIC"
+   ],
+   "title": "CID Holdco, Inc. : contrat important résilié"
+  },
   "sec_8k:0001213900-26-110497": {
    "amount_max": null,
    "amount_min": null,
@@ -7327,7 +7709,7 @@
    ],
    "title": "Maison Solutions Inc. : avis de retrait de la bourse"
   },
-  "sec_8k:0001493152-26-048802": {
+  "sec_8k:0001213900-26-132781": {
    "amount_max": null,
    "amount_min": null,
    "badge": "officiel",
@@ -7343,13 +7725,121 @@
     "symboles_valides": true,
     "type_8k": true
    },
-   "collected_at": "2026-10-29T10:05:48+00:00",
+   "collected_at": "2026-12-29T04:17:21+00:00",
    "confirmations": [],
    "currency": "USD",
    "data": {
-    "bourse": "NYSE",
-    "cik": "0001378140",
+    "bourse": "Nasdaq",
+    "cik": "0002033770",
     "items": [
+     {
+      "direction": -1,
+      "item": "1.03",
+      "libelle": "faillite ou mise sous séquestre",
+      "officiel": "Bankruptcy or Receivership"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "CID Holdco, Inc."
+   ],
+   "id": "sec_8k:0001213900-26-132781",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-12-23",
+   "official_id": "0001213900-26-132781",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/0001213900-26-132781-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-28",
+   "sha256": "f6840865fbc376c71b72962087169b7e5a79c29978914a4880c7d9792f94e908",
+   "source": "sec_8k",
+   "tickers": [
+    "DAIC"
+   ],
+   "title": "CID Holdco, Inc. : faillite ou mise sous séquestre"
+  },
+  "sec_8k:0001213900-26-133097": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-29T04:17:14+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0001892292",
+    "items": [
+     {
+      "direction": -1,
+      "item": "3.01",
+      "libelle": "avis de retrait de la bourse",
+      "officiel": "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Maison Solutions Inc."
+   ],
+   "id": "sec_8k:0001213900-26-133097",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-12-24",
+   "official_id": "0001213900-26-133097",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-28",
+   "sha256": "1d99c41b3ec111fb0e0fe591d7d03608160fdb35d197b651b541fefd2cff5dea",
+   "source": "sec_8k",
+   "tickers": [
+    "MSS"
+   ],
+   "title": "Maison Solutions Inc. : avis de retrait de la bourse"
+  },
+  "sec_8k:0001482541-26-000103": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-18T09:48:53+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "Nasdaq",
+    "cik": "0001482541",
+    "items": [
+     {
+      "direction": 0,
+      "item": "1.01",
+      "libelle": "contrat important signé",
+      "officiel": "Entry into a Material Definitive Agreement"
+     },
      {
       "direction": -1,
       "item": "4.01",
@@ -7361,22 +7851,22 @@
    },
    "direction": -1,
    "entities": [
-    "Ocean Power Technologies, Inc."
+    "BNB Standard Corp"
    ],
-   "id": "sec_8k:0001493152-26-048802",
+   "id": "sec_8k:0001482541-26-000103",
    "kind": "evenement_8k",
    "notes": [],
-   "occurred_on": "2026-10-26",
-   "official_id": "0001493152-26-048802",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226048802/0001493152-26-048802-index.htm",
+   "occurred_on": "2026-12-16",
+   "official_id": "0001482541-26-000103",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000103/0001482541-26-000103-index.htm",
    "parser_version": "sec-8",
-   "published_on": "2026-10-28",
-   "sha256": "aa57b49b7fe399ef8efb7bb1696d0e27692bfa8ad65203e97804c852b10a5fc6",
+   "published_on": "2026-12-17",
+   "sha256": "1436579e8ff055f50a0f993dc6cf4b38672c4bccd69fd50a37eaf93fbda41ff4",
    "source": "sec_8k",
    "tickers": [
-    "OPTT"
+    "BNC"
    ],
-   "title": "Ocean Power Technologies, Inc. : changement de vérificateur comptable"
+   "title": "BNB Standard Corp : contrat important signé + changement de vérificateur comptable"
   },
   "sec_8k:0001493152-26-049788": {
    "amount_max": null,
@@ -7843,6 +8333,57 @@
    ],
    "title": "Ocean Power Technologies, Inc. : états financiers passés à ne plus croire"
   },
+  "sec_8k:0001493152-26-058494": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-29T04:17:02+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "NYSE",
+    "cik": "0001378140",
+    "items": [
+     {
+      "direction": -1,
+      "item": "3.01",
+      "libelle": "avis de retrait de la bourse",
+      "officiel": "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Ocean Power Technologies, Inc."
+   ],
+   "id": "sec_8k:0001493152-26-058494",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-12-22",
+   "official_id": "0001493152-26-058494",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226058494/0001493152-26-058494-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-28",
+   "sha256": "5352590e8b46854945ca8beaa1eb19f32c65a4a8d1f013a528d33c866d08e660",
+   "source": "sec_8k",
+   "tickers": [
+    "OPTT"
+   ],
+   "title": "Ocean Power Technologies, Inc. : avis de retrait de la bourse"
+  },
   "sec_8k:0001533615-26-000004": {
    "amount_max": null,
    "amount_min": null,
@@ -8149,6 +8690,57 @@
    ],
    "title": "Workhorse Group Inc. : contrat important signé"
   },
+  "sec_8k:0001628280-26-076124": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-01T04:17:54+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "NYSE",
+    "cik": "0001814287",
+    "items": [
+     {
+      "direction": -1,
+      "item": "3.01",
+      "libelle": "avis de retrait de la bourse",
+      "officiel": "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Abacus Global Management, Inc."
+   ],
+   "id": "sec_8k:0001628280-26-076124",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-11-25",
+   "official_id": "0001628280-26-076124",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/0001628280-26-076124-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-11-30",
+   "sha256": "c1bd9b1db3c92293b8e80e467712153a9c8afc9674fc299fe7131b1a1db45382",
+   "source": "sec_8k",
+   "tickers": [
+    "ABX"
+   ],
+   "title": "Abacus Global Management, Inc. : avis de retrait de la bourse"
+  },
   "sec_8k:0001628280-26-076537": {
    "amount_max": null,
    "amount_min": null,
@@ -8352,6 +8944,57 @@
     "CLW"
    ],
    "title": "Clearwater Paper Corp : contrat important signé"
+  },
+  "sec_8k:0001628280-26-081217": {
+   "amount_max": null,
+   "amount_min": null,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "dates_coherentes": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "items_officiels_reconnus": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symboles_valides": true,
+    "type_8k": true
+   },
+   "collected_at": "2026-12-29T04:17:11+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "bourse": "NYSE",
+    "cik": "0001814287",
+    "items": [
+     {
+      "direction": -1,
+      "item": "4.02",
+      "libelle": "états financiers passés à ne plus croire",
+      "officiel": "Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review"
+     }
+    ],
+    "type": "8-K"
+   },
+   "direction": -1,
+   "entities": [
+    "Abacus Global Management, Inc."
+   ],
+   "id": "sec_8k:0001628280-26-081217",
+   "kind": "evenement_8k",
+   "notes": [],
+   "occurred_on": "2026-12-18",
+   "official_id": "0001628280-26-081217",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026081217/0001628280-26-081217-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-28",
+   "sha256": "b24df3e62fcfab5695fc09aa45acdac4eed5b1c22881df06e965b4ea12e46dae",
+   "source": "sec_8k",
+   "tickers": [
+    "ABX"
+   ],
+   "title": "Abacus Global Management, Inc. : états financiers passés à ne plus croire"
   },
   "sec_8k:0001683168-26-009450": {
    "amount_max": null,
@@ -9537,6 +10180,100 @@
    ],
    "title": "Kavthekar Atul (Chief Financial Officer) achète 17 031 actions de LifeMD, Inc."
   },
+  "sec_form4:0000921895-26-003399:P": {
+   "amount_max": 1405484.04,
+   "amount_min": 1405484.04,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-29T04:15:46+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 482694.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001482541",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 2.9117,
+    "proprietaires_cik": [
+     "2098271",
+     "1918995"
+    ],
+    "roles": [
+     "actionnaire de 10 %"
+    ],
+    "symbole_declare": "BNC",
+    "symboles_sec": [
+     "BNC",
+     "BNCWW",
+     "BNCWZ"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 267651.0,
+      "apres": 10017396.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-22",
+      "hors_bourse": null,
+      "prix": 3.0262,
+      "titre_valeur": "Common Stock, par value $0.00001 per share"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 215043.0,
+      "apres": 10232439.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-23",
+      "hors_bourse": null,
+      "prix": 2.7693,
+      "titre_valeur": "Common Stock, par value $0.00001 per share"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "YZILabs Management Ltd.",
+    "Zhao Changpeng",
+    "BNB Standard Corp"
+   ],
+   "id": "sec_form4:0000921895-26-003399:P",
+   "kind": "achat_initie",
+   "notes": [
+    "Déclaré en retard : 4 jours ouvrables après la transaction (limite légale : 2)."
+   ],
+   "occurred_on": "2026-12-22",
+   "official_id": "0000921895-26-003399:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1482541/000092189526003399/0000921895-26-003399-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-28",
+   "sha256": "aec12810b060bebc229b0a04981d47d11fbc9c11cd99f84861f71c32ab9e0c3d",
+   "source": "sec_form4",
+   "tickers": [
+    "BNC"
+   ],
+   "title": "YZILabs Management Ltd. et Zhao Changpeng (actionnaire de 10 %) achète 482 694 actions de BNB Standard Corp"
+  },
   "sec_form4:0000941542-26-000004:P": {
    "amount_max": 149779.23,
    "amount_min": 149779.23,
@@ -10220,6 +10957,86 @@
    "parser_version": "sec-8",
    "published_on": "2026-12-23",
    "sha256": "4816aedd2fa9b831541710553859ceaab198224f9ade85745f06389ebeb7e3ec",
+   "source": "sec_form4",
+   "tickers": [
+    "TSM"
+   ],
+   "title": "Yuan Lipen (VP) achète 1 000 actions de TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"
+  },
+  "sec_form4:0001046179-26-000886:P": {
+   "amount_max": 64460.0,
+   "amount_min": 64460.0,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-29T04:15:21+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 1000.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001046179",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 64.46,
+    "proprietaires_cik": [
+     "2114024"
+    ],
+    "roles": [
+     "VP"
+    ],
+    "symbole_declare": "TSM",
+    "symboles_sec": [
+     "TSM",
+     "TSMWF"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 1000.0,
+      "apres": 10000.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-23",
+      "hors_bourse": null,
+      "prix": 64.46,
+      "titre_valeur": "Common Shares (2330.TW)"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Yuan Lipen",
+    "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"
+   ],
+   "id": "sec_form4:0001046179-26-000886:P",
+   "kind": "achat_initie",
+   "notes": [
+    "Déclaré en retard : 3 jours ouvrables après la transaction (limite légale : 2)."
+   ],
+   "occurred_on": "2026-12-23",
+   "official_id": "0001046179-26-000886:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000886/0001046179-26-000886-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-28",
+   "sha256": "8936ce6e5e06f3329b4b8840a0c5cb433c3892ef7df2bc20002bee950f82b8f0",
    "source": "sec_form4",
    "tickers": [
     "TSM"
@@ -15449,6 +16266,118 @@
    ],
    "title": "AULT MILTON C III (administrateur) achète 12 000 actions de DeFi Capital Markets, Inc."
   },
+  "sec_form4:0001214659-26-015849:P": {
+   "amount_max": 28941.64,
+   "amount_min": 28941.64,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-29T04:15:18+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 6880.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0000102109",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 4.2066,
+    "proprietaires_cik": [
+     "1212502"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "DCM",
+    "symboles_sec": [
+     "DCM"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 100.0,
+      "apres": 15000.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-23",
+      "hors_bourse": null,
+      "prix": 4.1972,
+      "titre_valeur": "Common Stock"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 1000.0,
+      "apres": 95213.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-23",
+      "hors_bourse": null,
+      "prix": 4.3026,
+      "titre_valeur": "Common Stock"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 2000.0,
+      "apres": 97213.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-24",
+      "hors_bourse": null,
+      "prix": 4.1229,
+      "titre_valeur": "Common Stock"
+     },
+     {
+      "acquis_cede": "A",
+      "actions": 3780.0,
+      "apres": 100993.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-28",
+      "hors_bourse": null,
+      "prix": 4.2258,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "AULT MILTON C III",
+    "DeFi Capital Markets, Inc."
+   ],
+   "id": "sec_form4:0001214659-26-015849:P",
+   "kind": "achat_initie",
+   "notes": [
+    "Déclaré en retard : 3 jours ouvrables après la transaction (limite légale : 2)."
+   ],
+   "occurred_on": "2026-12-23",
+   "official_id": "0001214659-26-015849:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/102109/000121465926015849/0001214659-26-015849-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-28",
+   "sha256": "fd16c774df8662ac9c7450def02123d95f4c2ff2eeab4d41bb873f6450da4449",
+   "source": "sec_form4",
+   "tickers": [
+    "DCM"
+   ],
+   "title": "AULT MILTON C III (administrateur) achète 6 880 actions de DeFi Capital Markets, Inc."
+  },
   "sec_form4:0001223192-26-000008:P": {
    "amount_max": 31941.75,
    "amount_min": 31941.75,
@@ -17215,6 +18144,85 @@
    ],
    "title": "Siokas Grigorios (Chief Executive Officer) achète 36 585 actions de Cosmos Health Inc."
   },
+  "sec_form4:0001482541-26-000105:P": {
+   "amount_max": 99974.26,
+   "amount_min": 99974.26,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-23T10:15:43+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 36630.0,
+    "automatique": null,
+    "bourse": "Nasdaq",
+    "cik_emetteur": "0001482541",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 2.7293,
+    "proprietaires_cik": [
+     "1555327"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "BNC",
+    "symboles_sec": [
+     "BNC",
+     "BNCWW",
+     "BNCWZ"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 36630.0,
+      "apres": 36630.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-22",
+      "hors_bourse": null,
+      "prix": 2.7293,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "Scaramucci Anthony",
+    "BNB Standard Corp"
+   ],
+   "id": "sec_form4:0001482541-26-000105:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-22",
+   "official_id": "0001482541-26-000105:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000105/0001482541-26-000105-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-22",
+   "sha256": "b77e244533c040496cda30c85837b3fc09962db495b64acf40480b31fe091793",
+   "source": "sec_form4",
+   "tickers": [
+    "BNC"
+   ],
+   "title": "Scaramucci Anthony (administrateur) achète 36 630 actions de BNB Standard Corp"
+  },
   "sec_form4:0001493152-26-051917:P": {
    "amount_max": 25003.0,
    "amount_min": 25003.0,
@@ -18410,6 +19418,85 @@
    ],
    "title": "JohnBull Kathryn M. (CEO and President) achète 35 000 actions de DLH Holdings Corp."
   },
+  "sec_form4:0001628280-26-081327:P": {
+   "amount_max": 113962.2,
+   "amount_min": 113962.2,
+   "badge": "officiel",
+   "category": "compagnies",
+   "checks": {
+    "champs_requis": true,
+    "code_achat_ou_vente_reel": true,
+    "dates_coherentes": true,
+    "dates_transaction_valides": true,
+    "domaine_officiel": true,
+    "empreinte": true,
+    "montant_coherent": true,
+    "montant_plausible": true,
+    "montant_recalcule": true,
+    "prix_et_actions_positifs": true,
+    "prix_plausible": true,
+    "source_connue": true,
+    "source_officielle": true,
+    "symbole_conforme_sec": true,
+    "symboles_valides": true
+   },
+   "collected_at": "2026-12-29T04:15:34+00:00",
+   "confirmations": [],
+   "currency": "USD",
+   "data": {
+    "actions": 3000.0,
+    "automatique": null,
+    "bourse": "NYSE",
+    "cik_emetteur": "0001533615",
+    "hors_bourse": null,
+    "plan_10b5_1": false,
+    "prix_moyen": 37.9874,
+    "proprietaires_cik": [
+     "1234375"
+    ],
+    "roles": [
+     "administrateur"
+    ],
+    "symbole_declare": "XRN",
+    "symboles_sec": [
+     "XRN",
+     "XRN-PA",
+     "XRN-PB"
+    ],
+    "transactions": [
+     {
+      "acquis_cede": "A",
+      "actions": 3000.0,
+      "apres": 6060.0,
+      "automatique": null,
+      "code": "P",
+      "date": "2026-12-28",
+      "hors_bourse": null,
+      "prix": 37.9874,
+      "titre_valeur": "Common Stock"
+     }
+    ]
+   },
+   "direction": 1,
+   "entities": [
+    "HAWKINS PHILIP L",
+    "Chiron Real Estate Inc."
+   ],
+   "id": "sec_form4:0001628280-26-081327:P",
+   "kind": "achat_initie",
+   "notes": [],
+   "occurred_on": "2026-12-28",
+   "official_id": "0001628280-26-081327:P",
+   "official_url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026081327/0001628280-26-081327-index.htm",
+   "parser_version": "sec-8",
+   "published_on": "2026-12-28",
+   "sha256": "f299a6f1624d593ddc83011d4fa91a085cec57a667f35e4547a7b1daf3b580b3",
+   "source": "sec_form4",
+   "tickers": [
+    "XRN"
+   ],
+   "title": "HAWKINS PHILIP L (administrateur) achète 3 000 actions de Chiron Real Estate Inc."
+  },
   "sec_form4:0001654954-26-010797:P": {
    "amount_max": 66125.0,
    "amount_min": 66125.0,
@@ -18486,160 +19573,6 @@
     "IE"
    ],
    "title": "Neeser Jordan (Chief Financial Officer) achète 11 500 actions de Ivanhoe Electric Inc."
-  },
-  "sec_form4:0001672688-26-000160:P": {
-   "amount_max": 356500.0,
-   "amount_min": 356500.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-12-17T10:00:16+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 50000.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001672688",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 7.13,
-    "proprietaires_cik": [
-     "1978991"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "ABSI",
-    "symboles_sec": [
-     "ABSI"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 50000.0,
-      "apres": 123420.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-12-16",
-      "hors_bourse": null,
-      "prix": 7.13,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "VAN HOUTEN FRANS",
-    "Absci Corp"
-   ],
-   "id": "sec_form4:0001672688-26-000160:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-12-16",
-   "official_id": "0001672688-26-000160:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000160/0001672688-26-000160-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-12-16",
-   "sha256": "f563cfd91bf20fcda9093db594b252b79ed7902fbe64c139b4b4b712822aa5c4",
-   "source": "sec_form4",
-   "tickers": [
-    "ABSI"
-   ],
-   "title": "VAN HOUTEN FRANS (administrateur) achète 50 000 actions de Absci Corp"
-  },
-  "sec_form4:0001672688-26-000162:P": {
-   "amount_max": 150832.8,
-   "amount_min": 150832.8,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-12-18T09:46:58+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 20949.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001672688",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 7.2,
-    "proprietaires_cik": [
-     "2001873"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "ABSI",
-    "symboles_sec": [
-     "ABSI"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 20949.0,
-      "apres": 263357.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-12-16",
-      "hors_bourse": null,
-      "prix": 7.2,
-      "titre_valeur": "Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Pangalos Menelas N",
-    "Absci Corp"
-   ],
-   "id": "sec_form4:0001672688-26-000162:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-12-16",
-   "official_id": "0001672688-26-000162:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000162/0001672688-26-000162-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-12-17",
-   "sha256": "97cf5244e4a76ebafdb542b31abb543633366291bce15187476c23e323b505e3",
-   "source": "sec_form4",
-   "tickers": [
-    "ABSI"
-   ],
-   "title": "Pangalos Menelas N (administrateur) achète 20 949 actions de Absci Corp"
   },
   "sec_form4:0001709630-26-000007:P": {
    "amount_max": 4522000.0,
@@ -19993,7 +20926,7 @@
    "title": "Expro Ltd : nouveau programme de rachat d'actions, jusqu'à 100 M$"
   }
  },
- "genere_a": "2026-12-29T00:47:04+00:00",
+ "genere_a": "2026-12-29T04:15:16+00:00",
  "hausse": [
   {
    "bonus": {
@@ -20018,17 +20951,32 @@
      "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
     }
    ],
-   "depot_recent": "2026-12-23",
+   "depot_recent": "2026-12-28",
    "depuis": "2026-12-24T10:31:37+00:00",
-   "derniere_info": "2026-12-23",
+   "derniere_info": "2026-12-28",
    "groupes": [
     {
      "famille": "inities",
      "infos": [
       {
-       "age": 5,
+       "age": 0,
        "base": 2.0,
        "compte": true,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ]
+       ],
+       "id": "sec_form4:0001046179-26-000886:P",
+       "points": 3.5,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      },
+      {
+       "age": 5,
+       "base": 2.0,
+       "compte": false,
        "facteurs": [
         [
          "Groupe d'achats",
@@ -20096,7 +21044,7 @@
        "temps": 0.281
       }
      ],
-     "points": 3.12,
+     "points": 3.5,
      "sens": 1
     },
     {
@@ -20167,11 +21115,11 @@
    "moins": 0.0,
    "nom": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
    "note10": 10.0,
-   "note10_sans_bonus": 8.8,
+   "note10_sans_bonus": 9.2,
    "note10_sans_taille": 10.0,
-   "plus": 6.91,
-   "recent": false,
-   "score": 6.91,
+   "plus": 7.48,
+   "recent": true,
+   "score": 7.48,
    "symbole": "TSM",
    "taille": {
     "raison": "compagnie étrangère ou sans rapports américains (10-K, 10-Q) : ses titres cotés aux États-Unis peuvent valoir plusieurs actions",
@@ -21363,6 +22311,103 @@
    },
    "contexte": [
     {
+     "id": "sec_13dg:0000921895-26-003354",
+     "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
+    },
+    {
+     "id": "sec_8k:0001482541-26-000103",
+     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
+    }
+   ],
+   "depot_recent": "2026-12-22",
+   "depuis": "2026-12-29T04:15:16+00:00",
+   "derniere_info": "2026-12-28",
+   "groupes": [
+    {
+     "famille": "inities",
+     "infos": [
+      {
+       "age": 6,
+       "base": 2.0,
+       "compte": true,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001482541-26-000105:P",
+       "points": 4.57,
+       "regle": "achat_dirigeant",
+       "temps": 0.871
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Seulement un actionnaire de 10 %",
+         0.5
+        ],
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0000921895-26-003399:P",
+       "points": 2.62,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
+      }
+     ],
+     "points": 4.57,
+     "sens": 1
+    }
+   ],
+   "moins": 0.0,
+   "nom": "BNB Standard Corp",
+   "note10": 8.8,
+   "note10_sans_bonus": 8.8,
+   "note10_sans_taille": 7.5,
+   "plus": 4.57,
+   "recent": false,
+   "score": 4.57,
+   "symbole": "BNC",
+   "taille": {
+    "actions": [
+     48774444,
+     "2026-12-10"
+    ],
+    "prix": [
+     "20261130",
+     3.08
+    ],
+    "seuils": {
+     "mois": "202610",
+     "p30": 1918.79,
+     "p70": 12224.06
+    },
+    "source_actions": "frames",
+    "taille": "petite",
+    "valeur_m": 150.2
+   }
+  },
+  {
+   "bonus": {
+    "moins": 1.0,
+    "plus": 1.0
+   },
+   "contexte": [
+    {
      "id": "sec_13dg:0000906304-26-000183",
      "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
     }
@@ -21485,7 +22530,7 @@
    ],
    "depot_recent": "2026-12-04",
    "depuis": "2026-12-05T03:41:04+00:00",
-   "derniere_info": "2026-12-04",
+   "derniere_info": "2026-12-28",
    "groupes": [
     {
      "famille": "inities",
@@ -21550,6 +22595,21 @@
        "points": 3.02,
        "regle": "achat_dirigeant",
        "temps": 0.574
+      },
+      {
+       "age": 0,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001628280-26-081327:P",
+       "points": 3.0,
+       "regle": "achat_dirigeant",
+       "temps": 1.0
       }
      ],
      "points": 4.52,
@@ -22091,90 +23151,6 @@
     "source_actions": "frames",
     "taille": "petite",
     "valeur_m": 224.4
-   }
-  },
-  {
-   "bonus": {
-    "moins": 1.0,
-    "plus": 1.0
-   },
-   "contexte": [],
-   "depot_recent": "2026-12-17",
-   "depuis": "2026-12-18T09:44:36+00:00",
-   "derniere_info": "2026-12-17",
-   "groupes": [
-    {
-     "famille": "inities",
-     "infos": [
-      {
-       "age": 11,
-       "base": 2.0,
-       "compte": true,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001672688-26-000162:P",
-       "points": 4.07,
-       "regle": "achat_dirigeant",
-       "temps": 0.776
-      },
-      {
-       "age": 12,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001672688-26-000160:P",
-       "points": 3.98,
-       "regle": "achat_dirigeant",
-       "temps": 0.758
-      }
-     ],
-     "points": 4.07,
-     "sens": 1
-    }
-   ],
-   "moins": 0.0,
-   "nom": "Absci Corp",
-   "note10": 8.4,
-   "note10_sans_bonus": 8.4,
-   "note10_sans_taille": 7.3,
-   "plus": 4.07,
-   "recent": false,
-   "score": 4.07,
-   "symbole": "ABSI",
-   "taille": {
-    "actions": [
-     172745810,
-     "2026-10-30"
-    ],
-    "prix": [
-     "20261124",
-     8.48
-    ],
-    "seuils": {
-     "mois": "202610",
-     "p30": 1918.79,
-     "p70": 12224.06
-    },
-    "source_actions": "frames",
-    "taille": "petite",
-    "valeur_m": 1464.9
    }
   }
  ],

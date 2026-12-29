@@ -1,5 +1,5 @@
 {
- "genere_a": "2026-12-29T00:47:04+00:00",
+ "genere_a": "2026-12-29T04:15:16+00:00",
  "horizons": {
   "30": "1 mois",
   "7": "1 semaine"
@@ -11128,6 +11128,117 @@
    "symbole": "TSM",
    "taille": null,
    "vue": "2026-12-28"
+  },
+  {
+   "depart": {
+    "attendu_vers": "2027-01-15",
+    "statut": "en_attente"
+   },
+   "entree": "2026-12-29T04:15:16+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "horizons": {
+    "30": {
+     "attendu_vers": "2027-01-15",
+     "statut": "en_attente"
+    },
+    "7": {
+     "attendu_vers": "2027-01-15",
+     "statut": "en_attente"
+    }
+   },
+   "methode": "score-9",
+   "nom": "Abacus Global Management, Inc.",
+   "note10": 0.8,
+   "note10_sans_bonus": 0.8,
+   "note10_sans_taille": 0.8,
+   "sens": "baisse",
+   "signaux": [
+    {
+     "facteurs": [],
+     "famille": "compagnie",
+     "regle": "etats_financiers",
+     "sens": -1
+    }
+   ],
+   "symbole": "ABX",
+   "taille": "petite",
+   "vue": "2026-12-28"
+  },
+  {
+   "depart": {
+    "attendu_vers": "2027-01-15",
+    "statut": "en_attente"
+   },
+   "entree": "2026-12-29T04:15:16+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "horizons": {
+    "30": {
+     "attendu_vers": "2027-01-15",
+     "statut": "en_attente"
+    },
+    "7": {
+     "attendu_vers": "2027-01-15",
+     "statut": "en_attente"
+    }
+   },
+   "methode": "score-9",
+   "nom": "CID Holdco, Inc.",
+   "note10": 0.8,
+   "note10_sans_bonus": 0.8,
+   "note10_sans_taille": 0.8,
+   "sens": "baisse",
+   "signaux": [
+    {
+     "facteurs": [],
+     "famille": "compagnie",
+     "regle": "faillite",
+     "sens": -1
+    }
+   ],
+   "symbole": "DAIC",
+   "taille": "petite",
+   "vue": "2026-12-28"
+  },
+  {
+   "depart": {
+    "attendu_vers": "2027-01-15",
+    "statut": "en_attente"
+   },
+   "entree": "2026-12-29T04:15:16+00:00",
+   "grace_a_la_taille": false,
+   "grace_au_bonus": false,
+   "horizons": {
+    "30": {
+     "attendu_vers": "2027-01-15",
+     "statut": "en_attente"
+    },
+    "7": {
+     "attendu_vers": "2027-01-15",
+     "statut": "en_attente"
+    }
+   },
+   "methode": "score-9",
+   "nom": "BNB Standard Corp",
+   "note10": 8.8,
+   "note10_sans_bonus": 8.8,
+   "note10_sans_taille": 7.5,
+   "sens": "hausse",
+   "signaux": [
+    {
+     "facteurs": [
+      "Groupe d'achats",
+      "Petite compagnie"
+     ],
+     "famille": "inities",
+     "regle": "achat_dirigeant",
+     "sens": 1
+    }
+   ],
+   "symbole": "BNC",
+   "taille": "petite",
+   "vue": "2026-12-28"
   }
  ],
  "methode": [
@@ -11153,7 +11264,7 @@
      "ecart_moyen": -0.0931,
      "mesurees": 7
     },
-    "entrees": 22,
+    "entrees": 23,
     "libelle": "États financiers passés à ne plus croire (8-K, point 4.02)"
    },
    "regle:faillite": {
@@ -11167,7 +11278,7 @@
      "ecart_moyen": -0.2532,
      "mesurees": 1
     },
-    "entrees": 9,
+    "entrees": 10,
     "libelle": "Faillite ou mise sous séquestre (8-K, point 1.03)"
    },
    "regle:sec_suspension": {
@@ -11223,7 +11334,7 @@
      "ecart_moyen": -0.2094,
      "mesurees": 4
     },
-    "entrees": 23,
+    "entrees": 25,
     "libelle": "Petite compagnie (sous le 30e centile du NYSE)"
    }
   },
@@ -11239,7 +11350,7 @@
      "ecart_moyen": -0.0209,
      "mesurees": 14
     },
-    "entrees": 94,
+    "entrees": 95,
     "libelle": "Groupe d'achats"
    },
    "facteur:PDG, directeur financier ou président du conseil": {
@@ -11309,7 +11420,7 @@
      "ecart_moyen": -0.0287,
      "mesurees": 30
     },
-    "entrees": 142,
+    "entrees": 143,
     "libelle": "Achat d'actions par un dirigeant ou un administrateur"
    },
    "regle:achat_elu": {
@@ -11407,7 +11518,7 @@
      "ecart_moyen": -0.0324,
      "mesurees": 17
     },
-    "entrees": 98,
+    "entrees": 99,
     "libelle": "Petite compagnie (sous le 30e centile du NYSE)"
    }
   },
@@ -11419,13 +11530,13 @@
   "baisse_30": {
    "battu": 3,
    "ecart_moyen": -0.3742,
-   "en_attente": 21,
+   "en_attente": 23,
    "mesurees": 3
   },
   "baisse_7": {
    "battu": 6,
    "ecart_moyen": -0.1131,
-   "en_attente": 14,
+   "en_attente": 16,
    "mesurees": 8
   },
   "ecartee_30": {
@@ -11443,13 +11554,13 @@
   "hausse_30": {
    "battu": 7,
    "ecart_moyen": -0.1299,
-   "en_attente": 78,
+   "en_attente": 79,
    "mesurees": 18
   },
   "hausse_7": {
    "battu": 10,
    "ecart_moyen": -0.0244,
-   "en_attente": 45,
+   "en_attente": 46,
    "mesurees": 36
   }
  }
