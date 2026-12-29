@@ -891,6 +891,75 @@
   "title": "Contrat fédéral américain de 547,8 M$ : HUNTINGTON INGALLS INCORPORATED (Défense)"
  },
  {
+  "amount_max": 15000.0,
+  "amount_min": 1001.0,
+  "badge": "officiel",
+  "category": "politiciens",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "dates_transactions_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lecture_complete": true,
+   "montant_coherent": true,
+   "montants_officiels": true,
+   "nom_coherent_avec_symbole": true,
+   "recoupements_index_document": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_cote_sec": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-29T20:59:30+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "chambre": "chambre",
+   "circonscription": "OH02",
+   "elu": "David J. Taylor",
+   "lecture_complete": true,
+   "nom_sec": "Marathon Petroleum Corp",
+   "rapport": "20038113",
+   "recoupements": {
+    "circonscription": true,
+    "nom": true,
+    "numero": true
+   },
+   "transactions": [
+    {
+     "actif": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
+     "avis": "2026-12-24",
+     "date": "2026-12-21",
+     "description": null,
+     "montant": "$1,001 - $15,000",
+     "partielle": false,
+     "proprietaire": "",
+     "type_officiel": "P"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "David J. Taylor",
+   "Marathon Petroleum Corp"
+  ],
+  "id": "chambre_ptr:20038113:MPC:P",
+  "kind": "achat_elu",
+  "notes": [],
+  "occurred_on": "2026-12-21",
+  "official_id": "20038113:MPC:P",
+  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
+  "parser_version": "elus-1",
+  "published_on": "2026-12-28",
+  "sha256": "06c0dbfd86e5393bb4072b83c886240ad58854805828a8f74cf014cfdee10fa1",
+  "source": "chambre_ptr",
+  "tickers": [
+   "MPC"
+  ],
+  "title": "David J. Taylor (Chambre, OH02) achète MPC"
+ },
+ {
   "amount_max": 50000000.0,
   "amount_min": 50000000.0,
   "badge": "officiel",
@@ -20436,6 +20505,42 @@
   "title": "Contrat fédéral américain de 336,9 M$ : BAE SYSTEMS INFORMATION & ELECTRONIC SYSTEMS INTEGRATION INC (Défense)"
  },
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "communique_officiel": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-29T20:59:21+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "titre_officiel": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny"
+  },
+  "direction": 0,
+  "entities": [],
+  "id": "doj_antitrust:justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
+  "kind": "antitrust",
+  "notes": [],
+  "occurred_on": "2026-12-22",
+  "official_id": "justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
+  "official_url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
+  "parser_version": "doj-1",
+  "published_on": "2026-12-22",
+  "sha256": "edea3161e91efbb6b443bb89407fc89e307a0ff00fed137a3e1b9458d1558de5",
+  "source": "doj_antitrust",
+  "tickers": [],
+  "title": "Antitrust (ministère de la Justice) : Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny"
+ },
+ {
   "amount_max": 100000.0,
   "amount_min": 30002.0,
   "badge": "officiel",
@@ -34202,87 +34307,6 @@
    "TDG"
   ],
   "title": "Lucia Kay Ms McBath (Chambre, GA07) achète TDG (2 transactions) — conjoint·e"
- },
- {
-  "amount_max": 30000.0,
-  "amount_min": 2002.0,
-  "badge": "officiel",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": true,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-23T17:51:36+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "GA07",
-   "elu": "Lucia Kay Ms McBath",
-   "lecture_complete": true,
-   "nom_sec": "AT&T INC.",
-   "rapport": "20035402",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "AT&T Inc. (T) [ST]",
-     "avis": "2023-07-31",
-     "date": "2023-07-19",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    },
-    {
-     "actif": "AT&T Inc. (T) [ST]",
-     "avis": "2020-04-30",
-     "date": "2020-04-16",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": true,
-     "proprietaire": "SP",
-     "type_officiel": "S (partial)"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Lucia Kay Ms McBath",
-   "AT&T INC."
-  ],
-  "id": "chambre_ptr:20035402:T:S",
-  "kind": "vente_elu",
-  "notes": [
-   "Déclaré en retard : plus de 45 jours après la transaction (limite de la loi STOCK Act)."
-  ],
-  "occurred_on": "2020-04-16",
-  "official_id": "20035402:T:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-12-22",
-  "sha256": "39c956189b8ddbfe4c18b38e8e635d4553d41e55687ed3403f2ef6ec7ba9408e",
-  "source": "chambre_ptr",
-  "tickers": [
-   "T"
-  ],
-  "title": "Lucia Kay Ms McBath (Chambre, GA07) vend T (2 transactions) — conjoint·e"
  },
  {
   "amount_max": null,
@@ -59844,70 +59868,6 @@
   "source": "nouvelles_defense_ca",
   "tickers": [],
   "title": "Décès d’un cinquième membre des Forces armées canadiennes à la suite de l’incident survenu à la Base des Forces canadiennes Wainwright"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "approbation_originale": true,
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lettre_officielle": true,
-   "nouvelle_molecule": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-15T08:45:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "anciennes_empreintes": [
-    "e1183e7fd56d71cf7e759f4fdf346b1e2e17a9583591d64a47193ba5ee436fbf"
-   ],
-   "application": "BLA761488",
-   "classe": "TYPE 1",
-   "compagnie": "Alexion Pharmaceuticals Inc.",
-   "date": "20261113",
-   "fabricant": "Alexion Pharmaceuticals Inc.",
-   "ingredients": [
-    "GEFURULIMAB-GAKS"
-   ],
-   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761488Orig1s000ltr.pdf",
-   "marques": [
-    "KLYGEFA"
-   ],
-   "numero_soumission": "1",
-   "orphelin": true,
-   "priorite": "STANDARD",
-   "sponsor": "ALEXION PHARM",
-   "statut": "AP",
-   "type_soumission": "ORIG"
-  },
-  "direction": 1,
-  "entities": [
-   "Alexion Pharmaceuticals Inc."
-  ],
-  "id": "fda:BLA761488-ORIG-1",
-  "kind": "approbation_fda",
-  "notes": [
-   "Médicament orphelin : maladie rare.",
-   "Produit biologique.",
-   "Document modifié à la source depuis la 1re lecture."
-  ],
-  "occurred_on": "2026-11-13",
-  "official_id": "BLA761488-ORIG-1",
-  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761488",
-  "parser_version": "fda-1",
-  "published_on": "2026-11-13",
-  "sha256": "dae9dd6740689bd6697eae1be9562bb60a9d3f9162070fa9fe7de4b0ad2f48ee",
-  "source": "fda",
-  "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, KLYGEFA (gefurulimab-gaks), de Alexion Pharmaceuticals Inc."
  },
  {
   "amount_max": null,
