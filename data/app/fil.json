@@ -1,5 +1,356 @@
 [
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "champs_requis": true,
+   "date_d_envoi_lue": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_du_message": true,
+   "numero_csms": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "sujet_surtaxes": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-31T22:07:49+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "codes_9903": [
+    "9903.82.27"
+   ],
+   "details": [
+    [
+     "Message",
+     "CSMS # 70789607"
+    ],
+    [
+     "Envoyé",
+     "31 décembre 2026 à 16 h 46 (heure de New York)"
+    ],
+    [
+     "Proclamations citées",
+     "11021"
+    ],
+    [
+     "Numéros du tarif cités (chapitre 99)",
+     "9903.82.27"
+    ],
+    [
+     "Extrait",
+     "This message provides guidance regarding the implementation of Section 232 duties on imports of refined copper products, pursuant to Presidential Proclamation issued on December 30, 2026. […]"
+    ]
+   ],
+   "envoye_le": "2026-12-31T16:46:31-05:00",
+   "extrait": "This message provides guidance regarding the implementation of Section 232 duties on imports of refined copper products, pursuant to Presidential Proclamation issued on December 30, 2026. […]",
+   "guid": "70789607",
+   "numero": "70789607",
+   "proclamations": [
+    "11021"
+   ],
+   "titre_officiel": "GUIDANCE: Section 232 Duties on Imports of Refined Copper Products"
+  },
+  "direction": 0,
+  "entities": [
+   "U.S. Customs and Border Protection"
+  ],
+  "id": "tarifs:70789607",
+  "kind": "directive_douane",
+  "notes": [
+   "Directive de la douane : elle applique une décision officielle (proclamation, avis au Registre fédéral) sans la remplacer."
+  ],
+  "occurred_on": "2026-12-31",
+  "official_id": "70789607",
+  "official_url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43829e7",
+  "parser_version": "douane-1",
+  "published_on": "2026-12-31",
+  "sha256": "09f776fc4e98e992669d545fd2f50dc6699927e9b508034d89b7f3db25c6305e",
+  "source": "tarifs",
+  "tickers": [],
+  "title": "Douane américaine : GUIDANCE: Section 232 Duties on Imports of Refined Copper Products"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-31T22:07:34+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-ouvre-une-enquete-definitive-de-dommage--gobelets-et-contenants-en-carton-provenant-de-la-chine.html",
+   "ministere": "Tribunal canadien du commerce extérieur",
+   "mis_a_jour": "2026-12-31T16:10:00-05:00",
+   "resume": "Le Tribunal canadien du commerce extérieur a ouvert aujourd’hui une enquête (NQ-2026-007) en vue de déterminer si le dumping et le subventionnement de gobelets et contenants en carton, originaires ou exportés de la Chine, ont causé un dommage ou un retard, ou menacent de causer un dommage. L’enquête définitive de dommage a été ouverte à la suite d’un avis reçu de l’Agence des services frontaliers du Canada selon lequel des décisions provisoires avaient été rendues concernant le dumping et le subventionnement des marchandises susmentionnées.",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Tribunal canadien du commerce extérieur"
+  ],
+  "id": "nouvelles_eco_ca:tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-ouvre-une-enquete-definitive-de-dommage--gobelets-et-contenants-en-carton-provenant-de-la-chine.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-31",
+  "official_id": "tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-ouvre-une-enquete-definitive-de-dommage--gobelets-et-contenants-en-carton-provenant-de-la-chine.html",
+  "official_url": "https://www.canada.ca/fr/tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-ouvre-une-enquete-definitive-de-dommage--gobelets-et-contenants-en-carton-provenant-de-la-chine.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-31",
+  "sha256": "3e840ccf31308f8ff6410792ee9df7c7f50cf1646342800bf7cb8e5fe6a3aa5e",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Le Tribunal ouvre une enquête définitive de dommage — Gobelets et contenants en carton provenant de la Chine"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-31T22:07:34+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-ouvre-une-enquete--portes-interieures-en-bois-provenant-de-la-chine.html",
+   "ministere": "Tribunal canadien du commerce extérieur",
+   "mis_a_jour": "2026-12-31T16:10:30-05:00",
+   "resume": "Le Tribunal canadien du commerce extérieur a ouvert aujourd’hui une enquête préliminaire de dommage (PI-2026-007) à l’égard d’une plainte déposée par Masonite International ULC, de Vancouver (Colombie-Britannique), et JELD-WEN of Canada Ltd., de Mississauga (Ontario), selon laquelle elles ont subi un dommage causé par le dumping et le subventionnement de portes intérieures en bois provenant de la Chine. Le Tribunal est tenu d’enquêter en vertu de la Loi sur les mesures spéciales d’importation (LMSI) étant donné l’ouverture d’enquêtes de dumping et de subventionnement par l’Agence des services frontaliers du Canada (ASFC).",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Tribunal canadien du commerce extérieur"
+  ],
+  "id": "nouvelles_eco_ca:tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-ouvre-une-enquete--portes-interieures-en-bois-provenant-de-la-chine.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-31",
+  "official_id": "tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-ouvre-une-enquete--portes-interieures-en-bois-provenant-de-la-chine.html",
+  "official_url": "https://www.canada.ca/fr/tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-ouvre-une-enquete--portes-interieures-en-bois-provenant-de-la-chine.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-31",
+  "sha256": "562fe782d8722672db1d5a7f56cc85a2d90f42205a64bdf98b58c4ce22d610d4",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Le Tribunal ouvre une enquête — Portes intérieures en bois provenant de la Chine"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "canada",
+  "checks": {
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_identique_au_fil": true,
+   "lien_ministere_coherent": true,
+   "ministere_reconnu": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "type_communique": true
+  },
+  "collected_at": "2026-12-31T22:07:34+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "id_fil": "https://www.canada.ca/fr/tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-conclut-au-dommage--certains-rayonnages-en-acier-provenant-de-la-chine.html",
+   "ministere": "Tribunal canadien du commerce extérieur",
+   "mis_a_jour": "2026-12-31T16:10:47-05:00",
+   "resume": "À la suite de l’enquête (NQ-2026-005) menée par le Tribunal canadien du commerce extérieur, le Tribunal a conclu aujourd’hui que le dumping et le subventionnement de certains rayonnages en acier, originaires ou exportés de la République populaire de Chine, ont causé un dommage à la branche de production nationale. Des droits antidumping et compensateurs seront donc imposés par l’Agence des services frontaliers du Canada. Les parties plaignantes dans cette affaire étaient Arpac Storage Systems Corporation de Delta (British Columbia), Etalex Inc. de Saint-Bruno-de-Montarville (Québec), Industries Cresswell Inc. de Granby (Québec), The Econo-Rack Group (2015) Inc. de Oakville (Ontario) et North American Steel Equipment Inc. de Whitby (Ontario).",
+   "type": "communiqués de presse"
+  },
+  "direction": 0,
+  "entities": [
+   "Tribunal canadien du commerce extérieur"
+  ],
+  "id": "nouvelles_eco_ca:tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-conclut-au-dommage--certains-rayonnages-en-acier-provenant-de-la-chine.html",
+  "kind": "nouvelle_officielle",
+  "notes": [],
+  "occurred_on": "2026-12-31",
+  "official_id": "tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-conclut-au-dommage--certains-rayonnages-en-acier-provenant-de-la-chine.html",
+  "official_url": "https://www.canada.ca/fr/tribunal-commerce-exterieur/nouvelles/2026/12/le-tribunal-conclut-au-dommage--certains-rayonnages-en-acier-provenant-de-la-chine.html",
+  "parser_version": "canada-1",
+  "published_on": "2026-12-31",
+  "sha256": "d1ebde23e53b06a970a0ebf8b789a8d3b7013b349f2095e92b5e69ac07941733",
+  "source": "nouvelles_eco_ca",
+  "tickers": [],
+  "title": "Le Tribunal conclut au dommage — Certains rayonnages en acier provenant de la Chine"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "categorie_officielle_reconnue": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_d_une_action_presidentielle": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_officiel_lu": true
+  },
+  "collected_at": "2026-12-31T22:07:21+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "categories": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "guid": "",
+   "resume": "A PROCLAMATION It is important that this proclamation be signed in that our Trade Deficit with Canada is 90 Billion Dollars, and rising. Many companies are coming back into our Country because of the TARIFFS. They’re building in Ohio, Michigan, Alabama, Georgia, South Carolina, North Carolina, Kansas, Missouri, Nebraska, and numerous other States. Without the TARIFFS, they would immediately stop building, and we would continue to lose 90 Billion Dollars. TARIFFS have brought our Businesses back! Many years ago, they left the U.S.A. We had 100 percent of the automobile business. We’ve lost 58 p",
+   "sorte": "proclamation",
+   "titre_officiel": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States"
+  },
+  "direction": 0,
+  "entities": [
+   "The White House"
+  ],
+  "id": "maison_blanche:2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states",
+  "kind": "proclamation",
+  "notes": [],
+  "occurred_on": "2026-12-31",
+  "official_id": "2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states",
+  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+  "parser_version": "maison-blanche-1",
+  "published_on": "2026-12-31",
+  "sha256": "898ad22f997ef877dd93719874900a24d7f713449ff596b49f864c361cdf1670",
+  "source": "maison_blanche",
+  "tickers": [],
+  "title": "Proclamation présidentielle : Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "categorie_officielle_reconnue": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_d_une_action_presidentielle": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_officiel_lu": true
+  },
+  "collected_at": "2026-12-31T22:07:21+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "categories": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "guid": "",
+   "resume": "THE SECRETARY OF STATE THE DIRECTOR OF NATIONAL INTELLIGENCE THE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS THE DIRECTOR OF THE CENTRAL INTELLIGENCE AGENCY SUBJECT: Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime By the authority vested in me as President by the Constitution and the laws of the United States of America, I hereby direct: Section 1. Background. For decades, the Communist regime of the Government of Cuba has waged a sustained campaign of subversion against the United States. Under ",
+   "sorte": "memorandum",
+   "titre_officiel": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime"
+  },
+  "direction": 0,
+  "entities": [
+   "The White House"
+  ],
+  "id": "maison_blanche:2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime",
+  "kind": "memorandum",
+  "notes": [],
+  "occurred_on": "2026-12-31",
+  "official_id": "2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime",
+  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+  "parser_version": "maison-blanche-1",
+  "published_on": "2026-12-31",
+  "sha256": "6038614e20325860294c69c86f252a54493b4ebd629006918c3bdd824254e76f",
+  "source": "maison_blanche",
+  "tickers": [],
+  "title": "Mémorandum présidentiel : Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime"
+ },
+ {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "officiel",
+  "category": "gouvernement",
+  "checks": {
+   "categorie_officielle_reconnue": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "lien_d_une_action_presidentielle": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true,
+   "texte_officiel_lu": true
+  },
+  "collected_at": "2026-12-31T22:07:21+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "categories": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "guid": "",
+   "resume": "A PROCLAMATION 1. The United States pioneered modern automobile manufacturing and built the world’s most formidable automotive industrial base. American automotive manufacturing has been a cornerstone of our economic strength, technological leadership, and national security. The ability to manufacture automobiles and automobile parts domestically is essential not only to American economic prosperity and employment, but also to maintaining the industrial capacity, skilled workforce, advanced technologies, and critical supply chains necessary to support our national defense. The automotive indus",
+   "sorte": "proclamation",
+   "titre_officiel": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States"
+  },
+  "direction": 0,
+  "entities": [
+   "The White House"
+  ],
+  "id": "maison_blanche:2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states",
+  "kind": "proclamation",
+  "notes": [],
+  "occurred_on": "2026-12-31",
+  "official_id": "2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states",
+  "official_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+  "parser_version": "maison-blanche-1",
+  "published_on": "2026-12-31",
+  "sha256": "68246e3ac7ce5288b541c9249a09f3a20ce98704c722c0c9205ce19428b8d780",
+  "source": "maison_blanche",
+  "tickers": [],
+  "title": "Proclamation présidentielle : Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States"
+ },
+ {
   "amount_max": 168618805.35,
   "amount_min": 168618805.35,
   "badge": "officiel",
@@ -52576,186 +52927,6 @@
   "amount_max": null,
   "amount_min": null,
   "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "etape_datee": true,
-   "lien_legisinfo": true,
-   "projet_du_gouvernement": true,
-   "sanction_confirmee": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T21:40:40+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "champ": "PassedHouseSecondReadingDateTime",
-   "cle": "chambre-2",
-   "date_officielle": "2026-12-04T07:40:00.41-05:00",
-   "details": [
-    [
-     "Projet de loi",
-     "S-3"
-    ],
-    [
-     "Titre",
-     "Loi modifiant la Loi sur les poids et mesures, la Loi sur l’inspection de l’électricité et du gaz, le Règlement sur les poids et mesures et le Règlement sur l’inspection de l’électricité et du gaz"
-    ],
-    [
-     "Étape",
-     "adopté en deuxième lecture à la Chambre des communes"
-    ],
-    [
-     "Où il en est",
-     "À l'examen en comité à la Chambre des communes"
-    ]
-   ],
-   "etape": "adopté en deuxième lecture à la Chambre des communes",
-   "numero": "S-3",
-   "sanction": false,
-   "session": "45-1",
-   "statut": "À l'examen en comité à la Chambre des communes",
-   "titre": "Loi modifiant la Loi sur les poids et mesures, la Loi sur l’inspection de l’électricité et du gaz, le Règlement sur les poids et mesures et le Règlement sur l’inspection de l’électricité et du gaz",
-   "titre_long": "Loi modifiant la Loi sur les poids et mesures, la Loi sur l’inspection de l’électricité et du gaz, le Règlement sur les poids et mesures et le Règlement sur l’inspection de l’électricité et du gaz",
-   "type": "Projet de loi émanant du gouvernement (Sénat)",
-   "type_en": "Senate Government Bill"
-  },
-  "direction": 0,
-  "entities": [
-   "Parlement du Canada"
-  ],
-  "id": "legisinfo:45-1:S-3:chambre-2",
-  "kind": "etape_projet_de_loi",
-  "notes": [],
-  "occurred_on": "2026-12-04",
-  "official_id": "45-1:S-3:chambre-2",
-  "official_url": "https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/s-3",
-  "parser_version": "legisinfo-1",
-  "published_on": "2026-12-04",
-  "sha256": "d835bccbd87e4743b8ec0f6f3b086ca701ed8f076af1ded004abf16cc0790144",
-  "source": "legisinfo",
-  "tickers": [],
-  "title": "Projet de loi S-3 (Loi modifiant la Loi sur les poids et mesures, la Loi sur l’inspection de l’électricité et du gaz, le Règlement sur les poids et mesures et le Règlement sur l’inspection de l’électricité et du gaz) : adopté en deuxième lecture à la Chambre des communes"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "indicateur_de_la_liste_officielle": true,
-   "lien_du_quotidien": true,
-   "resume_lu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T21:40:38+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "details": [
-    [
-     "Indicateur",
-     "Production des principales grandes cultures"
-    ],
-    [
-     "Période",
-     "novembre 2026"
-    ]
-   ],
-   "indicateur": "Production des principales grandes cultures",
-   "lien": "https://www.statcan.gc.ca/daily-quotidien/261204/dq261204b-fra.htm",
-   "liste_officielle": "https://www150.statcan.gc.ca/n1/dai-quo/cal1-fra.htm",
-   "mis_a_jour": "2026-12-04T08:30:00-05:00",
-   "periode": "novembre 2026",
-   "resume": "En 2026, les agriculteurs canadiens ont déclaré avoir produit davantage de maïs-grain, de soya et d'orge, mais moins de blé, de canola, d'avoine, de pois secs et de lentilles."
-  },
-  "direction": 0,
-  "entities": [
-   "Statistique Canada"
-  ],
-  "id": "statcan:261204/dq261204b",
-  "kind": "indicateur_principal",
-  "notes": [],
-  "occurred_on": "2026-12-04",
-  "official_id": "261204/dq261204b",
-  "official_url": "https://www.statcan.gc.ca/daily-quotidien/261204/dq261204b-fra.htm",
-  "parser_version": "statcan-1",
-  "published_on": "2026-12-04",
-  "sha256": "c541a56af06b11211f004c4bcba728b7993561d1c6ad2300b35c672e4678e8f6",
-  "source": "statcan",
-  "tickers": [],
-  "title": "Statistique Canada : Production des principales grandes cultures, novembre 2026"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "canada",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "indicateur_de_la_liste_officielle": true,
-   "lien_du_quotidien": true,
-   "resume_lu": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-04T21:40:38+00:00",
-  "confirmations": [],
-  "currency": "CAD",
-  "data": {
-   "details": [
-    [
-     "Indicateur",
-     "Enquête sur la population active"
-    ],
-    [
-     "Période",
-     "novembre 2026"
-    ]
-   ],
-   "indicateur": "Enquête sur la population active",
-   "lien": "https://www.statcan.gc.ca/daily-quotidien/261204/dq261204a-fra.htm",
-   "liste_officielle": "https://www150.statcan.gc.ca/n1/dai-quo/cal1-fra.htm",
-   "mis_a_jour": "2026-12-04T08:30:00-05:00",
-   "periode": "novembre 2026",
-   "resume": "L'emploi a augmenté légèrement en novembre (+24 000; +0,1 %) et le taux d'emploi était inchangé (60,5 %)."
-  },
-  "direction": 0,
-  "entities": [
-   "Statistique Canada"
-  ],
-  "id": "statcan:261204/dq261204a",
-  "kind": "indicateur_principal",
-  "notes": [],
-  "occurred_on": "2026-12-04",
-  "official_id": "261204/dq261204a",
-  "official_url": "https://www.statcan.gc.ca/daily-quotidien/261204/dq261204a-fra.htm",
-  "parser_version": "statcan-1",
-  "published_on": "2026-12-04",
-  "sha256": "fad5f39067d7be4c89536b2cb7e31bd9895d2b10c472b52860165fbdbd6ba923",
-  "source": "statcan",
-  "tickers": [],
-  "title": "Statistique Canada : Enquête sur la population active, novembre 2026"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
   "category": "militaire",
   "checks": {
    "champs_requis": true,
@@ -59643,226 +59814,6 @@
    "PASG"
   ],
   "title": "Passage BIO, Inc. : un 8-K dit que le gouvernement américain reçoit, détient ou revend des titres de la compagnie"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "champs_requis": true,
-   "communique_officiel": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-11-20T03:22:39+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "titre_officiel": "Justice Department’s Statement on the Closing of Its Investigation of NextEra’s Acquisition of Dominion"
-  },
-  "direction": 0,
-  "entities": [],
-  "id": "doj_antitrust:justice-departments-statement-closing-its-investigation-nexteras-acquisition-dominion",
-  "kind": "antitrust",
-  "notes": [],
-  "occurred_on": "2026-11-19",
-  "official_id": "justice-departments-statement-closing-its-investigation-nexteras-acquisition-dominion",
-  "official_url": "https://www.justice.gov/opa/pr/justice-departments-statement-closing-its-investigation-nexteras-acquisition-dominion",
-  "parser_version": "doj-1",
-  "published_on": "2026-11-19",
-  "sha256": "e0ca4ead9f3271b299d0a57eef62cc2c68c27a12d7e5285d1754db0506ad789c",
-  "source": "doj_antitrust",
-  "tickers": [],
-  "title": "Antitrust (ministère de la Justice) : Justice Department’s Statement on the Closing of Its Investigation of NextEra’s Acquisition of Dominion"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "action_officielle": true,
-   "champs_requis": true,
-   "date_de_l_adresse_concorde": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "liste_sdn_lue": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true,
-   "titre_et_liste_concordent": true
-  },
-  "collected_at": "2026-11-19T19:28:18+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "ajouts": {
-    "entités": 7,
-    "personnes": 17
-   },
-   "communiques": [
-    "CHART - 'Ndrangheta Operations in Canada - November 2026",
-    "CHART - Comanchero Outlaw Motorcycle Gang - November 2026",
-    "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia",
-    "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels"
-   ],
-   "retraits": 0,
-   "titre_officiel": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions"
-  },
-  "direction": 0,
-  "entities": [],
-  "id": "sanctions_us:20261119",
-  "kind": "sanctions",
-  "notes": [
-   "Communiqué du Trésor : CHART - 'Ndrangheta Operations in Canada - November 2026",
-   "Communiqué du Trésor : CHART - Comanchero Outlaw Motorcycle Gang - November 2026",
-   "Ajoutés à la liste des sanctions (SDN) : 17 personnes, 7 entités."
-  ],
-  "occurred_on": "2026-11-19",
-  "official_id": "20261119",
-  "official_url": "https://ofac.treasury.gov/recent-actions/20261119",
-  "parser_version": "ofac-1",
-  "published_on": "2026-11-19",
-  "sha256": "04d434a3c01eb63d50a5c47ff19eeb522d8ba952c97c730bdc21cdfca4679f56",
-  "source": "sanctions_us",
-  "tickers": [],
-  "title": "Sanctions américaines (OFAC) : Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "approbation_originale": true,
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lettre_officielle": true,
-   "nouvelle_molecule": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-15T08:45:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "anciennes_empreintes": [
-    "cc65d22dbbd5c56f34ef0ca3ef40a4ae6545c191f1be1d1faf752ba2018cf7ef"
-   ],
-   "application": "NDA221251",
-   "classe": "TYPE 1",
-   "compagnie": "Regeneron Pharmaceuticals, Inc",
-   "date": "20261118",
-   "fabricant": "Regeneron Pharmaceuticals, Inc",
-   "ingredients": [
-    "CEMDISIRAN SODIUM"
-   ],
-   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221251Orig1s000ltr.pdf",
-   "marques": [
-    "LIVSAYIS"
-   ],
-   "numero_soumission": "1",
-   "orphelin": true,
-   "priorite": "PRIORITY",
-   "sponsor": "REGENERON",
-   "statut": "AP",
-   "type_soumission": "ORIG"
-  },
-  "direction": 1,
-  "entities": [
-   "Regeneron Pharmaceuticals, Inc"
-  ],
-  "id": "fda:NDA221251-ORIG-1",
-  "kind": "approbation_fda",
-  "notes": [
-   "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important.",
-   "Médicament orphelin : maladie rare.",
-   "Document modifié à la source depuis la 1re lecture."
-  ],
-  "occurred_on": "2026-11-18",
-  "official_id": "NDA221251-ORIG-1",
-  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221251",
-  "parser_version": "fda-1",
-  "published_on": "2026-11-18",
-  "sha256": "cd835ff0d9ff1f9103a9cb1d8095018a0f7bf38418956cab84cc68daf61a737d",
-  "source": "fda",
-  "tickers": [
-   "REGN"
-  ],
-  "title": "FDA : nouveau médicament approuvé, LIVSAYIS (cemdisiran sodium), de Regeneron Pharmaceuticals, Inc"
- },
- {
-  "amount_max": null,
-  "amount_min": null,
-  "badge": "officiel",
-  "category": "gouvernement",
-  "checks": {
-   "approbation_originale": true,
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lettre_officielle": true,
-   "nouvelle_molecule": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-12-15T08:45:06+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "anciennes_empreintes": [
-    "064de5a6a58eeaf32afe77ec9565b30a6db0aadfaa073a46fad4b8f546873205"
-   ],
-   "application": "NDA221144",
-   "classe": "TYPE 1",
-   "compagnie": "Genzyme Corporation",
-   "date": "20261118",
-   "fabricant": "Genzyme Corporation",
-   "ingredients": [
-    "VENGLUSTAT MALATE"
-   ],
-   "lettre": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221144Orig1s000ltr.pdf",
-   "marques": [
-    "INFILBRAY"
-   ],
-   "numero_soumission": "1",
-   "orphelin": true,
-   "priorite": "PRIORITY",
-   "sponsor": "GENZYME SANOFI",
-   "statut": "AP",
-   "type_soumission": "ORIG"
-  },
-  "direction": 1,
-  "entities": [
-   "Genzyme Corporation"
-  ],
-  "id": "fda:NDA221144-ORIG-1",
-  "kind": "approbation_fda",
-  "notes": [
-   "Examen prioritaire : la FDA juge qu'il peut apporter un progrès important.",
-   "Médicament orphelin : maladie rare.",
-   "Document modifié à la source depuis la 1re lecture."
-  ],
-  "occurred_on": "2026-11-18",
-  "official_id": "NDA221144-ORIG-1",
-  "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221144",
-  "parser_version": "fda-1",
-  "published_on": "2026-11-18",
-  "sha256": "17f4ef03431911739eec97b6d2ad1414f593a1863394ec07810f51f66d239f0a",
-  "source": "fda",
-  "tickers": [],
-  "title": "FDA : nouveau médicament approuvé, INFILBRAY (venglustat malate), de Genzyme Corporation"
  },
  {
   "amount_max": null,
