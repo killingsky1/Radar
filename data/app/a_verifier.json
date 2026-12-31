@@ -1,5 +1,82 @@
 [
  {
+  "amount_max": 668331.0,
+  "amount_min": 668331.0,
+  "badge": "a_verifier",
+  "category": "compagnies",
+  "checks": {
+   "champs_requis": true,
+   "code_achat_ou_vente_reel": true,
+   "dates_coherentes": true,
+   "dates_transaction_valides": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "montant_coherent": true,
+   "montant_plausible": true,
+   "montant_recalcule": true,
+   "prix_et_actions_positifs": true,
+   "prix_plausible": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symbole_conforme_sec": false,
+   "symboles_valides": true
+  },
+  "collected_at": "2026-12-31T11:09:18+00:00",
+  "confirmations": [],
+  "currency": "USD",
+  "data": {
+   "actions": 45000.0,
+   "automatique": null,
+   "bourse": "NYSE",
+   "cik_emetteur": "0001554697",
+   "hors_bourse": null,
+   "plan_10b5_1": false,
+   "prix_moyen": 14.8518,
+   "proprietaires_cik": [
+    "1601702"
+   ],
+   "roles": [
+    "initié"
+   ],
+   "symbole_declare": "SDHY",
+   "symboles_sec": [
+    "GHY"
+   ],
+   "transactions": [
+    {
+     "acquis_cede": "A",
+     "actions": 45000.0,
+     "apres": 80000.0,
+     "automatique": null,
+     "code": "P",
+     "date": "2026-12-29",
+     "hors_bourse": null,
+     "prix": 14.8518,
+     "titre_valeur": "PGIM SHORT DURATION HIGH YIELD OPPORTUNITIES FUND"
+    }
+   ]
+  },
+  "direction": 1,
+  "entities": [
+   "Cignarella Robert",
+   "PGIM Global High Yield Fund, Inc."
+  ],
+  "id": "sec_form4:0001601702-26-000001:P",
+  "kind": "achat_initie",
+  "notes": [],
+  "occurred_on": "2026-12-29",
+  "official_id": "0001601702-26-000001:P",
+  "official_url": "https://www.sec.gov/Archives/edgar/data/1554697/000160170226000001/0001601702-26-000001-index.htm",
+  "parser_version": "sec-8",
+  "published_on": "2026-12-30",
+  "sha256": "e52bf6be949d6ac44331483971e8b6ca51cf39b89044a524ffe5de7bc933e312",
+  "source": "sec_form4",
+  "tickers": [
+   "GHY"
+  ],
+  "title": "Cignarella Robert (initié) achète 45 000 actions de PGIM Global High Yield Fund, Inc."
+ },
+ {
   "amount_max": 30000.0,
   "amount_min": 2002.0,
   "badge": "a_verifier",
@@ -8633,74 +8710,5 @@
    "PEP"
   ],
   "title": "Pete Sessions (Chambre, TX17) vend PEP"
- },
- {
-  "amount_max": 50000.0,
-  "amount_min": 15001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "NVIDIA CORP",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
-     "avis": "2026-10-02",
-     "date": "2026-10-02",
-     "description": null,
-     "montant": "$15,001 - $50,000",
-     "partielle": false,
-     "proprietaire": "SP",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "NVIDIA CORP"
-  ],
-  "id": "chambre_ptr:20035563:NVDA:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-02",
-  "official_id": "20035563:NVDA:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "NVDA"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend NVDA — conjoint·e"
  }
 ]
