@@ -1,5 +1,88 @@
 [
  {
+  "amount_max": null,
+  "amount_min": null,
+  "badge": "a_verifier",
+  "category": "canada",
+  "checks": {
+   "avis_actif": true,
+   "champs_requis": true,
+   "dates_coherentes": true,
+   "domaine_officiel": true,
+   "empreinte": true,
+   "fiches_du_meme_avis": true,
+   "marque_et_ingredient_lus": false,
+   "nouvelle_substance_active": true,
+   "source_connue": true,
+   "source_officielle": true,
+   "symboles_valides": true
+  },
+  "collected_at": "2027-01-01T11:21:09+00:00",
+  "confirmations": [],
+  "currency": "CAD",
+  "data": {
+   "actif": "1",
+   "avec_conditions": false,
+   "classe": "Nouvelle substance active (NSA)",
+   "classe_therapeutique": "",
+   "date": "2026-12-30",
+   "details": [
+    [
+     "Médicament",
+     "LEQSELVI"
+    ],
+    [
+     "Fabricant",
+     "SUN PHARMACEUTICAL INDUSTRIES, INC."
+    ],
+    [
+     "Type",
+     "Disponible avec ordonnance"
+    ],
+    [
+     "Présentation",
+     "Présentation de drogue nouvelle (PDN)"
+    ],
+    [
+     "Classe",
+     "Nouvelle substance active (NSA)"
+    ],
+    [
+     "Avis de conformité",
+     "n° 38959 du 2026-12-30"
+    ]
+   ],
+   "din": [
+    "02575426"
+   ],
+   "fabricant": "SUN PHARMACEUTICAL INDUSTRIES, INC.",
+   "fiches_meme_avis": true,
+   "ingredients": [],
+   "marques": [
+    "LEQSELVI"
+   ],
+   "numero": 38959,
+   "presentation": "Présentation de drogue nouvelle (PDN)",
+   "type_produit": "Disponible avec ordonnance"
+  },
+  "direction": 0,
+  "entities": [
+   "SUN PHARMACEUTICAL INDUSTRIES, INC."
+  ],
+  "id": "sante_canada:38959",
+  "kind": "approbation_sante_canada",
+  "notes": [],
+  "occurred_on": "2026-12-30",
+  "official_id": "38959",
+  "official_url": "https://health-products.canada.ca/noc-ac/nocInfo?lang=fre&no=38959",
+  "parser_version": "sante-canada-1",
+  "published_on": "2026-12-30",
+  "sha256": "0d6dca2545c5684a6820cfd1dbde0072de2e31e10e5c54312f1c64e6680f0658",
+  "source": "sante_canada",
+  "tickers": [],
+  "title": "Santé Canada : nouveau médicament autorisé, LEQSELVI, de SUN PHARMACEUTICAL INDUSTRIES, INC."
+ },
+ {
   "amount_max": 668331.0,
   "amount_min": 668331.0,
   "badge": "a_verifier",
@@ -8641,74 +8724,5 @@
    "PG"
   ],
   "title": "Pete Sessions (Chambre, TX17) vend PG"
- },
- {
-  "amount_max": 15000.0,
-  "amount_min": 1001.0,
-  "badge": "a_verifier",
-  "category": "politiciens",
-  "checks": {
-   "champs_requis": true,
-   "dates_coherentes": true,
-   "dates_transactions_valides": true,
-   "domaine_officiel": true,
-   "empreinte": true,
-   "lecture_complete": false,
-   "montant_coherent": true,
-   "montants_officiels": true,
-   "nom_coherent_avec_symbole": true,
-   "recoupements_index_document": true,
-   "source_connue": true,
-   "source_officielle": true,
-   "symbole_cote_sec": true,
-   "symboles_valides": true
-  },
-  "collected_at": "2026-10-28T21:18:35+00:00",
-  "confirmations": [],
-  "currency": "USD",
-  "data": {
-   "chambre": "chambre",
-   "circonscription": "TX17",
-   "elu": "Pete Sessions",
-   "lecture_complete": false,
-   "nom_sec": "PEPSICO INC",
-   "rapport": "20035563",
-   "recoupements": {
-    "circonscription": true,
-    "nom": true,
-    "numero": true
-   },
-   "transactions": [
-    {
-     "actif": "Pepsico, Inc. (PEP) [ST]",
-     "avis": "2026-10-21",
-     "date": "2026-10-21",
-     "description": null,
-     "montant": "$1,001 - $15,000",
-     "partielle": false,
-     "proprietaire": "",
-     "type_officiel": "S"
-    }
-   ]
-  },
-  "direction": -1,
-  "entities": [
-   "Pete Sessions",
-   "PEPSICO INC"
-  ],
-  "id": "chambre_ptr:20035563:PEP:S",
-  "kind": "vente_elu",
-  "notes": [],
-  "occurred_on": "2026-10-21",
-  "official_id": "20035563:PEP:S",
-  "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
-  "parser_version": "elus-1",
-  "published_on": "2026-10-27",
-  "sha256": "0108442fd08e35ac04cfbaf84f9ed004d6831c0bc830b197f809951ac31131a5",
-  "source": "chambre_ptr",
-  "tickers": [
-   "PEP"
-  ],
-  "title": "Pete Sessions (Chambre, TX17) vend PEP"
  }
 ]
