@@ -23,28 +23,28 @@
      "famille": "compagnie",
      "infos": [
       {
-       "age": 4,
+       "age": 5,
        "base": -5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_8k:0001628280-26-081217",
-       "points": -4.56,
+       "points": -4.45,
        "regle": "etats_financiers",
-       "temps": 0.912
+       "temps": 0.891
       }
      ],
-     "points": -4.56,
+     "points": -4.45,
      "sens": -1
     }
    ],
-   "moins": -4.56,
+   "moins": -4.45,
    "nom": "Abacus Global Management, Inc.",
-   "note10": 1.2,
-   "note10_sans_bonus": 1.2,
-   "note10_sans_taille": 1.2,
+   "note10": 1.3,
+   "note10_sans_bonus": 1.3,
+   "note10_sans_taille": 1.3,
    "plus": 0.0,
    "recent": false,
-   "score": -4.56,
+   "score": -4.45,
    "symbole": "ABX",
    "taille": {
     "actions": [
@@ -70,16 +70,7 @@
     "moins": 1.0,
     "plus": 1.0
    },
-   "contexte": [
-    {
-     "id": "sec_8k:0001213900-26-110296",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_8k:0001213900-26-109108",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    }
-   ],
+   "contexte": [],
    "depot_recent": "2026-12-28",
    "depuis": "2026-12-29T04:15:16+00:00",
    "derniere_info": "2026-12-28",
@@ -88,28 +79,28 @@
      "famille": "compagnie",
      "infos": [
       {
-       "age": 4,
+       "age": 5,
        "base": -5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_8k:0001213900-26-132781",
-       "points": -4.56,
+       "points": -4.45,
        "regle": "faillite",
-       "temps": 0.912
+       "temps": 0.891
       }
      ],
-     "points": -4.56,
+     "points": -4.45,
      "sens": -1
     }
    ],
-   "moins": -4.56,
+   "moins": -4.45,
    "nom": "CID Holdco, Inc.",
-   "note10": 1.2,
-   "note10_sans_bonus": 1.2,
-   "note10_sans_taille": 1.2,
+   "note10": 1.3,
+   "note10_sans_bonus": 1.3,
+   "note10_sans_taille": 1.3,
    "plus": 0.0,
    "recent": false,
-   "score": -4.56,
+   "score": -4.45,
    "symbole": "DAIC",
    "taille": {
     "actions": [
@@ -165,28 +156,28 @@
      "famille": "compagnie",
      "infos": [
       {
-       "age": 11,
+       "age": 12,
        "base": -5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_8k:0001493152-26-057671",
-       "points": -3.88,
+       "points": -3.79,
        "regle": "etats_financiers",
-       "temps": 0.776
+       "temps": 0.758
       }
      ],
-     "points": -3.88,
+     "points": -3.79,
      "sens": -1
     }
    ],
-   "moins": -3.88,
+   "moins": -3.79,
    "nom": "Ocean Power Technologies, Inc.",
    "note10": 1.8,
    "note10_sans_bonus": 1.8,
    "note10_sans_taille": 1.8,
    "plus": 0.0,
    "recent": false,
-   "score": -3.88,
+   "score": -3.79,
    "symbole": "OPTT",
    "taille": {
     "actions": [
@@ -221,24 +212,24 @@
      "famille": "compagnie",
      "infos": [
       {
-       "age": 15,
+       "age": 16,
        "base": -5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_8k:0001213900-26-130300",
-       "points": -3.54,
+       "points": -3.45,
        "regle": "faillite",
-       "temps": 0.707
+       "temps": 0.691
       }
      ],
-     "points": -3.54,
+     "points": -3.45,
      "sens": -1
     },
     {
      "famille": "inities",
      "infos": [
       {
-       "age": 11,
+       "age": 12,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -252,12 +243,12 @@
         ]
        ],
        "id": "sec_form4:0001213900-26-131509:P",
-       "points": 1.16,
+       "points": 1.14,
        "regle": "achat_dirigeant",
-       "temps": 0.776
+       "temps": 0.758
       },
       {
-       "age": 44,
+       "age": 45,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -271,59 +262,40 @@
         ]
        ],
        "id": "sec_form4:0001213900-26-121946:P",
-       "points": 0.54,
+       "points": 0.53,
        "regle": "achat_dirigeant",
-       "temps": 0.362
-      },
-      {
-       "age": 67,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Seulement un actionnaire de 10 %",
-         0.5
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001213900-26-112593:P",
-       "points": 0.32,
-       "regle": "achat_dirigeant",
-       "temps": 0.213
+       "temps": 0.354
       }
      ],
-     "points": 1.16,
+     "points": 1.14,
      "sens": 1
     },
     {
      "famille": "inities",
      "infos": [
       {
-       "age": 2,
+       "age": 3,
        "base": -0.5,
        "compte": true,
        "facteurs": [],
        "id": "sec_form4:0001213900-26-134187:S",
-       "points": -0.48,
+       "points": -0.47,
        "regle": "vente_dirigeant",
-       "temps": 0.955
+       "temps": 0.933
       }
      ],
-     "points": -0.48,
+     "points": -0.47,
      "sens": -1
     }
    ],
-   "moins": -5.02,
+   "moins": -4.9,
    "nom": "Optimum Communications, Inc.",
-   "note10": 1.8,
-   "note10_sans_bonus": 2.6,
-   "note10_sans_taille": 1.5,
-   "plus": 1.16,
-   "recent": true,
-   "score": -3.85,
+   "note10": 1.9,
+   "note10_sans_bonus": 2.7,
+   "note10_sans_taille": 1.6,
+   "plus": 1.14,
+   "recent": false,
+   "score": -3.76,
    "symbole": "OPTU",
    "taille": {
     "actions": [
@@ -357,14 +329,6 @@
     {
      "id": "sec_13dg:0001475597-26-000251",
      "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
-    },
-    {
-     "id": "sec_8k:0001213900-26-113934",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_8k:0001213900-26-111128",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     }
    ],
    "depot_recent": "2026-12-18",
@@ -375,28 +339,28 @@
      "famille": "compagnie",
      "infos": [
       {
-       "age": 14,
+       "age": 15,
        "base": -5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_8k:0001213900-26-130985",
-       "points": -3.62,
+       "points": -3.54,
        "regle": "etats_financiers",
-       "temps": 0.724
+       "temps": 0.707
       }
      ],
-     "points": -3.62,
+     "points": -3.54,
      "sens": -1
     }
    ],
-   "moins": -3.62,
+   "moins": -3.54,
    "nom": "OLENOX INDUSTRIES INC.",
-   "note10": 2.0,
-   "note10_sans_bonus": 2.0,
-   "note10_sans_taille": 2.0,
+   "note10": 2.1,
+   "note10_sans_bonus": 2.1,
+   "note10_sans_taille": 2.1,
    "plus": 0.0,
    "recent": false,
-   "score": -3.62,
+   "score": -3.54,
    "symbole": "OLOX",
    "taille": {
     "actions": [
@@ -431,28 +395,28 @@
      "famille": "compagnie",
      "infos": [
       {
-       "age": 15,
+       "age": 16,
        "base": -5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_8k:0001213900-26-130203",
-       "points": -3.54,
+       "points": -3.45,
        "regle": "etats_financiers",
-       "temps": 0.707
+       "temps": 0.691
       }
      ],
-     "points": -3.54,
+     "points": -3.45,
      "sens": -1
     }
    ],
-   "moins": -3.54,
+   "moins": -3.45,
    "nom": "BioRestorative Therapies, Inc.",
    "note10": 2.1,
    "note10_sans_bonus": 2.1,
    "note10_sans_taille": 2.1,
    "plus": 0.0,
    "recent": false,
-   "score": -3.54,
+   "score": -3.45,
    "symbole": "BRTX",
    "taille": {
     "actions": [
@@ -487,28 +451,28 @@
      "famille": "sec",
      "infos": [
       {
-       "age": 18,
+       "age": 19,
        "base": -5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_poursuites:34-107167",
-       "points": -3.3,
+       "points": -3.22,
        "regle": "sec_suspension",
-       "temps": 0.66
+       "temps": 0.645
       }
      ],
-     "points": -3.3,
+     "points": -3.22,
      "sens": -1
     }
    ],
-   "moins": -3.3,
+   "moins": -3.22,
    "nom": "Megan Holdings Ltd.",
    "note10": 2.3,
    "note10_sans_bonus": 2.3,
    "note10_sans_taille": 2.3,
    "plus": 0.0,
    "recent": false,
-   "score": -3.3,
+   "score": -3.22,
    "symbole": "MGN",
    "taille": {
     "raison": "compagnie étrangère ou sans rapports américains (10-K, 10-Q) : ses titres cotés aux États-Unis peuvent valoir plusieurs actions",
@@ -551,28 +515,28 @@
      "famille": "compagnie",
      "infos": [
       {
-       "age": 18,
+       "age": 19,
        "base": -5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_8k:0001213900-26-129070",
-       "points": -3.3,
+       "points": -3.22,
        "regle": "etats_financiers",
-       "temps": 0.66
+       "temps": 0.645
       }
      ],
-     "points": -3.3,
+     "points": -3.22,
      "sens": -1
     }
    ],
-   "moins": -3.3,
+   "moins": -3.22,
    "nom": "Maison Solutions Inc.",
    "note10": 2.3,
    "note10_sans_bonus": 2.3,
    "note10_sans_taille": 2.3,
    "plus": 0.0,
    "recent": false,
-   "score": -3.3,
+   "score": -3.22,
    "symbole": "MSS",
    "taille": {
     "raison": "pas d'actions en circulation déclarées depuis 200 jours",
@@ -604,28 +568,28 @@
      "famille": "compagnie",
      "infos": [
       {
-       "age": 21,
+       "age": 22,
        "base": -5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_8k:0001683168-26-009450",
-       "points": -3.08,
+       "points": -3.01,
        "regle": "faillite",
-       "temps": 0.616
+       "temps": 0.602
       }
      ],
-     "points": -3.08,
+     "points": -3.01,
      "sens": -1
     }
    ],
-   "moins": -3.08,
+   "moins": -3.01,
    "nom": "Kartoon Studios, Inc.",
-   "note10": 2.4,
-   "note10_sans_bonus": 2.4,
-   "note10_sans_taille": 2.4,
+   "note10": 2.5,
+   "note10_sans_bonus": 2.5,
+   "note10_sans_taille": 2.5,
    "plus": 0.0,
    "recent": false,
-   "score": -3.08,
+   "score": -3.01,
    "symbole": "TOON",
    "taille": {
     "actions": [
@@ -669,28 +633,28 @@
      "famille": "compagnie",
      "infos": [
       {
-       "age": 22,
+       "age": 23,
        "base": -5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_8k:0001898795-26-000141",
-       "points": -3.01,
+       "points": -2.94,
        "regle": "faillite",
-       "temps": 0.602
+       "temps": 0.588
       }
      ],
-     "points": -3.01,
+     "points": -2.94,
      "sens": -1
     }
    ],
-   "moins": -3.01,
+   "moins": -2.94,
    "nom": "LiveWire Group, Inc.",
-   "note10": 2.5,
-   "note10_sans_bonus": 2.5,
-   "note10_sans_taille": 2.5,
+   "note10": 2.6,
+   "note10_sans_bonus": 2.6,
+   "note10_sans_taille": 2.6,
    "plus": 0.0,
    "recent": false,
-   "score": -3.01,
+   "score": -2.94,
    "symbole": "LVWR",
    "taille": {
     "actions": [
@@ -728,14 +692,6 @@
     {
      "id": "sec_13dg:0000921895-26-003312",
      "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_8k:0002001557-26-000198",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_8k:0002001557-26-000196",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     }
    ],
    "depot_recent": "2026-12-03",
@@ -746,28 +702,28 @@
      "famille": "compagnie",
      "infos": [
       {
-       "age": 29,
+       "age": 30,
        "base": -5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_8k:0002001557-26-000209",
-       "points": -2.56,
+       "points": -2.5,
        "regle": "faillite",
-       "temps": 0.512
+       "temps": 0.5
       }
      ],
-     "points": -2.56,
+     "points": -2.5,
      "sens": -1
     }
    ],
-   "moins": -2.56,
+   "moins": -2.5,
    "nom": "Innventure, Inc.",
    "note10": 2.9,
    "note10_sans_bonus": 2.9,
    "note10_sans_taille": 2.9,
    "plus": 0.0,
    "recent": false,
-   "score": -2.56,
+   "score": -2.5,
    "symbole": "INV",
    "taille": {
     "actions": [
@@ -789,7 +745,7 @@
    }
   }
  ],
- "compagnies_notees": 1563,
+ "compagnies_notees": 1436,
  "ecartees": [
   {
    "bonus": {
@@ -810,7 +766,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -828,12 +784,12 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-079656:P",
-       "points": 5.44,
+       "points": 5.32,
        "regle": "achat_dirigeant",
-       "temps": 0.691
+       "temps": 0.675
       },
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -851,12 +807,12 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-079654:P",
-       "points": 5.44,
+       "points": 5.32,
        "regle": "achat_dirigeant",
-       "temps": 0.691
+       "temps": 0.675
       },
       {
-       "age": 11,
+       "age": 12,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -870,23 +826,23 @@
         ]
        ],
        "id": "sec_form4:0001104659-26-139612:P",
-       "points": 1.16,
+       "points": 1.14,
        "regle": "achat_dirigeant",
-       "temps": 0.776
+       "temps": 0.758
       }
      ],
-     "points": 5.44,
+     "points": 5.32,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "DLH Holdings Corp.",
-   "note10": 9.5,
-   "note10_sans_bonus": 9.5,
+   "note10": 9.4,
+   "note10_sans_bonus": 9.4,
    "note10_sans_taille": 8.0,
-   "plus": 5.44,
+   "plus": 5.32,
    "recent": false,
-   "score": 5.44,
+   "score": 5.32,
    "symbole": "DLHC",
    "taille": {
     "actions": [
@@ -926,7 +882,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -944,12 +900,12 @@
         ]
        ],
        "id": "sec_form4:0000912282-26-001682:P",
-       "points": 5.44,
+       "points": 5.32,
        "regle": "achat_dirigeant",
-       "temps": 0.691
+       "temps": 0.675
       },
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -967,45 +923,7 @@
         ]
        ],
        "id": "sec_form4:0000912282-26-001676:P",
-       "points": 5.44,
-       "regle": "achat_dirigeant",
-       "temps": 0.691
-      },
-      {
-       "age": 17,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0000912282-26-001674:P",
-       "points": 3.54,
-       "regle": "achat_dirigeant",
-       "temps": 0.675
-      },
-      {
-       "age": 17,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0000912282-26-001667:P",
-       "points": 3.54,
+       "points": 5.32,
        "regle": "achat_dirigeant",
        "temps": 0.675
       },
@@ -1023,24 +941,62 @@
          1.5
         ]
        ],
-       "id": "sec_form4:0000912282-26-001658:P",
+       "id": "sec_form4:0000912282-26-001674:P",
        "points": 3.46,
        "regle": "achat_dirigeant",
        "temps": 0.66
+      },
+      {
+       "age": 18,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0000912282-26-001667:P",
+       "points": 3.46,
+       "regle": "achat_dirigeant",
+       "temps": 0.66
+      },
+      {
+       "age": 19,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0000912282-26-001658:P",
+       "points": 3.38,
+       "regle": "achat_dirigeant",
+       "temps": 0.645
       }
      ],
-     "points": 5.44,
+     "points": 5.32,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "LifeMD, Inc.",
-   "note10": 9.5,
-   "note10_sans_bonus": 9.5,
+   "note10": 9.4,
+   "note10_sans_bonus": 9.4,
    "note10_sans_taille": 8.0,
-   "plus": 5.44,
+   "plus": 5.32,
    "recent": false,
-   "score": 5.44,
+   "score": 5.32,
    "symbole": "LFMD",
    "taille": {
     "actions": [
@@ -1084,7 +1040,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 17,
+       "age": 18,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -1102,12 +1058,12 @@
         ]
        ],
        "id": "sec_form4:0001193125-26-497439:P",
-       "points": 5.32,
+       "points": 5.2,
        "regle": "achat_dirigeant",
-       "temps": 0.675
+       "temps": 0.66
       },
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1121,23 +1077,23 @@
         ]
        ],
        "id": "sec_form4:0001193125-26-499643:P",
-       "points": 3.63,
+       "points": 3.54,
        "regle": "achat_dirigeant",
-       "temps": 0.691
+       "temps": 0.675
       }
      ],
-     "points": 5.32,
+     "points": 5.2,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "American Ocean Minerals Corp",
-   "note10": 9.4,
-   "note10_sans_bonus": 9.4,
-   "note10_sans_taille": 8.0,
-   "plus": 5.32,
+   "note10": 9.3,
+   "note10_sans_bonus": 9.3,
+   "note10_sans_taille": 7.9,
+   "plus": 5.2,
    "recent": false,
-   "score": 5.32,
+   "score": 5.2,
    "symbole": "AOMC",
    "taille": {
     "actions": [
@@ -1172,7 +1128,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 1,
+       "age": 2,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -1186,12 +1142,12 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-040983:P",
-       "points": 5.13,
+       "points": 5.01,
        "regle": "achat_dirigeant",
-       "temps": 0.977
+       "temps": 0.955
       },
       {
-       "age": 43,
+       "age": 44,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1209,23 +1165,23 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-037784:P",
-       "points": 2.92,
+       "points": 2.85,
        "regle": "achat_dirigeant",
-       "temps": 0.37
+       "temps": 0.362
       }
      ],
-     "points": 5.13,
+     "points": 5.01,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "CervoMed Inc.",
-   "note10": 9.3,
-   "note10_sans_bonus": 9.3,
-   "note10_sans_taille": 7.9,
-   "plus": 5.13,
+   "note10": 9.2,
+   "note10_sans_bonus": 9.2,
+   "note10_sans_taille": 7.8,
+   "plus": 5.01,
    "recent": true,
-   "score": 5.13,
+   "score": 5.01,
    "symbole": "CRVO",
    "taille": {
     "actions": [
@@ -1251,16 +1207,7 @@
     "moins": 1.0,
     "plus": 1.0
    },
-   "contexte": [
-    {
-     "id": "sec_8k:0001213900-26-110497",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_8k:0001213900-26-106849",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    }
-   ],
+   "contexte": [],
    "depot_recent": "2026-12-11",
    "depuis": "2026-12-15T08:30:58+00:00",
    "derniere_info": "2026-12-16",
@@ -1269,7 +1216,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 21,
+       "age": 22,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -1287,12 +1234,12 @@
         ]
        ],
        "id": "sec_form4:0001213900-26-128640:P",
-       "points": 4.85,
+       "points": 4.74,
        "regle": "achat_dirigeant",
-       "temps": 0.616
+       "temps": 0.602
       },
       {
-       "age": 21,
+       "age": 22,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1310,12 +1257,12 @@
         ]
        ],
        "id": "sec_form4:0001213900-26-128638:P",
-       "points": 4.85,
+       "points": 4.74,
        "regle": "achat_dirigeant",
-       "temps": 0.616
+       "temps": 0.602
       },
       {
-       "age": 21,
+       "age": 22,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1329,12 +1276,12 @@
         ]
        ],
        "id": "sec_form4:0001213900-26-128639:P",
-       "points": 3.23,
+       "points": 3.16,
        "regle": "achat_dirigeant",
-       "temps": 0.616
+       "temps": 0.602
       },
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1344,12 +1291,12 @@
         ]
        ],
        "id": "sec_form4:0001213900-26-130141:P",
-       "points": 2.07,
+       "points": 2.03,
        "regle": "achat_dirigeant",
-       "temps": 0.691
+       "temps": 0.675
       }
      ],
-     "points": 4.85,
+     "points": 4.74,
      "sens": 1
     }
    ],
@@ -1357,10 +1304,10 @@
    "nom": "OS Therapies Inc",
    "note10": 9.0,
    "note10_sans_bonus": 9.0,
-   "note10_sans_taille": 7.7,
-   "plus": 4.85,
+   "note10_sans_taille": 7.6,
+   "plus": 4.74,
    "recent": false,
-   "score": 4.85,
+   "score": 4.74,
    "symbole": "OSTX",
    "taille": {
     "actions": [
@@ -1395,7 +1342,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 10,
+       "age": 11,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -1409,12 +1356,12 @@
         ]
        ],
        "id": "sec_form4:0001199012-26-000021:P",
-       "points": 4.17,
+       "points": 4.07,
        "regle": "achat_dirigeant",
-       "temps": 0.794
+       "temps": 0.776
       },
       {
-       "age": 10,
+       "age": 11,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1428,23 +1375,23 @@
         ]
        ],
        "id": "sec_form4:0001199012-26-000017:P",
-       "points": 4.17,
+       "points": 4.07,
        "regle": "achat_dirigeant",
-       "temps": 0.794
+       "temps": 0.776
       }
      ],
-     "points": 4.17,
+     "points": 4.07,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "UNITED BANCORP INC",
-   "note10": 8.5,
-   "note10_sans_bonus": 8.5,
+   "note10": 8.4,
+   "note10_sans_bonus": 8.4,
    "note10_sans_taille": 7.3,
-   "plus": 4.17,
+   "plus": 4.07,
    "recent": false,
-   "score": 4.17,
+   "score": 4.07,
    "symbole": "UBCP",
    "taille": {
     "actions": [
@@ -1484,7 +1431,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 29,
+       "age": 30,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -1502,12 +1449,12 @@
         ]
        ],
        "id": "sec_form4:0000897069-26-002027:P",
-       "points": 4.03,
+       "points": 3.94,
        "regle": "achat_dirigeant",
-       "temps": 0.512
+       "temps": 0.5
       },
       {
-       "age": 29,
+       "age": 30,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1525,23 +1472,23 @@
         ]
        ],
        "id": "sec_form4:0000897069-26-002024:P",
-       "points": 4.03,
+       "points": 3.94,
        "regle": "achat_dirigeant",
-       "temps": 0.512
+       "temps": 0.5
       }
      ],
-     "points": 4.03,
+     "points": 3.94,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "OXBRIDGE RE HOLDINGS Ltd",
-   "note10": 8.4,
-   "note10_sans_bonus": 8.4,
+   "note10": 8.3,
+   "note10_sans_bonus": 8.3,
    "note10_sans_taille": 7.2,
-   "plus": 4.03,
+   "plus": 3.94,
    "recent": false,
-   "score": 4.03,
+   "score": 3.94,
    "symbole": "OXBR",
    "taille": {
     "actions": [
@@ -1576,7 +1523,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 9,
+       "age": 10,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -1590,23 +1537,23 @@
         ]
        ],
        "id": "sec_form4:0001140361-26-049487:P",
-       "points": 3.66,
+       "points": 3.57,
        "regle": "achat_dirigeant",
-       "temps": 0.812
+       "temps": 0.794
       }
      ],
-     "points": 3.66,
+     "points": 3.57,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "RAVE RESTAURANT GROUP, INC.",
-   "note10": 8.1,
-   "note10_sans_bonus": 8.1,
+   "note10": 8.0,
+   "note10_sans_bonus": 8.0,
    "note10_sans_taille": 7.0,
-   "plus": 3.66,
+   "plus": 3.57,
    "recent": false,
-   "score": 3.66,
+   "score": 3.57,
    "symbole": "RAVE",
    "taille": {
     "actions": [
@@ -1650,7 +1597,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 10,
+       "age": 11,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -1664,12 +1611,12 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-040617:P",
-       "points": 3.57,
+       "points": 3.49,
        "regle": "achat_dirigeant",
-       "temps": 0.794
+       "temps": 0.776
       },
       {
-       "age": 14,
+       "age": 15,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1683,12 +1630,12 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-040306:P",
-       "points": 3.26,
+       "points": 3.18,
        "regle": "achat_dirigeant",
-       "temps": 0.724
+       "temps": 0.707
       },
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1702,12 +1649,12 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-040049:P",
-       "points": 3.11,
+       "points": 3.04,
        "regle": "achat_dirigeant",
-       "temps": 0.691
+       "temps": 0.675
       },
       {
-       "age": 18,
+       "age": 19,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1721,23 +1668,23 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-039755:P",
-       "points": 2.97,
+       "points": 2.9,
        "regle": "achat_dirigeant",
-       "temps": 0.66
+       "temps": 0.645
       }
      ],
-     "points": 3.57,
+     "points": 3.49,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "AMERICAN SHARED HOSPITAL SERVICES",
-   "note10": 8.0,
-   "note10_sans_bonus": 8.0,
-   "note10_sans_taille": 7.0,
-   "plus": 3.57,
+   "note10": 7.9,
+   "note10_sans_bonus": 7.9,
+   "note10_sans_taille": 6.9,
+   "plus": 3.49,
    "recent": false,
-   "score": 3.57,
+   "score": 3.49,
    "symbole": "AMS",
    "taille": {
     "actions": [
@@ -1772,7 +1719,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 37,
+       "age": 38,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -1790,12 +1737,12 @@
         ]
        ],
        "id": "sec_form4:0001104659-26-132064:P",
-       "points": 3.35,
+       "points": 3.27,
        "regle": "achat_dirigeant",
-       "temps": 0.425
+       "temps": 0.416
       },
       {
-       "age": 32,
+       "age": 33,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1809,23 +1756,23 @@
         ]
        ],
        "id": "sec_form4:0001104659-26-132811:P",
-       "points": 2.51,
+       "points": 2.45,
        "regle": "achat_dirigeant",
-       "temps": 0.477
+       "temps": 0.467
       }
      ],
-     "points": 3.35,
+     "points": 3.27,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "DarioHealth Corp.",
-   "note10": 7.8,
-   "note10_sans_bonus": 7.8,
-   "note10_sans_taille": 6.9,
-   "plus": 3.35,
+   "note10": 7.7,
+   "note10_sans_bonus": 7.7,
+   "note10_sans_taille": 6.8,
+   "plus": 3.27,
    "recent": false,
-   "score": 3.35,
+   "score": 3.27,
    "symbole": "DRIO",
    "taille": {
     "actions": [
@@ -1856,10 +1803,6 @@
     {
      "id": "sec_13dg:0001477932-26-007616",
      "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_13dg:0000072971-26-000328",
-     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
     }
    ],
    "depot_recent": "2026-12-17",
@@ -1870,7 +1813,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 15,
+       "age": 16,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -1884,12 +1827,12 @@
         ]
        ],
        "id": "sec_form4:0001477932-26-007603:P",
-       "points": 3.18,
+       "points": 3.11,
        "regle": "achat_dirigeant",
-       "temps": 0.707
+       "temps": 0.691
       },
       {
-       "age": 29,
+       "age": 30,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -1903,23 +1846,23 @@
         ]
        ],
        "id": "sec_form4:0001477932-26-007386:P",
-       "points": 2.3,
+       "points": 2.25,
        "regle": "achat_dirigeant",
-       "temps": 0.512
+       "temps": 0.5
       }
      ],
-     "points": 3.18,
+     "points": 3.11,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "Cosmos Health Inc.",
-   "note10": 7.7,
-   "note10_sans_bonus": 7.7,
-   "note10_sans_taille": 6.8,
-   "plus": 3.18,
+   "note10": 7.6,
+   "note10_sans_bonus": 7.6,
+   "note10_sans_taille": 6.7,
+   "plus": 3.11,
    "recent": false,
-   "score": 3.18,
+   "score": 3.11,
    "symbole": "COSM",
    "taille": {
     "actions": [
@@ -1975,7 +1918,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -1989,23 +1932,23 @@
         ]
        ],
        "id": "sec_form4:0001493152-26-057031:P",
-       "points": 3.11,
+       "points": 3.04,
        "regle": "achat_dirigeant",
-       "temps": 0.691
+       "temps": 0.675
       }
      ],
-     "points": 3.11,
+     "points": 3.04,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "NEXGEL, INC.",
-   "note10": 7.6,
-   "note10_sans_bonus": 7.6,
+   "note10": 7.5,
+   "note10_sans_bonus": 7.5,
    "note10_sans_taille": 6.7,
-   "plus": 3.11,
+   "plus": 3.04,
    "recent": false,
-   "score": 3.11,
+   "score": 3.04,
    "symbole": "NXGL",
    "taille": {
     "actions": [
@@ -2049,7 +1992,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -2063,12 +2006,12 @@
         ]
        ],
        "id": "sec_form4:0001213900-26-130158:P",
-       "points": 3.11,
+       "points": 3.04,
        "regle": "achat_dirigeant",
-       "temps": 0.691
+       "temps": 0.675
       },
       {
-       "age": 17,
+       "age": 18,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -2082,23 +2025,23 @@
         ]
        ],
        "id": "sec_form4:0001213900-26-129807:P",
-       "points": 3.04,
+       "points": 2.97,
        "regle": "achat_dirigeant",
-       "temps": 0.675
+       "temps": 0.66
       }
      ],
-     "points": 3.11,
+     "points": 3.04,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "TIGO ENERGY, INC.",
-   "note10": 7.6,
-   "note10_sans_bonus": 7.6,
+   "note10": 7.5,
+   "note10_sans_bonus": 7.5,
    "note10_sans_taille": 6.7,
-   "plus": 3.11,
+   "plus": 3.04,
    "recent": false,
-   "score": 3.11,
+   "score": 3.04,
    "symbole": "TYGO",
    "taille": {
     "actions": [
@@ -2124,12 +2067,7 @@
     "moins": 1.0,
     "plus": 1.0
    },
-   "contexte": [
-    {
-     "id": "sec_13dg:0002012383-26-003907",
-     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
-    }
-   ],
+   "contexte": [],
    "depot_recent": "2026-12-15",
    "depuis": "2027-01-01T11:14:50+00:00",
    "derniere_info": "2026-12-15",
@@ -2138,7 +2076,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 17,
+       "age": 18,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -2152,12 +2090,12 @@
         ]
        ],
        "id": "sec_form4:0001493152-26-056933:P",
-       "points": 3.04,
+       "points": 2.97,
        "regle": "achat_dirigeant",
-       "temps": 0.675
+       "temps": 0.66
       }
      ],
-     "points": 3.04,
+     "points": 2.97,
      "sens": 1
     }
    ],
@@ -2166,9 +2104,9 @@
    "note10": 7.5,
    "note10_sans_bonus": 7.5,
    "note10_sans_taille": 6.7,
-   "plus": 3.04,
+   "plus": 2.97,
    "recent": false,
-   "score": 3.04,
+   "score": 2.97,
    "symbole": "CNTN",
    "taille": {
     "actions": [
@@ -2208,7 +2146,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 17,
+       "age": 18,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -2222,12 +2160,12 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-079374:P",
-       "points": 3.04,
+       "points": 2.97,
        "regle": "achat_dirigeant",
-       "temps": 0.675
+       "temps": 0.66
       }
      ],
-     "points": 3.04,
+     "points": 2.97,
      "sens": 1
     }
    ],
@@ -2236,9 +2174,9 @@
    "note10": 7.5,
    "note10_sans_bonus": 7.5,
    "note10_sans_taille": 6.7,
-   "plus": 3.04,
+   "plus": 2.97,
    "recent": false,
-   "score": 3.04,
+   "score": 2.97,
    "symbole": "LOVE",
    "taille": {
     "actions": [
@@ -2278,7 +2216,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 17,
+       "age": 18,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -2292,12 +2230,12 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-039931:P",
-       "points": 3.04,
+       "points": 2.97,
        "regle": "achat_dirigeant",
-       "temps": 0.675
+       "temps": 0.66
       }
      ],
-     "points": 3.04,
+     "points": 2.97,
      "sens": 1
     }
    ],
@@ -2306,9 +2244,9 @@
    "note10": 7.5,
    "note10_sans_bonus": 7.5,
    "note10_sans_taille": 6.7,
-   "plus": 3.04,
+   "plus": 2.97,
    "recent": false,
-   "score": 3.04,
+   "score": 2.97,
    "symbole": "MBBC",
    "taille": {
     "actions": [
@@ -2343,7 +2281,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 1,
+       "age": 2,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -2353,21 +2291,6 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-040978:P",
-       "points": 2.93,
-       "regle": "achat_dirigeant",
-       "temps": 0.977
-      },
-      {
-       "age": 2,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001437749-26-040899:P",
        "points": 2.86,
        "regle": "achat_dirigeant",
        "temps": 0.955
@@ -2382,13 +2305,13 @@
          1.5
         ]
        ],
-       "id": "sec_form4:0001437749-26-040831:P",
+       "id": "sec_form4:0001437749-26-040899:P",
        "points": 2.8,
        "regle": "achat_dirigeant",
        "temps": 0.933
       },
       {
-       "age": 15,
+       "age": 4,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -2397,10 +2320,10 @@
          1.5
         ]
        ],
-       "id": "sec_form4:0001437749-26-040168:P",
-       "points": 2.12,
+       "id": "sec_form4:0001437749-26-040831:P",
+       "points": 2.74,
        "regle": "achat_dirigeant",
-       "temps": 0.707
+       "temps": 0.912
       },
       {
        "age": 16,
@@ -2412,7 +2335,7 @@
          1.5
         ]
        ],
-       "id": "sec_form4:0001437749-26-040034:P",
+       "id": "sec_form4:0001437749-26-040168:P",
        "points": 2.07,
        "regle": "achat_dirigeant",
        "temps": 0.691
@@ -2427,13 +2350,28 @@
          1.5
         ]
        ],
-       "id": "sec_form4:0001437749-26-039885:P",
+       "id": "sec_form4:0001437749-26-040034:P",
        "points": 2.03,
        "regle": "achat_dirigeant",
        "temps": 0.675
+      },
+      {
+       "age": 18,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001437749-26-039885:P",
+       "points": 1.98,
+       "regle": "achat_dirigeant",
+       "temps": 0.66
       }
      ],
-     "points": 2.93,
+     "points": 2.86,
      "sens": 1
     }
    ],
@@ -2442,9 +2380,9 @@
    "note10": 7.4,
    "note10_sans_bonus": 7.4,
    "note10_sans_taille": 6.6,
-   "plus": 2.93,
+   "plus": 2.86,
    "recent": true,
-   "score": 2.93,
+   "score": 2.86,
    "symbole": "MIND",
    "taille": {
     "actions": [
@@ -2479,7 +2417,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 43,
+       "age": 44,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -2497,12 +2435,12 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-037712:P",
-       "points": 2.92,
+       "points": 2.85,
        "regle": "achat_dirigeant",
-       "temps": 0.37
+       "temps": 0.362
       },
       {
-       "age": 44,
+       "age": 45,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -2520,12 +2458,12 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-037553:P",
-       "points": 2.85,
+       "points": 2.78,
        "regle": "achat_dirigeant",
-       "temps": 0.362
+       "temps": 0.354
       },
       {
-       "age": 30,
+       "age": 31,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -2539,12 +2477,12 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-038667:P",
-       "points": 2.25,
+       "points": 2.2,
        "regle": "achat_dirigeant",
-       "temps": 0.5
+       "temps": 0.489
       },
       {
-       "age": 44,
+       "age": 45,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -2558,12 +2496,12 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-037544:P",
-       "points": 1.9,
+       "points": 1.86,
        "regle": "achat_dirigeant",
-       "temps": 0.362
+       "temps": 0.354
       },
       {
-       "age": 38,
+       "age": 39,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -2577,12 +2515,12 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-038176:P",
-       "points": 1.87,
+       "points": 1.83,
        "regle": "achat_dirigeant",
-       "temps": 0.416
+       "temps": 0.406
       }
      ],
-     "points": 2.92,
+     "points": 2.85,
      "sens": 1
     }
    ],
@@ -2591,9 +2529,9 @@
    "note10": 7.4,
    "note10_sans_bonus": 7.4,
    "note10_sans_taille": 6.6,
-   "plus": 2.92,
+   "plus": 2.85,
    "recent": false,
-   "score": 2.92,
+   "score": 2.85,
    "symbole": "FLNA",
    "taille": {
     "actions": [
@@ -2628,7 +2566,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 2,
+       "age": 3,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -2638,12 +2576,12 @@
         ]
        ],
        "id": "sec_form4:0001493152-26-058837:P",
-       "points": 2.86,
+       "points": 2.8,
        "regle": "achat_dirigeant",
-       "temps": 0.955
+       "temps": 0.933
       },
       {
-       "age": 43,
+       "age": 44,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -2653,23 +2591,23 @@
         ]
        ],
        "id": "sec_form4:0001493152-26-053234:P",
-       "points": 1.11,
+       "points": 1.09,
        "regle": "achat_dirigeant",
-       "temps": 0.37
+       "temps": 0.362
       }
      ],
-     "points": 2.86,
+     "points": 2.8,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "INTELLINETICS, INC.",
-   "note10": 7.4,
-   "note10_sans_bonus": 7.4,
+   "note10": 7.3,
+   "note10_sans_bonus": 7.3,
    "note10_sans_taille": 6.6,
-   "plus": 2.86,
-   "recent": true,
-   "score": 2.86,
+   "plus": 2.8,
+   "recent": false,
+   "score": 2.8,
    "symbole": "INLX",
    "taille": {
     "actions": [
@@ -2704,7 +2642,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 45,
+       "age": 46,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -2722,12 +2660,12 @@
         ]
        ],
        "id": "sec_form4:0001300111-26-000004:P",
-       "points": 2.78,
+       "points": 2.72,
        "regle": "achat_dirigeant",
-       "temps": 0.354
+       "temps": 0.345
       },
       {
-       "age": 43,
+       "age": 44,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -2741,12 +2679,12 @@
         ]
        ],
        "id": "sec_form4:0002097345-26-000018:P",
-       "points": 1.94,
+       "points": 1.9,
        "regle": "achat_dirigeant",
-       "temps": 0.37
+       "temps": 0.362
       },
       {
-       "age": 32,
+       "age": 33,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -2756,12 +2694,12 @@
         ]
        ],
        "id": "sec_form4:0002097345-26-000020:P",
-       "points": 1.43,
+       "points": 1.4,
        "regle": "achat_dirigeant",
-       "temps": 0.477
+       "temps": 0.467
       }
      ],
-     "points": 2.78,
+     "points": 2.72,
      "sens": 1
     }
    ],
@@ -2769,10 +2707,10 @@
    "nom": "Sensus Healthcare, Inc.",
    "note10": 7.3,
    "note10_sans_bonus": 7.3,
-   "note10_sans_taille": 6.6,
-   "plus": 2.78,
+   "note10_sans_taille": 6.5,
+   "plus": 2.72,
    "recent": false,
-   "score": 2.78,
+   "score": 2.72,
    "symbole": "SRTS",
    "taille": {
     "actions": [
@@ -3077,213 +3015,6 @@
    ],
    "title": "Lucia Kay Ms McBath (Chambre, GA07) vend TSM (6 transactions) — conjoint·e, l'élu·e"
   },
-  "chambre_ptr:20035622:OXM:S": {
-   "amount_max": 15000.0,
-   "amount_min": 1001.0,
-   "badge": "officiel",
-   "category": "politiciens",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "dates_transactions_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "lecture_complete": true,
-    "montant_coherent": true,
-    "montants_officiels": true,
-    "nom_coherent_avec_symbole": true,
-    "recoupements_index_document": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_cote_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-13T19:59:25+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "chambre": "chambre",
-    "circonscription": "CA31",
-    "elu": "Gilbert Cisneros",
-    "lecture_complete": true,
-    "nom_sec": "OXFORD INDUSTRIES INC",
-    "rapport": "20035622",
-    "recoupements": {
-     "circonscription": true,
-     "nom": true,
-     "numero": true
-    },
-    "transactions": [
-     {
-      "actif": "Oxford Industries, Inc. Common Stock (OXM) [ST]",
-      "avis": "2026-10-09",
-      "date": "2026-09-29",
-      "description": null,
-      "montant": "$1,001 - $15,000",
-      "partielle": false,
-      "proprietaire": "",
-      "type_officiel": "S"
-     }
-    ]
-   },
-   "direction": -1,
-   "entities": [
-    "Gilbert Cisneros",
-    "OXFORD INDUSTRIES INC"
-   ],
-   "id": "chambre_ptr:20035622:OXM:S",
-   "kind": "vente_elu",
-   "notes": [],
-   "occurred_on": "2026-09-29",
-   "official_id": "20035622:OXM:S",
-   "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf",
-   "parser_version": "elus-1",
-   "published_on": "2026-10-12",
-   "sha256": "e53c480d2bcf781acd5b91e3d975385a8306ec4fcd6694f2f4f350ceac28ff92",
-   "source": "chambre_ptr",
-   "tickers": [
-    "OXM"
-   ],
-   "title": "Gilbert Cisneros (Chambre, CA31) vend OXM"
-  },
-  "chambre_ptr:20035622:TSM:P": {
-   "amount_max": 15000.0,
-   "amount_min": 1001.0,
-   "badge": "officiel",
-   "category": "politiciens",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "dates_transactions_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "lecture_complete": true,
-    "montant_coherent": true,
-    "montants_officiels": true,
-    "nom_coherent_avec_symbole": true,
-    "recoupements_index_document": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_cote_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-13T19:59:25+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "chambre": "chambre",
-    "circonscription": "CA31",
-    "elu": "Gilbert Cisneros",
-    "lecture_complete": true,
-    "nom_sec": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-    "rapport": "20035622",
-    "recoupements": {
-     "circonscription": true,
-     "nom": true,
-     "numero": true
-    },
-    "transactions": [
-     {
-      "actif": "Taiwan Semiconductor Manufacturing Company Ltd. (TSM) [ST]",
-      "avis": "2026-10-09",
-      "date": "2026-09-22",
-      "description": null,
-      "montant": "$1,001 - $15,000",
-      "partielle": false,
-      "proprietaire": "",
-      "type_officiel": "P"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Gilbert Cisneros",
-    "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"
-   ],
-   "id": "chambre_ptr:20035622:TSM:P",
-   "kind": "achat_elu",
-   "notes": [],
-   "occurred_on": "2026-09-22",
-   "official_id": "20035622:TSM:P",
-   "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf",
-   "parser_version": "elus-1",
-   "published_on": "2026-10-12",
-   "sha256": "e53c480d2bcf781acd5b91e3d975385a8306ec4fcd6694f2f4f350ceac28ff92",
-   "source": "chambre_ptr",
-   "tickers": [
-    "TSM"
-   ],
-   "title": "Gilbert Cisneros (Chambre, CA31) achète TSM"
-  },
-  "chambre_ptr:20035669:TSM:P": {
-   "amount_max": 15000.0,
-   "amount_min": 1001.0,
-   "badge": "officiel",
-   "category": "politiciens",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "dates_transactions_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "lecture_complete": true,
-    "montant_coherent": true,
-    "montants_officiels": true,
-    "nom_coherent_avec_symbole": true,
-    "recoupements_index_document": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_cote_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-24T00:47:05+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "chambre": "chambre",
-    "circonscription": "LA06",
-    "elu": "Cleo Fields",
-    "lecture_complete": true,
-    "nom_sec": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-    "rapport": "20035669",
-    "recoupements": {
-     "circonscription": true,
-     "nom": true,
-     "numero": true
-    },
-    "transactions": [
-     {
-      "actif": "Taiwan Semiconductor Manufacturing Company Ltd. (TSM) [ST]",
-      "avis": "2026-10-09",
-      "date": "2026-10-09",
-      "description": null,
-      "montant": "$1,001 - $15,000",
-      "partielle": false,
-      "proprietaire": "",
-      "type_officiel": "P"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Cleo Fields",
-    "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"
-   ],
-   "id": "chambre_ptr:20035669:TSM:P",
-   "kind": "achat_elu",
-   "notes": [],
-   "occurred_on": "2026-10-09",
-   "official_id": "20035669:TSM:P",
-   "official_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035669.pdf",
-   "parser_version": "elus-1",
-   "published_on": "2026-10-22",
-   "sha256": "ecca5d2450243130898e280ab1c87931912046c975bd51d790c8f8f380264a83",
-   "source": "chambre_ptr",
-   "tickers": [
-    "TSM"
-   ],
-   "title": "Cleo Fields (Chambre, LA06) achète TSM"
-  },
   "chambre_ptr:20035763:FMAO:P": {
    "amount_max": 15000.0,
    "amount_min": 1001.0,
@@ -3493,63 +3224,6 @@
    ],
    "title": "American Century Investment Management, Inc. détient 5,6 % de OXFORD INDUSTRIES INC (13G, placement passif)"
   },
-  "sec_13dg:0000072971-26-000328": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-30T10:11:18+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 5119640.0,
-    "amendement": null,
-    "bourse": "Nasdaq",
-    "but_sous_evalue": null,
-    "cik_emetteur": "0001474167",
-    "cik_sujet_entete": "0001474167",
-    "date_evenement": "2026-09-30",
-    "declarant": "Wells Fargo & Company",
-    "extrait_but": null,
-    "nb_personnes": 1,
-    "nom_emetteur": "COSMOS HEALTH INC",
-    "pourcentage": 5.1,
-    "type": "SCHEDULE 13G",
-    "types_declarants": [
-     "HC"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "Wells Fargo & Company",
-    "Cosmos Health Inc."
-   ],
-   "id": "sec_13dg:0000072971-26-000328",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-09-30",
-   "official_id": "0000072971-26-000328",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1474167/000007297126000328/0000072971-26-000328-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-29",
-   "sha256": "af26d5e160a7e27e7a4c535616e31c91cd7ce8b788dbde766299f4018fa195b0",
-   "source": "sec_13dg",
-   "tickers": [
-    "COSM"
-   ],
-   "title": "Wells Fargo & Company détient 5,1 % de Cosmos Health Inc. (13G, placement passif)"
-  },
   "sec_13dg:0000315066-26-002740": {
    "amount_max": null,
    "amount_min": null,
@@ -3607,63 +3281,6 @@
     "XPRO"
    ],
    "title": "FMR LLC détient 5,8 % de Expro Ltd (13G, placement passif)"
-  },
-  "sec_13dg:0000814133-26-000112": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-10T09:58:23+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 1184904.0,
-    "amendement": null,
-    "bourse": "Nasdaq",
-    "but_sous_evalue": null,
-    "cik_emetteur": "0000720500",
-    "cik_sujet_entete": "0000720500",
-    "date_evenement": "2026-09-30",
-    "declarant": "Wasatch Advisors LP",
-    "extrait_but": null,
-    "nb_personnes": 1,
-    "nom_emetteur": "Amtech Systems Inc",
-    "pourcentage": 6.8,
-    "type": "SCHEDULE 13G",
-    "types_declarants": [
-     "IA"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "Wasatch Advisors LP",
-    "AMTECH SYSTEMS INC"
-   ],
-   "id": "sec_13dg:0000814133-26-000112",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-09-30",
-   "official_id": "0000814133-26-000112",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/720500/000081413326000112/0000814133-26-000112-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-09",
-   "sha256": "5e47dbe29fcb1c35326f349ebcbdbbb5469a74391326c233410310f38343c004",
-   "source": "sec_13dg",
-   "tickers": [
-    "ASYS"
-   ],
-   "title": "Wasatch Advisors LP détient 6,8 % de AMTECH SYSTEMS INC (13G, placement passif)"
   },
   "sec_13dg:0000886982-26-000585": {
    "amount_max": null,
@@ -3903,63 +3520,6 @@
     "AOMC"
    ],
    "title": "Two Seas Capital LP passe sous 5 % de ODYSSEY MARINE EXPLORATION INC : il en détient maintenant 2 % (13D, intentions actives, mise à jour n° 1)"
-  },
-  "sec_13dg:0000906304-26-000183": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-22T08:44:32+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 1687252.0,
-    "amendement": null,
-    "bourse": "Nasdaq",
-    "but_sous_evalue": null,
-    "cik_emetteur": "0001495320",
-    "cik_sujet_entete": "0001495320",
-    "date_evenement": "2026-09-30",
-    "declarant": "ROYCE & ASSOCIATES LP",
-    "extrait_but": null,
-    "nb_personnes": 1,
-    "nom_emetteur": "Vera Bradley, Inc.",
-    "pourcentage": 5.88,
-    "type": "SCHEDULE 13G",
-    "types_declarants": [
-     "IA"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "ROYCE & ASSOCIATES LP",
-    "Vera Bradley, Inc."
-   ],
-   "id": "sec_13dg:0000906304-26-000183",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-09-30",
-   "official_id": "0000906304-26-000183",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1495320/000090630426000183/0000906304-26-000183-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-21",
-   "sha256": "8916e13df0eebc79d5c864f6c7e64fd76acf9f514e461191883b958dea67dd14",
-   "source": "sec_13dg",
-   "tickers": [
-    "VRA"
-   ],
-   "title": "ROYCE & ASSOCIATES LP détient 5,88 % de Vera Bradley, Inc. (13G, placement passif)"
   },
   "sec_13dg:0000919574-26-008125": {
    "amount_max": null,
@@ -5374,234 +4934,6 @@
    ],
    "title": "Clear Street Group Inc. détient 5,71 % de Kartoon Studios, Inc. (13G, placement passif)"
   },
-  "sec_13dg:0002012383-26-003352": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-28T09:49:21+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 1327917083.0,
-    "amendement": null,
-    "bourse": "NYSE",
-    "but_sous_evalue": null,
-    "cik_emetteur": "0001046179",
-    "cik_sujet_entete": "0001046179",
-    "date_evenement": "2026-09-30",
-    "declarant": "BlackRock, Inc.",
-    "extrait_but": null,
-    "nb_personnes": 1,
-    "nom_emetteur": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-    "pourcentage": 5.1,
-    "type": "SCHEDULE 13G",
-    "types_declarants": [
-     "HC"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "BlackRock, Inc.",
-    "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"
-   ],
-   "id": "sec_13dg:0002012383-26-003352",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-09-30",
-   "official_id": "0002012383-26-003352",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1046179/000201238326003352/0002012383-26-003352-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-27",
-   "sha256": "f50c27d69c267879367315044b77b5cba47a6773c2f11b0d76a4a759d781588a",
-   "source": "sec_13dg",
-   "tickers": [
-    "TSM"
-   ],
-   "title": "BlackRock, Inc. détient 5,1 % de TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD (13G, placement passif)"
-  },
-  "sec_13dg:0002012383-26-003737": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-28T09:49:37+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 7365054.0,
-    "amendement": null,
-    "bourse": "NYSE",
-    "but_sous_evalue": null,
-    "cik_emetteur": "0002126198",
-    "cik_sujet_entete": "0002126198",
-    "date_evenement": "2026-09-30",
-    "declarant": "BlackRock, Inc.",
-    "extrait_but": null,
-    "nb_personnes": 1,
-    "nom_emetteur": "EXPRO LTD",
-    "pourcentage": 6.6,
-    "type": "SCHEDULE 13G",
-    "types_declarants": [
-     "HC"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "BlackRock, Inc.",
-    "Expro Ltd"
-   ],
-   "id": "sec_13dg:0002012383-26-003737",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-09-30",
-   "official_id": "0002012383-26-003737",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/2126198/000201238326003737/0002012383-26-003737-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-27",
-   "sha256": "33a611317f9c8d8d8238ee81de998abb6f8dfab41ef98677ebcccbf009847d92",
-   "source": "sec_13dg",
-   "tickers": [
-    "XPRO"
-   ],
-   "title": "BlackRock, Inc. détient 6,6 % de Expro Ltd (13G, placement passif)"
-  },
-  "sec_13dg:0002012383-26-003907": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-28T09:49:34+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 4819281.0,
-    "amendement": null,
-    "bourse": "Nasdaq",
-    "but_sous_evalue": null,
-    "cik_emetteur": "0001861657",
-    "cik_sujet_entete": "0001861657",
-    "date_evenement": "2026-09-30",
-    "declarant": "BlackRock, Inc.",
-    "extrait_but": null,
-    "nb_personnes": 1,
-    "nom_emetteur": "Canton Strategic Holdings, Inc.",
-    "pourcentage": 6.0,
-    "type": "SCHEDULE 13G",
-    "types_declarants": [
-     "HC"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "BlackRock, Inc.",
-    "Canton Strategic Holdings, Inc."
-   ],
-   "id": "sec_13dg:0002012383-26-003907",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-09-30",
-   "official_id": "0002012383-26-003907",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1861657/000201238326003907/0002012383-26-003907-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-27",
-   "sha256": "5ae8a8ce164944c6f0267e7ff95c94f66a9b103eefab382e65100de944bedd2e",
-   "source": "sec_13dg",
-   "tickers": [
-    "CNTN"
-   ],
-   "title": "BlackRock, Inc. détient 6 % de Canton Strategic Holdings, Inc. (13G, placement passif)"
-  },
-  "sec_13dg:0002052113-26-001076": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "baleines",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "emetteur_coherent": true,
-    "empreinte": true,
-    "pourcentage_valide": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-28T09:49:28+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 731963.0,
-    "amendement": null,
-    "bourse": "NYSE",
-    "but_sous_evalue": null,
-    "cik_emetteur": "0001533615",
-    "cik_sujet_entete": "0001533615",
-    "date_evenement": "2026-09-30",
-    "declarant": "BlackRock Portfolio Management LLC",
-    "extrait_but": null,
-    "nb_personnes": 1,
-    "nom_emetteur": "CHIRON REAL ESTATE INC",
-    "pourcentage": 5.5,
-    "type": "SCHEDULE 13G",
-    "types_declarants": [
-     "HC"
-    ]
-   },
-   "direction": 0,
-   "entities": [
-    "BlackRock Portfolio Management LLC",
-    "Chiron Real Estate Inc."
-   ],
-   "id": "sec_13dg:0002052113-26-001076",
-   "kind": "plus_5_pourcent",
-   "notes": [],
-   "occurred_on": "2026-09-30",
-   "official_id": "0002052113-26-001076",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1533615/000205211326001076/0002052113-26-001076-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-27",
-   "sha256": "42bcb55381a3f5c41e2306d1cbf173330e931a032966cdf0e2df50af25ff1680",
-   "source": "sec_13dg",
-   "tickers": [
-    "XRN"
-   ],
-   "title": "BlackRock Portfolio Management LLC détient 5,5 % de Chiron Real Estate Inc. (13G, placement passif)"
-  },
   "sec_13f:0000919574-26-008062:874039100": {
    "amount_max": 797002250,
    "amount_min": 797002250,
@@ -5900,57 +5232,6 @@
    ],
    "title": "OXFORD INDUSTRIES INC : contrat important signé"
   },
-  "sec_8k:0001104659-26-114193": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-08T10:42:52+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "NYSE",
-    "cik": "0001838406",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "BKV Corp"
-   ],
-   "id": "sec_8k:0001104659-26-114193",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-10-02",
-   "official_id": "0001104659-26-114193",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926114193/0001104659-26-114193-index.htm",
-   "parser_version": "sec-7",
-   "published_on": "2026-10-07",
-   "sha256": "1515285d63ab8f4612199ca6d29a92205f546589a294d0a151a81d1f0deee910",
-   "source": "sec_8k",
-   "tickers": [
-    "BKV"
-   ],
-   "title": "BKV Corp : contrat important signé"
-  },
   "sec_8k:0001104659-26-137021": {
    "amount_max": null,
    "amount_min": null,
@@ -6172,330 +5453,6 @@
     "AOMC"
    ],
    "title": "ODYSSEY MARINE EXPLORATION INC : contrat important signé + acquisition ou vente d'actifs complétée + changement de contrôle"
-  },
-  "sec_8k:0001213900-26-106849": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-06T02:24:57+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "NYSE",
-    "cik": "0001795091",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "OS Therapies Inc"
-   ],
-   "id": "sec_8k:0001213900-26-106849",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-09-29",
-   "official_id": "0001213900-26-106849",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1795091/000121390026106849/0001213900-26-106849-index.htm",
-   "parser_version": "sec-7",
-   "published_on": "2026-10-05",
-   "sha256": "a185417c26bc07cec0258e2d694462e7ee356a283ac5d4bf3f7bcae094c04ef2",
-   "source": "sec_8k",
-   "tickers": [
-    "OSTX"
-   ],
-   "title": "OS Therapies Inc : contrat important signé"
-  },
-  "sec_8k:0001213900-26-109108": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-14T08:51:26+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0002033770",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     },
-     {
-      "direction": 0,
-      "item": "2.01",
-      "libelle": "acquisition ou vente d'actifs complétée",
-      "officiel": "Completion of Acquisition or Disposition of Assets"
-     },
-     {
-      "direction": -1,
-      "item": "3.01",
-      "libelle": "avis de retrait de la bourse",
-      "officiel": "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": -1,
-   "entities": [
-    "CID Holdco, Inc."
-   ],
-   "id": "sec_8k:0001213900-26-109108",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-10-09",
-   "official_id": "0001213900-26-109108",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/0001213900-26-109108-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-13",
-   "sha256": "4f27097abdc8410f672da093c80fd6978edd7c6e8f60b19edfcab2c443d86fea",
-   "source": "sec_8k",
-   "tickers": [
-    "DAIC"
-   ],
-   "title": "CID Holdco, Inc. : contrat important signé + acquisition ou vente d'actifs complétée + avis de retrait de la bourse"
-  },
-  "sec_8k:0001213900-26-110296": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-17T07:55:07+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0002033770",
-    "items": [
-     {
-      "direction": -1,
-      "item": "1.02",
-      "libelle": "contrat important résilié",
-      "officiel": "Termination of a Material Definitive Agreement"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": -1,
-   "entities": [
-    "CID Holdco, Inc."
-   ],
-   "id": "sec_8k:0001213900-26-110296",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-10-09",
-   "official_id": "0001213900-26-110296",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026110296/0001213900-26-110296-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-16",
-   "sha256": "abbb27eefbb4a42827f00cc74975523667720c79d3a4837266efc776ab6d1a07",
-   "source": "sec_8k",
-   "tickers": [
-    "DAIC"
-   ],
-   "title": "CID Holdco, Inc. : contrat important résilié"
-  },
-  "sec_8k:0001213900-26-110497": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-20T08:40:33+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "NYSE",
-    "cik": "0001795091",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "OS Therapies Inc"
-   ],
-   "id": "sec_8k:0001213900-26-110497",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-10-15",
-   "official_id": "0001213900-26-110497",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1795091/000121390026110497/0001213900-26-110497-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-19",
-   "sha256": "480a689b315bb754d56598f11fe2d1288d051a804eeee8345b1ec1ad45f0c3ca",
-   "source": "sec_8k",
-   "tickers": [
-    "OSTX"
-   ],
-   "title": "OS Therapies Inc : contrat important signé"
-  },
-  "sec_8k:0001213900-26-111128": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-22T08:43:41+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0001023994",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     },
-     {
-      "direction": 0,
-      "item": "2.01",
-      "libelle": "acquisition ou vente d'actifs complétée",
-      "officiel": "Completion of Acquisition or Disposition of Assets"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "OLENOX INDUSTRIES INC."
-   ],
-   "id": "sec_8k:0001213900-26-111128",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-10-19",
-   "official_id": "0001213900-26-111128",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026111128/0001213900-26-111128-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-21",
-   "sha256": "0bc1303dfd57e47175322221290666984d660b4cccb553bb47ed541a24d717c4",
-   "source": "sec_8k",
-   "tickers": [
-    "OLOX"
-   ],
-   "title": "OLENOX INDUSTRIES INC. : contrat important signé + acquisition ou vente d'actifs complétée"
-  },
-  "sec_8k:0001213900-26-113934": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-31T09:46:14+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0001023994",
-    "items": [
-     {
-      "direction": 0,
-      "item": "1.01",
-      "libelle": "contrat important signé",
-      "officiel": "Entry into a Material Definitive Agreement"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "OLENOX INDUSTRIES INC."
-   ],
-   "id": "sec_8k:0001213900-26-113934",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-10-27",
-   "official_id": "0001213900-26-113934",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026113934/0001213900-26-113934-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-30",
-   "sha256": "13a96069b6ee442a53a1840a67685b970fab3487f44907018e8d03a5a0593ea7",
-   "source": "sec_8k",
-   "tickers": [
-    "OLOX"
-   ],
-   "title": "OLENOX INDUSTRIES INC. : contrat important signé"
   },
   "sec_8k:0001213900-26-122834": {
    "amount_max": null,
@@ -7649,57 +6606,6 @@
    ],
    "title": "Ocean Power Technologies, Inc. : avis de retrait de la bourse"
   },
-  "sec_8k:0001533615-26-000004": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-06T02:24:47+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "NYSE",
-    "cik": "0001533615",
-    "items": [
-     {
-      "direction": 0,
-      "item": "2.01",
-      "libelle": "acquisition ou vente d'actifs complétée",
-      "officiel": "Completion of Acquisition or Disposition of Assets"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "Chiron Real Estate Inc."
-   ],
-   "id": "sec_8k:0001533615-26-000004",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-10-01",
-   "official_id": "0001533615-26-000004",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1533615/000153361526000004/0001533615-26-000004-index.htm",
-   "parser_version": "sec-7",
-   "published_on": "2026-10-05",
-   "sha256": "468859ea4d476f3f72bb5ee497fb4deda57cc72a8e90d7decb1927ca904d7255",
-   "source": "sec_8k",
-   "tickers": [
-    "XRN"
-   ],
-   "title": "Chiron Real Estate Inc. : acquisition ou vente d'actifs complétée"
-  },
   "sec_8k:0001628280-26-076124": {
    "amount_max": null,
    "amount_min": null,
@@ -8221,108 +7127,6 @@
     "LVWR"
    ],
    "title": "LiveWire Group, Inc. : contrat important signé + avis de retrait de la bourse"
-  },
-  "sec_8k:0002001557-26-000196": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-21T08:42:13+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0002001557",
-    "items": [
-     {
-      "direction": 0,
-      "item": "5.01",
-      "libelle": "changement de contrôle",
-      "officiel": "Changes in Control of Registrant"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": 0,
-   "entities": [
-    "Innventure, Inc."
-   ],
-   "id": "sec_8k:0002001557-26-000196",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-10-19",
-   "official_id": "0002001557-26-000196",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000196/0002001557-26-000196-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-20",
-   "sha256": "4ed7de8e370ca1270a681b880dc9719a8c81cb1e1b87e791d8a952a947dad45c",
-   "source": "sec_8k",
-   "tickers": [
-    "INV"
-   ],
-   "title": "Innventure, Inc. : changement de contrôle"
-  },
-  "sec_8k:0002001557-26-000198": {
-   "amount_max": null,
-   "amount_min": null,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "dates_coherentes": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "items_officiels_reconnus": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symboles_valides": true,
-    "type_8k": true
-   },
-   "collected_at": "2026-10-24T08:14:51+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "bourse": "Nasdaq",
-    "cik": "0002001557",
-    "items": [
-     {
-      "direction": -1,
-      "item": "3.01",
-      "libelle": "avis de retrait de la bourse",
-      "officiel": "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing"
-     }
-    ],
-    "type": "8-K"
-   },
-   "direction": -1,
-   "entities": [
-    "Innventure, Inc."
-   ],
-   "id": "sec_8k:0002001557-26-000198",
-   "kind": "evenement_8k",
-   "notes": [],
-   "occurred_on": "2026-10-23",
-   "official_id": "0002001557-26-000198",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000198/0002001557-26-000198-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-23",
-   "sha256": "b98ed7e3deaa1b90d1c03ab67e4bbde24c2cc65919b5b9d9875dd2e1334e59c1",
-   "source": "sec_8k",
-   "tickers": [
-    "INV"
-   ],
-   "title": "Innventure, Inc. : avis de retrait de la bourse"
   },
   "sec_8k:0002001557-26-000209": {
    "amount_max": null,
@@ -11956,100 +10760,6 @@
     "UBCP"
    ],
    "title": "Clark Jonathan CHASE (administrateur) achète 2 171 actions de UNITED BANCORP INC /OH/"
-  },
-  "sec_form4:0001213900-26-112593:P": {
-   "amount_max": 1163551.29,
-   "amount_min": 1163551.29,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-27T09:06:56+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 2228007.0,
-    "automatique": null,
-    "bourse": "NYSE",
-    "cik_emetteur": "0001702780",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 0.5222,
-    "proprietaires_cik": [
-     "1201333",
-     "1728825",
-     "2159232",
-     "2023628"
-    ],
-    "roles": [
-     "actionnaire de 10 %"
-    ],
-    "symbole_declare": "OPTU",
-    "symboles_sec": [
-     "OPTU"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 2164383.0,
-      "apres": 21713692.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-10-22",
-      "hors_bourse": null,
-      "prix": 0.5196,
-      "titre_valeur": "Class A Common Stock"
-     },
-     {
-      "acquis_cede": "A",
-      "actions": 63624.0,
-      "apres": 21777316.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-10-23",
-      "hors_bourse": null,
-      "prix": 0.612,
-      "titre_valeur": "Class A Common Stock"
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "SUBIN NEIL S",
-    "MILFAM LLC",
-    "MILFAM GP, LLC",
-    "Dark Mirage, LP",
-    "Optimum Communications, Inc."
-   ],
-   "id": "sec_form4:0001213900-26-112593:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-10-22",
-   "official_id": "0001213900-26-112593:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026112593/0001213900-26-112593-index.htm",
-   "parser_version": "sec-8",
-   "published_on": "2026-10-26",
-   "sha256": "b7dcb7539965e507dc924625b758a04110e3d4f4364eb28590de7a52cdab91a1",
-   "source": "sec_form4",
-   "tickers": [
-    "OPTU"
-   ],
-   "title": "SUBIN NEIL S et MILFAM LLC et MILFAM GP, LLC et Dark Mirage, LP (actionnaire de 10 %) achète 2 228 007 actions de Optimum Communications, Inc."
   },
   "sec_form4:0001213900-26-121946:P": {
    "amount_max": 135042.49,
@@ -17131,82 +15841,6 @@
    ],
    "title": "Meslow Andrew (administrateur) achète 15 000 actions de Vera Bradley, Inc."
   },
-  "sec_form4:0001853943-26-000008:P": {
-   "amount_max": 50200.0,
-   "amount_min": 50200.0,
-   "badge": "officiel",
-   "category": "compagnies",
-   "checks": {
-    "champs_requis": true,
-    "code_achat_ou_vente_reel": true,
-    "dates_coherentes": true,
-    "dates_transaction_valides": true,
-    "domaine_officiel": true,
-    "empreinte": true,
-    "montant_coherent": true,
-    "montant_plausible": true,
-    "montant_recalcule": true,
-    "prix_et_actions_positifs": true,
-    "prix_plausible": true,
-    "source_connue": true,
-    "source_officielle": true,
-    "symbole_conforme_sec": true,
-    "symboles_valides": true
-   },
-   "collected_at": "2026-10-08T10:41:52+00:00",
-   "confirmations": [],
-   "currency": "USD",
-   "data": {
-    "actions": 10000.0,
-    "automatique": null,
-    "bourse": "Nasdaq",
-    "cik_emetteur": "0001495320",
-    "hors_bourse": null,
-    "plan_10b5_1": false,
-    "prix_moyen": 5.02,
-    "proprietaires_cik": [
-     "1853943"
-    ],
-    "roles": [
-     "administrateur"
-    ],
-    "symbole_declare": "VRA",
-    "symboles_sec": [
-     "VRA"
-    ],
-    "transactions": [
-     {
-      "acquis_cede": "A",
-      "actions": 10000.0,
-      "apres": 12500.0,
-      "automatique": null,
-      "code": "P",
-      "date": "2026-10-06",
-      "hors_bourse": null,
-      "prix": 5.02
-     }
-    ]
-   },
-   "direction": 1,
-   "entities": [
-    "Brockman Ivan",
-    "Vera Bradley, Inc."
-   ],
-   "id": "sec_form4:0001853943-26-000008:P",
-   "kind": "achat_initie",
-   "notes": [],
-   "occurred_on": "2026-10-06",
-   "official_id": "0001853943-26-000008:P",
-   "official_url": "https://www.sec.gov/Archives/edgar/data/1495320/000185394326000008/0001853943-26-000008-index.htm",
-   "parser_version": "sec-7",
-   "published_on": "2026-10-07",
-   "sha256": "8adb959df2d4d9c18bbf9543f18eed247b910213c9f384d78fefd28937dd1803",
-   "source": "sec_form4",
-   "tickers": [
-    "VRA"
-   ],
-   "title": "Brockman Ivan (administrateur) achète 10 000 actions de Vera Bradley, Inc."
-  },
   "sec_form4:0001853943-26-000010:P": {
    "amount_max": 52167.18,
    "amount_min": 52167.18,
@@ -17945,7 +16579,7 @@
    "title": "Expro Ltd : nouveau programme de rachat d'actions, jusqu'à 100 M$"
   }
  },
- "genere_a": "2027-01-02T02:44:01+00:00",
+ "genere_a": "2027-01-02T10:30:16+00:00",
  "hausse": [
   {
    "bonus": {
@@ -17964,10 +16598,6 @@
     {
      "id": "sec_13f:0000919574-26-008062:874039100",
      "pourquoi": "Vente ou baisse d'un grand fonds : les études portent sur les achats."
-    },
-    {
-     "id": "sec_13dg:0002012383-26-003352",
-     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
     }
    ],
    "depot_recent": "2026-12-28",
@@ -17978,7 +16608,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 4,
+       "age": 5,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -17988,12 +16618,12 @@
         ]
        ],
        "id": "sec_form4:0001046179-26-000886:P",
-       "points": 3.19,
+       "points": 3.12,
        "regle": "achat_dirigeant",
-       "temps": 0.912
+       "temps": 0.891
       },
       {
-       "age": 9,
+       "age": 10,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18003,12 +16633,12 @@
         ]
        ],
        "id": "sec_form4:0001046179-26-000883:P",
-       "points": 2.84,
+       "points": 2.78,
        "regle": "achat_dirigeant",
-       "temps": 0.812
+       "temps": 0.794
       },
       {
-       "age": 9,
+       "age": 10,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18018,127 +16648,107 @@
         ]
        ],
        "id": "sec_form4:0001046179-26-000882:P",
-       "points": 2.84,
+       "points": 2.78,
        "regle": "achat_dirigeant",
-       "temps": 0.812
+       "temps": 0.794
       },
       {
-       "age": 42,
+       "age": 43,
        "base": 2.0,
        "compte": false,
        "facteurs": [],
        "id": "sec_form4:0002114032-26-000002:P",
-       "points": 0.76,
+       "points": 0.74,
        "regle": "achat_dirigeant",
-       "temps": 0.379
+       "temps": 0.37
       },
       {
-       "age": 44,
+       "age": 45,
        "base": 2.0,
        "compte": false,
        "facteurs": [],
        "id": "sec_form4:0001046179-26-000803:P",
-       "points": 0.72,
+       "points": 0.71,
        "regle": "achat_dirigeant",
-       "temps": 0.362
+       "temps": 0.354
       },
       {
-       "age": 53,
+       "age": 54,
        "base": 2.0,
        "compte": false,
        "facteurs": [],
        "id": "sec_form4:0001046179-26-000734:P",
-       "points": 0.59,
+       "points": 0.57,
        "regle": "achat_dirigeant",
-       "temps": 0.294
+       "temps": 0.287
       },
       {
-       "age": 59,
+       "age": 60,
        "base": 2.0,
        "compte": false,
        "facteurs": [],
        "id": "sec_form4:0001046179-26-000732:P",
-       "points": 0.51,
+       "points": 0.5,
        "regle": "achat_dirigeant",
-       "temps": 0.256
+       "temps": 0.25
       }
      ],
-     "points": 3.19,
+     "points": 3.12,
      "sens": 1
     },
     {
      "famille": "elus",
      "infos": [
       {
-       "age": 10,
+       "age": 11,
        "base": 1.0,
        "compte": true,
        "facteurs": [],
        "id": "chambre_ptr:20035402:TSM:P",
-       "points": 0.79,
+       "points": 0.78,
        "regle": "achat_elu",
-       "temps": 0.794
+       "temps": 0.776
       },
       {
-       "age": 39,
+       "age": 40,
        "base": 1.0,
        "compte": false,
        "facteurs": [],
        "id": "chambre_ptr:20035776:TSM:P",
-       "points": 0.41,
+       "points": 0.4,
        "regle": "achat_elu",
-       "temps": 0.406
-      },
-      {
-       "age": 71,
-       "base": 1.0,
-       "compte": false,
-       "facteurs": [],
-       "id": "chambre_ptr:20035669:TSM:P",
-       "points": 0.19,
-       "regle": "achat_elu",
-       "temps": 0.194
-      },
-      {
-       "age": 81,
-       "base": 1.0,
-       "compte": false,
-       "facteurs": [],
-       "id": "chambre_ptr:20035622:TSM:P",
-       "points": 0.15,
-       "regle": "achat_elu",
-       "temps": 0.154
+       "temps": 0.397
       }
      ],
-     "points": 0.79,
+     "points": 0.78,
      "sens": 1
     },
     {
      "famille": "fonds",
      "infos": [
       {
-       "age": 46,
+       "age": 47,
        "base": 1.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_13f:0000919574-26-008115:874039100",
-       "points": 0.59,
+       "points": 0.58,
        "regle": "fonds_13f",
-       "temps": 0.588
+       "temps": 0.581
       }
      ],
-     "points": 0.59,
+     "points": 0.58,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
    "note10": 10.0,
-   "note10_sans_bonus": 8.8,
+   "note10_sans_bonus": 8.7,
    "note10_sans_taille": 10.0,
-   "plus": 6.86,
+   "plus": 6.71,
    "recent": false,
-   "score": 6.86,
+   "score": 6.71,
    "symbole": "TSM",
    "taille": {
     "raison": "compagnie étrangère ou sans rapports américains (10-K, 10-Q) : ses titres cotés aux États-Unis peuvent valoir plusieurs actions",
@@ -18169,7 +16779,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 10,
+       "age": 11,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -18187,12 +16797,12 @@
         ]
        ],
        "id": "sec_form4:0001654954-26-010797:P",
-       "points": 6.25,
+       "points": 6.11,
        "regle": "achat_dirigeant",
-       "temps": 0.794
+       "temps": 0.776
       },
       {
-       "age": 15,
+       "age": 16,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18210,12 +16820,12 @@
         ]
        ],
        "id": "sec_form4:0001104659-26-138625:P",
-       "points": 5.57,
+       "points": 5.44,
        "regle": "achat_dirigeant",
-       "temps": 0.707
+       "temps": 0.691
       }
      ],
-     "points": 6.25,
+     "points": 6.11,
      "sens": 1
     }
    ],
@@ -18223,10 +16833,10 @@
    "nom": "Ivanhoe Electric Inc.",
    "note10": 10.0,
    "note10_sans_bonus": 10.0,
-   "note10_sans_taille": 8.5,
-   "plus": 6.25,
+   "note10_sans_taille": 8.4,
+   "plus": 6.11,
    "recent": false,
-   "score": 6.25,
+   "score": 6.11,
    "symbole": "IE",
    "taille": {
     "actions": [
@@ -18261,7 +16871,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 10,
+       "age": 11,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -18279,12 +16889,12 @@
         ]
        ],
        "id": "sec_form4:0001193125-26-506877:P",
-       "points": 6.25,
+       "points": 6.11,
        "regle": "achat_dirigeant",
-       "temps": 0.794
+       "temps": 0.776
       },
       {
-       "age": 10,
+       "age": 11,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18298,12 +16908,12 @@
         ]
        ],
        "id": "sec_form4:0001193125-26-506881:P",
-       "points": 4.17,
+       "points": 4.07,
        "regle": "achat_dirigeant",
-       "temps": 0.794
+       "temps": 0.776
       },
       {
-       "age": 10,
+       "age": 11,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18317,12 +16927,12 @@
         ]
        ],
        "id": "sec_form4:0001193125-26-506871:P",
-       "points": 4.17,
+       "points": 4.07,
        "regle": "achat_dirigeant",
-       "temps": 0.794
+       "temps": 0.776
       }
      ],
-     "points": 6.25,
+     "points": 6.11,
      "sens": 1
     }
    ],
@@ -18330,10 +16940,10 @@
    "nom": "Exzeo Group, Inc.",
    "note10": 10.0,
    "note10_sans_bonus": 10.0,
-   "note10_sans_taille": 8.5,
-   "plus": 6.25,
+   "note10_sans_taille": 8.4,
+   "plus": 6.11,
    "recent": false,
-   "score": 6.25,
+   "score": 6.11,
    "symbole": "XZO",
    "taille": {
     "actions": [
@@ -18359,12 +16969,7 @@
     "moins": 1.0,
     "plus": 1.0
    },
-   "contexte": [
-    {
-     "id": "sec_13dg:0000814133-26-000112",
-     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
-    }
-   ],
+   "contexte": [],
    "depot_recent": "2026-12-17",
    "depuis": "2026-12-18T09:44:36+00:00",
    "derniere_info": "2026-12-17",
@@ -18373,7 +16978,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 15,
+       "age": 16,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -18391,12 +16996,12 @@
         ]
        ],
        "id": "sec_form4:0002136935-26-000010:P",
-       "points": 5.57,
+       "points": 5.44,
        "regle": "achat_dirigeant",
-       "temps": 0.707
+       "temps": 0.691
       },
       {
-       "age": 15,
+       "age": 16,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18414,23 +17019,23 @@
         ]
        ],
        "id": "sec_form4:0001223192-26-000008:P",
-       "points": 5.57,
+       "points": 5.44,
        "regle": "achat_dirigeant",
-       "temps": 0.707
+       "temps": 0.691
       }
      ],
-     "points": 5.57,
+     "points": 5.44,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "AMTECH SYSTEMS INC",
-   "note10": 9.6,
-   "note10_sans_bonus": 9.6,
-   "note10_sans_taille": 8.1,
-   "plus": 5.57,
+   "note10": 9.5,
+   "note10_sans_bonus": 9.5,
+   "note10_sans_taille": 8.0,
+   "plus": 5.44,
    "recent": false,
-   "score": 5.57,
+   "score": 5.44,
    "symbole": "ASYS",
    "taille": {
     "actions": [
@@ -18472,10 +17077,6 @@
     {
      "id": "sec_rachats:0001437749-26-034515",
      "pourquoi": "Annonce de rachat d'actions : un plafond autorisé, pas un achat fait. L'étude d'Ikenberry, Lakonishok et Vermaelen (annonces de 1980 à 1990) trouve +12,1 % sur 4 ans par rapport à des actions comparables, mais surtout pour les actions bon marché (+45,3 %) et rien pour les actions chères."
-    },
-    {
-     "id": "sec_13dg:0002012383-26-003737",
-     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
     }
    ],
    "depot_recent": "2026-12-17",
@@ -18486,7 +17087,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 15,
+       "age": 16,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -18504,12 +17105,12 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-040179:P",
-       "points": 5.57,
+       "points": 5.44,
        "regle": "achat_dirigeant",
-       "temps": 0.707
+       "temps": 0.691
       },
       {
-       "age": 15,
+       "age": 16,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18523,23 +17124,23 @@
         ]
        ],
        "id": "sec_form4:0001437749-26-040180:P",
-       "points": 3.71,
+       "points": 3.63,
        "regle": "achat_dirigeant",
-       "temps": 0.707
+       "temps": 0.691
       }
      ],
-     "points": 5.57,
+     "points": 5.44,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "Expro Ltd",
-   "note10": 9.6,
-   "note10_sans_bonus": 9.6,
-   "note10_sans_taille": 8.1,
-   "plus": 5.57,
+   "note10": 9.5,
+   "note10_sans_bonus": 9.5,
+   "note10_sans_taille": 8.0,
+   "plus": 5.44,
    "recent": false,
-   "score": 5.57,
+   "score": 5.44,
    "symbole": "XPRO",
    "taille": {
     "actions": [
@@ -18574,7 +17175,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 31,
+       "age": 32,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -18588,12 +17189,12 @@
         ]
        ],
        "id": "sec_form4:0001332349-26-000076:P",
-       "points": 2.57,
+       "points": 2.51,
        "regle": "achat_dirigeant",
-       "temps": 0.489
+       "temps": 0.477
       },
       {
-       "age": 31,
+       "age": 32,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18603,50 +17204,50 @@
         ]
        ],
        "id": "sec_form4:0001332349-26-000078:P",
-       "points": 1.71,
+       "points": 1.67,
        "regle": "achat_dirigeant",
-       "temps": 0.489
+       "temps": 0.477
       },
       {
-       "age": 50,
+       "age": 51,
        "base": 2.0,
        "compte": false,
        "facteurs": [],
        "id": "sec_form4:0001332349-26-000074:P",
-       "points": 0.63,
+       "points": 0.62,
        "regle": "achat_dirigeant",
-       "temps": 0.315
+       "temps": 0.308
       }
      ],
-     "points": 2.57,
+     "points": 2.51,
      "sens": 1
     },
     {
      "famille": "activistes",
      "infos": [
       {
-       "age": 43,
+       "age": 44,
        "base": 5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_13dg:0000902664-26-004629",
-       "points": 1.85,
+       "points": 1.81,
        "regle": "activiste_13d",
-       "temps": 0.37
+       "temps": 0.362
       }
      ],
-     "points": 1.85,
+     "points": 1.81,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "Brookdale Senior Living Inc.",
-   "note10": 9.6,
-   "note10_sans_bonus": 8.7,
-   "note10_sans_taille": 9.6,
-   "plus": 5.52,
+   "note10": 9.5,
+   "note10_sans_bonus": 8.6,
+   "note10_sans_taille": 9.5,
+   "plus": 5.39,
    "recent": false,
-   "score": 5.52,
+   "score": 5.39,
    "symbole": "BKD",
    "taille": {
     "actions": [
@@ -18686,7 +17287,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -18704,28 +17305,9 @@
         ]
        ],
        "id": "sec_form4:0001193125-26-499331:P",
-       "points": 5.44,
+       "points": 5.32,
        "regle": "achat_dirigeant",
-       "temps": 0.691
-      },
-      {
-       "age": 15,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001193125-26-501306:P",
-       "points": 3.71,
-       "regle": "achat_dirigeant",
-       "temps": 0.707
+       "temps": 0.675
       },
       {
        "age": 16,
@@ -18741,13 +17323,32 @@
          1.5
         ]
        ],
-       "id": "sec_form4:0001193125-26-499326:P",
+       "id": "sec_form4:0001193125-26-501306:P",
        "points": 3.63,
        "regle": "achat_dirigeant",
        "temps": 0.691
       },
       {
-       "age": 28,
+       "age": 17,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001193125-26-499326:P",
+       "points": 3.54,
+       "regle": "achat_dirigeant",
+       "temps": 0.675
+      },
+      {
+       "age": 29,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18757,12 +17358,12 @@
         ]
        ],
        "id": "sec_form4:0001193125-26-488339:P",
-       "points": 1.57,
+       "points": 1.54,
        "regle": "achat_dirigeant",
-       "temps": 0.524
+       "temps": 0.512
       },
       {
-       "age": 38,
+       "age": 39,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18772,12 +17373,12 @@
         ]
        ],
        "id": "sec_form4:0001193125-26-475630:P",
-       "points": 1.25,
+       "points": 1.22,
        "regle": "achat_dirigeant",
-       "temps": 0.416
+       "temps": 0.406
       },
       {
-       "age": 59,
+       "age": 60,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18787,23 +17388,23 @@
         ]
        ],
        "id": "sec_form4:0001193125-26-445315:P",
-       "points": 0.77,
+       "points": 0.75,
        "regle": "achat_dirigeant",
-       "temps": 0.256
+       "temps": 0.25
       }
      ],
-     "points": 5.44,
+     "points": 5.32,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "FINANCIAL INSTITUTIONS INC",
-   "note10": 9.5,
-   "note10_sans_bonus": 9.5,
+   "note10": 9.4,
+   "note10_sans_bonus": 9.4,
    "note10_sans_taille": 8.0,
-   "plus": 5.44,
+   "plus": 5.32,
    "recent": false,
-   "score": 5.44,
+   "score": 5.32,
    "symbole": "FISI",
    "taille": {
     "actions": [
@@ -18841,10 +17442,6 @@
     {
      "id": "sec_8k:0000075288-26-000103",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "chambre_ptr:20035622:OXM:S",
-     "pourquoi": "Vente d'un élu : les études ne montrent rien."
     }
    ],
    "depot_recent": "2026-12-16",
@@ -18855,7 +17452,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -18873,12 +17470,12 @@
         ]
        ],
        "id": "sec_form4:0000075288-26-000110:P",
-       "points": 5.44,
+       "points": 5.32,
        "regle": "achat_dirigeant",
-       "temps": 0.691
+       "temps": 0.675
       },
       {
-       "age": 16,
+       "age": 17,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18892,23 +17489,23 @@
         ]
        ],
        "id": "sec_form4:0000075288-26-000119:P",
-       "points": 3.63,
+       "points": 3.54,
        "regle": "achat_dirigeant",
-       "temps": 0.691
+       "temps": 0.675
       }
      ],
-     "points": 5.44,
+     "points": 5.32,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "OXFORD INDUSTRIES INC",
-   "note10": 9.5,
-   "note10_sans_bonus": 9.5,
+   "note10": 9.4,
+   "note10_sans_bonus": 9.4,
    "note10_sans_taille": 8.0,
-   "plus": 5.44,
+   "plus": 5.32,
    "recent": false,
-   "score": 5.44,
+   "score": 5.32,
    "symbole": "OXM",
    "taille": {
     "actions": [
@@ -18943,7 +17540,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 14,
+       "age": 15,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -18957,12 +17554,12 @@
         ]
        ],
        "id": "sec_form4:0001193125-26-503467:P",
-       "points": 3.8,
+       "points": 3.71,
        "regle": "achat_dirigeant",
-       "temps": 0.724
+       "temps": 0.707
       },
       {
-       "age": 14,
+       "age": 15,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -18976,40 +17573,40 @@
         ]
        ],
        "id": "sec_form4:0001193125-26-503415:P",
-       "points": 3.8,
+       "points": 3.71,
        "regle": "achat_dirigeant",
-       "temps": 0.724
+       "temps": 0.707
       }
      ],
-     "points": 3.8,
+     "points": 3.71,
      "sens": 1
     },
     {
      "famille": "elus",
      "infos": [
       {
-       "age": 59,
+       "age": 60,
        "base": 1.0,
        "compte": true,
        "facteurs": [],
        "id": "chambre_ptr:20035763:FMAO:P",
-       "points": 0.26,
+       "points": 0.25,
        "regle": "achat_elu",
-       "temps": 0.256
+       "temps": 0.25
       }
      ],
-     "points": 0.26,
+     "points": 0.25,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "FARMERS & MERCHANTS BANCORP INC",
-   "note10": 9.2,
-   "note10_sans_bonus": 8.4,
-   "note10_sans_taille": 7.9,
-   "plus": 5.07,
+   "note10": 9.1,
+   "note10_sans_bonus": 8.3,
+   "note10_sans_taille": 7.8,
+   "plus": 4.95,
    "recent": false,
-   "score": 5.07,
+   "score": 4.95,
    "symbole": "FMAO",
    "taille": {
     "actions": [
@@ -19065,65 +17662,65 @@
      "famille": "activistes",
      "infos": [
       {
-       "age": 32,
+       "age": 33,
        "base": 5.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_13dg:0001085146-26-000958",
-       "points": 2.39,
+       "points": 2.33,
        "regle": "activiste_13d",
-       "temps": 0.477
+       "temps": 0.467
       }
      ],
-     "points": 2.39,
+     "points": 2.33,
      "sens": 1
     },
     {
      "famille": "inities",
      "infos": [
       {
-       "age": 11,
+       "age": 12,
        "base": 2.0,
        "compte": true,
        "facteurs": [],
        "id": "sec_form4:0001104659-26-139650:P",
-       "points": 1.55,
+       "points": 1.52,
        "regle": "achat_dirigeant",
-       "temps": 0.776
+       "temps": 0.758
       },
       {
-       "age": 42,
+       "age": 43,
        "base": 2.0,
        "compte": false,
        "facteurs": [],
        "id": "sec_form4:0001104659-26-130671:P",
-       "points": 0.76,
+       "points": 0.74,
        "regle": "achat_dirigeant",
-       "temps": 0.379
+       "temps": 0.37
       },
       {
-       "age": 58,
+       "age": 59,
        "base": 2.0,
        "compte": false,
        "facteurs": [],
        "id": "sec_form4:0001104659-26-122691:P",
-       "points": 0.52,
+       "points": 0.51,
        "regle": "achat_dirigeant",
-       "temps": 0.262
+       "temps": 0.256
       }
      ],
-     "points": 1.55,
+     "points": 1.52,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "KNOT Offshore Partners LP",
-   "note10": 9.1,
-   "note10_sans_bonus": 8.3,
-   "note10_sans_taille": 9.1,
-   "plus": 4.92,
+   "note10": 9.0,
+   "note10_sans_bonus": 8.2,
+   "note10_sans_taille": 9.0,
+   "plus": 4.81,
    "recent": false,
-   "score": 4.92,
+   "score": 4.81,
    "symbole": "KNOP",
    "taille": {
     "raison": "compagnie étrangère ou sans rapports américains (10-K, 10-Q) : ses titres cotés aux États-Unis peuvent valoir plusieurs actions",
@@ -19148,10 +17745,6 @@
     {
      "id": "sec_13dg:0001104659-26-139195",
      "pourquoi": "Mise à jour d'un 13D ou passage sous 5 % : seul le premier dépôt compte."
-    },
-    {
-     "id": "sec_8k:0001104659-26-114193",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     }
    ],
    "depot_recent": "2026-12-10",
@@ -19162,7 +17755,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 22,
+       "age": 23,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -19180,12 +17773,12 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-078491:P",
-       "points": 4.74,
+       "points": 4.63,
        "regle": "achat_dirigeant",
-       "temps": 0.602
+       "temps": 0.588
       },
       {
-       "age": 22,
+       "age": 23,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -19199,23 +17792,23 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-078489:P",
-       "points": 3.16,
+       "points": 3.09,
        "regle": "achat_dirigeant",
-       "temps": 0.602
+       "temps": 0.588
       }
      ],
-     "points": 4.74,
+     "points": 4.63,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "BKV Corp",
-   "note10": 9.0,
-   "note10_sans_bonus": 9.0,
+   "note10": 8.9,
+   "note10_sans_bonus": 8.9,
    "note10_sans_taille": 7.6,
-   "plus": 4.74,
+   "plus": 4.63,
    "recent": false,
-   "score": 4.74,
+   "score": 4.63,
    "symbole": "BKV",
    "taille": {
     "actions": [
@@ -19250,7 +17843,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 2,
+       "age": 3,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -19264,12 +17857,12 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-081470:P",
-       "points": 4.3,
+       "points": 4.2,
        "regle": "achat_dirigeant",
-       "temps": 0.955
+       "temps": 0.933
       },
       {
-       "age": 44,
+       "age": 45,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -19287,12 +17880,12 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-074680:P",
-       "points": 2.85,
+       "points": 2.78,
        "regle": "achat_dirigeant",
-       "temps": 0.362
+       "temps": 0.354
       },
       {
-       "age": 43,
+       "age": 44,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -19306,23 +17899,23 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-074987:P",
-       "points": 1.94,
+       "points": 1.9,
        "regle": "achat_dirigeant",
-       "temps": 0.37
+       "temps": 0.362
       }
      ],
-     "points": 4.3,
+     "points": 4.2,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "Ellington Financial Inc.",
-   "note10": 8.6,
-   "note10_sans_bonus": 8.6,
-   "note10_sans_taille": 7.4,
-   "plus": 4.3,
-   "recent": true,
-   "score": 4.3,
+   "note10": 8.5,
+   "note10_sans_bonus": 8.5,
+   "note10_sans_taille": 7.3,
+   "plus": 4.2,
+   "recent": false,
+   "score": 4.2,
    "symbole": "EFC",
    "taille": {
     "actions": [
@@ -19357,7 +17950,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 2,
+       "age": 3,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -19371,23 +17964,23 @@
         ]
        ],
        "id": "sec_form4:0001400706-26-000013:P",
-       "points": 4.3,
+       "points": 4.2,
        "regle": "achat_dirigeant",
-       "temps": 0.955
+       "temps": 0.933
       }
      ],
-     "points": 4.3,
+     "points": 4.2,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "Vitesse Energy, Inc.",
-   "note10": 8.6,
-   "note10_sans_bonus": 8.6,
-   "note10_sans_taille": 7.4,
-   "plus": 4.3,
-   "recent": true,
-   "score": 4.3,
+   "note10": 8.5,
+   "note10_sans_bonus": 8.5,
+   "note10_sans_taille": 7.3,
+   "plus": 4.2,
+   "recent": false,
+   "score": 4.2,
    "symbole": "VTS",
    "taille": {
     "actions": [
@@ -19427,7 +18020,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 9,
+       "age": 10,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -19441,28 +18034,9 @@
         ]
        ],
        "id": "sec_form4:0001104659-26-140492:P",
-       "points": 4.26,
+       "points": 4.17,
        "regle": "achat_dirigeant",
-       "temps": 0.812
-      },
-      {
-       "age": 9,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Groupe d'achats",
-         1.75
-        ],
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001104659-26-140490:P",
-       "points": 4.26,
-       "regle": "achat_dirigeant",
-       "temps": 0.812
+       "temps": 0.794
       },
       {
        "age": 10,
@@ -19478,24 +18052,43 @@
          1.5
         ]
        ],
-       "id": "sec_form4:0001104659-26-139953:P",
+       "id": "sec_form4:0001104659-26-140490:P",
        "points": 4.17,
        "regle": "achat_dirigeant",
        "temps": 0.794
+      },
+      {
+       "age": 11,
+       "base": 2.0,
+       "compte": false,
+       "facteurs": [
+        [
+         "Groupe d'achats",
+         1.75
+        ],
+        [
+         "Petite compagnie",
+         1.5
+        ]
+       ],
+       "id": "sec_form4:0001104659-26-139953:P",
+       "points": 4.07,
+       "regle": "achat_dirigeant",
+       "temps": 0.776
       }
      ],
-     "points": 4.26,
+     "points": 4.17,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "Energy Services of America CORP",
-   "note10": 8.6,
-   "note10_sans_bonus": 8.6,
-   "note10_sans_taille": 7.4,
-   "plus": 4.26,
+   "note10": 8.5,
+   "note10_sans_bonus": 8.5,
+   "note10_sans_taille": 7.3,
+   "plus": 4.17,
    "recent": false,
-   "score": 4.26,
+   "score": 4.17,
    "symbole": "ESOA",
    "taille": {
     "actions": [
@@ -19539,7 +18132,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 9,
+       "age": 10,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -19553,12 +18146,12 @@
         ]
        ],
        "id": "sec_form4:0002117342-26-000004:P",
-       "points": 4.26,
+       "points": 4.17,
        "regle": "achat_dirigeant",
-       "temps": 0.812
+       "temps": 0.794
       },
       {
-       "age": 9,
+       "age": 10,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -19568,23 +18161,23 @@
         ]
        ],
        "id": "sec_form4:0001709630-26-000007:P",
-       "points": 2.84,
+       "points": 2.78,
        "regle": "achat_dirigeant",
-       "temps": 0.812
+       "temps": 0.794
       }
      ],
-     "points": 4.26,
+     "points": 4.17,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "GOLAR LNG LTD",
-   "note10": 8.6,
-   "note10_sans_bonus": 8.6,
-   "note10_sans_taille": 8.6,
-   "plus": 4.26,
+   "note10": 8.5,
+   "note10_sans_bonus": 8.5,
+   "note10_sans_taille": 8.5,
+   "plus": 4.17,
    "recent": false,
-   "score": 4.26,
+   "score": 4.17,
    "symbole": "GLNG",
    "taille": {
     "raison": "compagnie étrangère ou sans rapports américains (10-K, 10-Q) : ses titres cotés aux États-Unis peuvent valoir plusieurs actions",
@@ -19619,7 +18212,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 3,
+       "age": 4,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -19633,23 +18226,23 @@
         ]
        ],
        "id": "sec_form4:0001376339-26-000101:P",
-       "points": 4.2,
+       "points": 4.1,
        "regle": "achat_dirigeant",
-       "temps": 0.933
+       "temps": 0.912
       }
      ],
-     "points": 4.2,
+     "points": 4.1,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "MIMEDX GROUP, INC.",
-   "note10": 8.5,
-   "note10_sans_bonus": 8.5,
+   "note10": 8.4,
+   "note10_sans_bonus": 8.4,
    "note10_sans_taille": 7.3,
-   "plus": 4.2,
+   "plus": 4.1,
    "recent": false,
-   "score": 4.2,
+   "score": 4.1,
    "symbole": "MDXG",
    "taille": {
     "actions": [
@@ -19689,7 +18282,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 3,
+       "age": 4,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -19703,12 +18296,12 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-081421:P",
-       "points": 4.2,
+       "points": 4.1,
        "regle": "achat_dirigeant",
-       "temps": 0.933
+       "temps": 0.912
       },
       {
-       "age": 4,
+       "age": 5,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -19718,23 +18311,23 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-081305:P",
-       "points": 2.74,
+       "points": 2.67,
        "regle": "achat_dirigeant",
-       "temps": 0.912
+       "temps": 0.891
       }
      ],
-     "points": 4.2,
+     "points": 4.1,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "TPG Mortgage Investment Trust, Inc.",
-   "note10": 8.5,
-   "note10_sans_bonus": 8.5,
+   "note10": 8.4,
+   "note10_sans_bonus": 8.4,
    "note10_sans_taille": 7.3,
-   "plus": 4.2,
+   "plus": 4.1,
    "recent": false,
-   "score": 4.2,
+   "score": 4.1,
    "symbole": "MITT",
    "taille": {
     "actions": [
@@ -19778,7 +18371,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 10,
+       "age": 11,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -19792,12 +18385,12 @@
         ]
        ],
        "id": "sec_form4:0001482541-26-000105:P",
-       "points": 4.17,
+       "points": 4.07,
        "regle": "achat_dirigeant",
-       "temps": 0.794
+       "temps": 0.776
       },
       {
-       "age": 4,
+       "age": 5,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -19815,23 +18408,23 @@
         ]
        ],
        "id": "sec_form4:0000921895-26-003399:P",
-       "points": 2.39,
+       "points": 2.34,
        "regle": "achat_dirigeant",
-       "temps": 0.912
+       "temps": 0.891
       }
      ],
-     "points": 4.17,
+     "points": 4.07,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "BNB Standard Corp",
-   "note10": 8.5,
-   "note10_sans_bonus": 8.5,
+   "note10": 8.4,
+   "note10_sans_bonus": 8.4,
    "note10_sans_taille": 7.3,
-   "plus": 4.17,
+   "plus": 4.07,
    "recent": false,
-   "score": 4.17,
+   "score": 4.07,
    "symbole": "BNC",
    "taille": {
     "actions": [
@@ -19857,12 +18450,7 @@
     "moins": 1.0,
     "plus": 1.0
    },
-   "contexte": [
-    {
-     "id": "sec_13dg:0000906304-26-000183",
-     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
-    }
-   ],
+   "contexte": [],
    "depot_recent": "2026-12-22",
    "depuis": "2026-12-23T10:14:54+00:00",
    "derniere_info": "2026-12-22",
@@ -19871,7 +18459,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 10,
+       "age": 11,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -19885,12 +18473,12 @@
         ]
        ],
        "id": "sec_form4:0001853943-26-000010:P",
-       "points": 4.17,
+       "points": 4.07,
        "regle": "achat_dirigeant",
-       "temps": 0.794
+       "temps": 0.776
       },
       {
-       "age": 11,
+       "age": 12,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -19904,38 +18492,23 @@
         ]
        ],
        "id": "sec_form4:0001812044-26-000007:P",
-       "points": 4.07,
+       "points": 3.98,
        "regle": "achat_dirigeant",
-       "temps": 0.776
-      },
-      {
-       "age": 86,
-       "base": 2.0,
-       "compte": false,
-       "facteurs": [
-        [
-         "Petite compagnie",
-         1.5
-        ]
-       ],
-       "id": "sec_form4:0001853943-26-000008:P",
-       "points": 0.41,
-       "regle": "achat_dirigeant",
-       "temps": 0.137
+       "temps": 0.758
       }
      ],
-     "points": 4.17,
+     "points": 4.07,
      "sens": 1
     }
    ],
    "moins": 0.0,
    "nom": "Vera Bradley, Inc.",
-   "note10": 8.5,
-   "note10_sans_bonus": 8.5,
+   "note10": 8.4,
+   "note10_sans_bonus": 8.4,
    "note10_sans_taille": 7.3,
-   "plus": 4.17,
+   "plus": 4.07,
    "recent": false,
-   "score": 4.17,
+   "score": 4.07,
    "symbole": "VRA",
    "taille": {
     "actions": [
@@ -19969,14 +18542,6 @@
     {
      "id": "sec_8k:0001628280-26-076537",
      "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
-    },
-    {
-     "id": "sec_13dg:0002052113-26-001076",
-     "pourquoi": "13G : placement passif (souvent un fonds indiciel qui grossit)."
-    },
-    {
-     "id": "sec_8k:0001533615-26-000004",
-     "pourquoi": "Autre point du 8-K (contrat, acquisition, avis de retrait de la bourse…) : effet incertain."
     }
    ],
    "depot_recent": "2026-12-04",
@@ -19987,7 +18552,7 @@
      "famille": "inities",
      "infos": [
       {
-       "age": 28,
+       "age": 29,
        "base": 2.0,
        "compte": true,
        "facteurs": [
@@ -20005,12 +18570,12 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-077478:P",
-       "points": 4.12,
+       "points": 4.03,
        "regle": "achat_dirigeant",
-       "temps": 0.524
+       "temps": 0.512
       },
       {
-       "age": 28,
+       "age": 29,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -20024,12 +18589,12 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-077496:P",
-       "points": 2.75,
+       "points": 2.69,
        "regle": "achat_dirigeant",
-       "temps": 0.524
+       "temps": 0.512
       },
       {
-       "age": 28,
+       "age": 29,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -20043,12 +18608,12 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-077486:P",
-       "points": 2.75,
+       "points": 2.69,
        "regle": "achat_dirigeant",
-       "temps": 0.524
+       "temps": 0.512
       },
       {
-       "age": 4,
+       "age": 5,
        "base": 2.0,
        "compte": false,
        "facteurs": [
@@ -20058,12 +18623,12 @@
         ]
        ],
        "id": "sec_form4:0001628280-26-081327:P",
-       "points": 2.74,
+       "points": 2.67,
        "regle": "achat_dirigeant",
-       "temps": 0.912
+       "temps": 0.891
       }
      ],
-     "points": 4.12,
+     "points": 4.03,
      "sens": 1
     }
    ],
@@ -20071,10 +18636,10 @@
    "nom": "Chiron Real Estate Inc.",
    "note10": 8.4,
    "note10_sans_bonus": 8.4,
-   "note10_sans_taille": 7.3,
-   "plus": 4.12,
+   "note10_sans_taille": 7.2,
+   "plus": 4.03,
    "recent": false,
-   "score": 4.12,
+   "score": 4.03,
    "symbole": "XRN",
    "taille": {
     "actions": [
@@ -20096,7 +18661,7 @@
    }
   }
  ],
- "jour": "2027-01-01",
+ "jour": "2027-01-02",
  "methode": {
   "avertissement": "Une aide pour voir où va le gros argent, preuves à l'appui. Pas un conseil financier.",
   "badges": "Seules les infos « Officiel » ou « Confirmé » comptent ; les « À vérifier » n'entrent jamais.",
